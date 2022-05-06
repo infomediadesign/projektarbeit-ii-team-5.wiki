@@ -12,3 +12,31 @@
 
 3.1.5 Play Flow
 Aufbau und Planung eines Levels Navigation durch Overworld, Eintritt in den Kampf, Spieler beginnt wenn er den Kampf startet, Feind beginnt wenn dieser den Kampf startet.
+
+3.2. Mechanics 
+
+3.2.1 Physics – Oli Unser Spiel verwendet keine physikalischen Berechnungen, eventuelle Anwendungen von Kräften, inklusive Schwerkraft und Auftrieb, werden als harte Interaktion behandelt. Elementare wechselwirkungen, wie zb. dass Feuer wenig Effektiv gegen Amphibien ist, aber gut gegen Pilze, sind auch hart festgeschrieben.
+
+3.2.2 Movement Die Spieler steuern den Feuerfuchs Blaise, einen der drei Party Member, dabei können sie sich frei mithilfe der Tasten W, S, A und D Nach Oben, Unten, Links und Rechts bewegen. 
+
+3.2.3 Objects Kisten, Puzzle und Items 
+
+3.2.4 Actions Sie können an bestimmten Stellen mit der Umwelt interagieren, zu diesen Interaktionen zählen Beispielsweise: Behälter öffnen, Objekte aufheben, Objekte schieben/ziehen, Konversationen starten, sowie Hilfe holen, usw. Die Spieler können einen Gegner schlagen oder in ihn hinein rennen, um einen Kampf zu initialisieren. Mit dem Schlag können auch Gegenstände wie Kristalle zertrümmert werden. 
+
+3.2.5 Combat Gewalttätige Auseinandersetzungen werden in einem Kampfsystem aufgelöst, welches eine Mittelstufe zwischen klassischen JRP-mäßigen Rundenbasierten Kämpfen(Dragon Quest, MOTHER.) und Echtzeitkämpfen(Final Fantasy XV und VII Remake oder Xenoblade Chronicles) darstellt. 
+
+3.2.5.1 Anfang eines Kampfes Eintritt in den Kampf: Spieler beginnt wenn er den Kampf startet, Feind beginnt wenn dieser den Kampf startet.
+
+3.2.5.2 Rundensystem Anstatt dass wie in Dragon Quest oder MOTHER in jeder Runde jeder Akteur eine Aktion nutzt, hat jeder Akteur einen Zähler namens “NAT”(Next Action Timer), welcher jeder Runde um 1 gesenkt wird. Erreicht der Zähler 0 oder weniger darf der Akteur in der Runde eine Aktion ausführen, und der Zähler wird wieder auf einen Wert gesetzt, abhängig von dem “default NAT” des Akteures und der ausgeführten Aktion. Beispiel: Es ist Runde 1, der NAT des PCs(Player Character) ist 0, da er den Kampf mit einem Vorteil gestartet hat. Der NAT des Gegners ist 6, sein default NAT. Der PC darf eine Aktion ausführen und entscheidet sich für “Quick Attack”, ein Angriff mit halber Stärke, der aber den folgenden NAT um 2 senkt. Dadurch ist der Folgende NAT des PCs 5 anstatt dem dNAT von 7. Bis Runde 6 geschieht nichts, in Runde 6 hat der PC einen NAT von 0 und der Gegner 1. Das heißt der Spieler ist wieder an der Reihe, nutz aber diesmal einen normalen Angriff und setzt seinen NAT auf 7, seinen NAT. Jetzt erst in Runde 7 darf der Gegner angreifen, und da der Spieler eine “Quick Attack” nutzte hatte der Spieler 2 Angreife vor dem Gegner. Zum Planen solcher Situationen steht dem Spieler auf dem Bildschirm eine Kampfprognose zur verfügung in Form eines Zeitstrahles:
+
+(Das gezeigte Mock-up repräsenteirt NICHT die Wörtlich geschriebene Situation) 
+
+3.2.5.3 Schadensformel Angerichteter Schaden wird berechnet mit folgender Formel: damageDealt = attackStrengthbattacker.rAtkdefender.rDef defender.elementalFactor( 3.2.6 Economy – haben wir nicht Eine Ekonomie im klassischen Sinne gibt es nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben. 
+
+3.2.7 Screen Flow Die Kamera folgt dem Spieler über omnidirectional scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
+
+3.3 Game Options Volume Schieberegler für die Lautstärke, inklusiver sub-regler für Musik, Ambient und SFX. Skala von 0 bis 100. UI Flavor Auswahl von Farbe für UI Elemente, Auswahl zwischen verschiedenen Pastelfarben wie Rot, Braun, Gelb, Grün, Blau, Violet und Kontrast. Dyslexia Font (Low Prio) Erlaubt es die Schriftart aller Menüs in eine Dyslexie-freundliche Schriftart zu ändern. (Ohne Scherz, Comic Sans MS ist die weitverbreitetste Schriftart, welche sich für Dyslexiker eignet.) Arachnophobia Mode Modus der Spinnen o.Ä. Tiere maskiert. Momentan keine geplant. HoH-Assistance (Low Prio) Visualisiert Audio-cues. Momentan sind keine Audio-cues geplant. Extra High Contrast (Low Prio) Erhöht den Kontrast von NPCs Text sounds Erlaubt das umstellen von sounds, die beim Schreiben einer Textblase ertönen. Optionen sind “Blabbering”(wie in Banjo-Kazooie oder Undertale), “Typewriter” (Wie in den Fire Emblem GBA teilen) oder “Silent”. 
+
+3.4 Replaying and Saving Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
+
+3.5 Cheats and Easter Eggs Im Dorf gibt es kleinen Pilz welchen der Spieler streicheln kann. Tut der Spieler das 15 mal erhält er einen geheimen Gegenstand. Dieses Geheimnis wird in einem optionalen Dialog erklärt. “Make sure to give Gub lots of Pats, he loves them!”
