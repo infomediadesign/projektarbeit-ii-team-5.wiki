@@ -1,0 +1,96 @@
+2. Game Overview
+2.1. Game Concept
+Unser Spiel Forest Spirits ist ein 2D RPG top-down Dungeon Crawler, im Stil von Ori and the blind Forest in einem mysteriösen Wald-Setting. Man spielt eine Gruppe aus 3 Waldgeistern, die versuchen von dunkler Energie befallene Waldbewohner in rundenbasierten Kämpfen zu besiegen oder zu heilen, um so ihren Wald zu retten.
+
+2.2 Genre 
+Unser Spiel Forest Spirits ist im 2D RPG top-down Dungeon Crawler Genre zu verorten.
+2.5 Look and Feel 
+
+Aussehen und Design von Spielinhalten
+3. Gameplay und Mechanics
+3.1 Gameplay
+3.1.1 Game Progression 
+Die Spieler erfahren ihre Progression anhand mehrerer Punkte je länger sie spielen, hierzu zählen Story, Landschaft und die Anzahl der geretteten Dorfbewohner und der geöffneten Rätsel, die sie im Laufe des Spiels freischalten können.
+Die Progression der Story wird durch das Erhalten von Informationen vorangetrieben, die der Spieler durch Interaktion mit NPCs freischalten kann. Zum Einen sind dies Informationen über ihren Boss Gegner im finalen Akt des Spiels, zum Anderen sind es Informationen über die Lage des Tempels und die Distanz zu diesem.
+Die Progression in Relation zur Entfernung zum großen Tempel ist in der Landschaft deutlich abzulesen. Am Anfang, wenn die Distanz zum Tempel weit ist, sieht die Landschaft noch normal und grünlich aus. Je kürzer die Distanz zum Tempel, desto „infizierter“ erscheint der Wald. Diese Infektion äußert sich durch zwei Faktoren: zum Einen lässt sich vermehrtes Pilzwachstum feststellen, zum Anderen ist eine anfangs subtile und gegen Ende deutliche Verfärbung  des Environments von grünlichen Farbtönen zu einem pink und türkisem Farbschema.
+Die dritte Äußerung der Progression spiegelt sich in der Anzahl der Dorfbewohner, welche gerettet (oder besiegt) wurden, und den mit ihrer Hilfe geöffneten Rätsel, die im Level platziert sind, wieder. Diese Progressionsäußerung fällt aber weniger auf als die anderen Beiden, da Spielern die genaue Zahl der verbleibenden Bewohner und Rätsel in ihren ersten Durchläufen nicht bekannt oder klar ist. Demnach werden nur Spieler, die das Spiel bereits gespielt haben, diese Progression für sich erkennen.
+3.1.2 Mission and Challenge Structure
+Die Hauptaufgabe des Spielers ist es, die anderen Dorfbewohner zu besiegen und wenn gewünscht anschließend zu heilen. Nach der Erkenntnis, in welcher Gefahr der Wald schwebt wird dies aber durch das Ziel, den ganzen Wald vor dem über-bedrohlichen Bösen Endgegner zu retten, abgelöst.
+Als zusätzliche, aber weniger prominente, Challenge können die Spieler versuchen alle infizierten Waldbewohner zu retten und mit deren Hilfe die versteckten Rätsel zu lösen. Der Clou hierbei ist die Tatsache, dass der Hauptcharakter Blaze am Ende eines Kampfes noch HP übrig haben muss um den besiegten infizierten Dorfbewohner zu heilen.
+3.1.3 Puzzle Structure
+Environmental basierte Rätsel wie ein Dornen Labyrinth oder das Aktivieren von Pilzen in einer festgelegten Reihenfolge 
+Steinplatten die Fallen Triggern im Aufbau eines Labyrinths
+Labyrinth in dem es dunkel ist und der spieler nur wenige Tiles weit sehen kann, auf der Lichtung vor dem Labyrinth zeigt die lösung der Laufrichtung in Helligkeitsstufen
+wirf einen Baum über einen Fluss um ihn zu überqueren → dafür brauchst du ggf einen bestimmten Waldbewohner
+Das Waldlichtungs Rätsel, laufe 4 mal in die richtige Richtung (sound Hinweis) sobald der falsche Weg gewählt wird geht es von vorne los, bis man 4 mal in Folge den richtigen Weg gewählt hat.
+3.1.4 Objectives 
+Die Vermeidung von Blaizes Ableben, damit Bewohner am ende des Kampfes geheilt werden.
+Das Heilen von Bewohnern für ein schöneres Ende und den Erhalt von secrets sowie das lösen einiger Rätsel. 
+3.1.5 Play Flow 
+
+Aufbau und Planung eines Levels
+Navigation durch Overworld,
+Eintritt in den Kampf, Spieler beginnt wenn er den Kampf startet, Feind beginnt wenn dieser den Kampf startet.
+3.2. Mechanics
+3.2.1 Physics – Oli 
+Unser Spiel verwendet keine physikalischen Berechnungen, eventuelle Anwendungen von Kräften, inklusive Schwerkraft und Auftrieb, werden als harte Interaktion behandelt. 
+Elementare wechselwirkungen, wie zb. dass Feuer wenig Effektiv gegen Amphibien ist, aber gut gegen Pilze, sind auch hart festgeschrieben.
+
+3.2.2 Movement 
+Die Spieler steuern den Feuerfuchs Blaise, einen der drei Party Member, dabei können sie sich frei mithilfe der Tasten W, S, A und D Nach Oben, Unten, Links und Rechts bewegen.
+3.2.3 Objects 
+Kisten, Puzzle und Items
+3.2.4 Actions 
+Sie können an bestimmten Stellen mit der Umwelt interagieren, zu diesen Interaktionen zählen Beispielsweise: Behälter öffnen, Objekte aufheben, Objekte schieben/ziehen, Konversationen starten, sowie Hilfe holen, usw. Die Spieler können einen Gegner schlagen oder in ihn hinein rennen, um einen Kampf zu initialisieren. Mit dem Schlag können auch Gegenstände wie Kristalle zertrümmert werden. 
+3.2.5 Combat 
+Gewalttätige Auseinandersetzungen werden in einem Kampfsystem aufgelöst, welches eine Mittelstufe zwischen klassischen JRP-mäßigen Rundenbasierten Kämpfen(Dragon Quest, MOTHER.) und Echtzeitkämpfen(Final Fantasy XV und VII Remake oder Xenoblade Chronicles) darstellt. 
+3.2.5.1 Anfang eines Kampfes
+Eintritt in den Kampf: Spieler beginnt wenn er den Kampf startet, Feind beginnt wenn dieser den Kampf startet.
+
+3.2.5.2 Rundensystem
+Anstatt dass wie in Dragon Quest oder MOTHER in jeder Runde jeder Akteur eine Aktion nutzt, hat jeder Akteur einen Zähler namens “NAT”(Next Action Timer), welcher jeder Runde um 1 gesenkt wird. Erreicht der Zähler 0 oder weniger darf der Akteur in der Runde eine Aktion ausführen, und der Zähler wird wieder auf einen Wert gesetzt, abhängig von dem “default NAT” des Akteures und der ausgeführten Aktion.
+Beispiel: Es ist Runde 1, der NAT des PCs(Player Character) ist 0, da er den Kampf mit einem Vorteil gestartet hat. Der NAT des Gegners ist 6, sein default NAT. Der PC darf eine Aktion ausführen und entscheidet sich für “Quick Attack”, ein Angriff mit halber Stärke, der aber den folgenden NAT um 2 senkt. Dadurch ist der Folgende NAT des PCs 5 anstatt dem dNAT von 7.
+Bis Runde 6 geschieht nichts, in Runde 6 hat der PC einen NAT von 0 und der Gegner 1. Das heißt der Spieler ist wieder an der Reihe, nutz aber diesmal einen normalen Angriff und setzt seinen NAT auf 7, seinen NAT.
+Jetzt erst in Runde 7 darf der Gegner angreifen, und da der Spieler eine “Quick Attack” nutzte hatte der Spieler 2 Angreife vor dem Gegner. 
+Zum Planen solcher Situationen steht dem Spieler auf dem Bildschirm eine Kampfprognose zur verfügung in Form eines Zeitstrahles:
+
+(Das gezeigte Mock-up repräsenteirt NICHT die Wörtlich geschriebene Situation)
+3.2.5.3 Schadensformel
+Angerichteter Schaden wird berechnet mit folgender Formel:
+damageDealt = attackStrength*battacker.rAtkdefender.rDef* defender.elementalFactor(
+3.2.6 Economy – haben wir nicht 
+Eine Ekonomie im klassischen Sinne gibt es nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben.
+3.2.7 Screen Flow
+Die Kamera folgt dem Spieler über omnidirectional scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet.
+3.3 Game Options
+Volume
+Schieberegler für die Lautstärke, inklusiver sub-regler für Musik, Ambient und SFX. Skala von 0 bis 100.
+UI Flavor
+Auswahl von Farbe für UI Elemente, Auswahl zwischen verschiedenen Pastelfarben wie Rot, Braun, Gelb, Grün, Blau, Violet und Kontrast.
+Dyslexia Font (Low Prio)
+Erlaubt es die Schriftart aller Menüs in eine Dyslexie-freundliche Schriftart zu ändern. (Ohne Scherz, Comic Sans MS ist die weitverbreitetste Schriftart, welche sich für Dyslexiker eignet.)
+Arachnophobia Mode
+Modus der Spinnen o.Ä. Tiere maskiert. Momentan keine geplant.
+HoH-Assistance (Low Prio)
+Visualisiert Audio-cues. Momentan sind keine Audio-cues geplant.
+Extra High Contrast (Low Prio)
+Erhöht den Kontrast von NPCs
+Text sounds
+Erlaubt das umstellen von sounds, die beim Schreiben einer Textblase ertönen. Optionen sind “Blabbering”(wie in Banjo-Kazooie oder Undertale), “Typewriter” (Wie in den Fire Emblem GBA teilen) oder “Silent”.
+3.4 Replaying and Saving 
+Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern.
+Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen.
+Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl.
+3.5 Cheats and Easter Eggs
+Im Dorf gibt es kleinen Pilz welchen der Spieler streicheln kann. Tut der Spieler das 15 mal erhält er einen geheimen Gegenstand. Dieses Geheimnis wird in einem optionalen Dialog erklärt. “Make sure to give Gub lots of Pats, he loves them!”
+6.1 Visual System – Lee und Oli 
+6.2 Control System – Lee und Oli 
+6.3 Audio, music, sound effects – Lee und Oli 
+6.4 Help System – Lee und Oli
+9. Game Art
+9.1 Concept Art
+9.2  Tilesets
+
+
+
+9.3 Mockups
