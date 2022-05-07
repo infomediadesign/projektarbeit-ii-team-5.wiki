@@ -8,4 +8,5 @@ Unser Spiel Forest Spirits ist im 2D RPG top-down Dungeon Crawler Genre zu veror
 # 2.5 Look and Feel
 
 ![Aussehen und Design von Spielinhalten](https://cdn.discordapp.com/attachments/958703358414323724/972072853031780352/map_Test.png)
+  
 Aussehen und Design von Spielinhalten
