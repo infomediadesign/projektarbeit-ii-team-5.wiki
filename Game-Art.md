@@ -105,4 +105,22 @@ erstes Moodboard für unsere Gegner
 
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972492227693658273/Screenshot_328.png)  
-Moodboard Sammlung aus Grundlagen der Gestaltung
+Moodboard Sammlung aus Grundlagen der Gestaltung  
+  
+  
+# 9.6 Logo  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972506992478396456/Icon_ohne_mit.png)  
+Logo Vorschlag Nr.1  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/969575539255943178/Tail-export.png)  
+Logovorschlag Nr.2  
+  
+![](https://cdn.discordapp.com/attachments/964559638546759780/972506214598582352/logotest.jpg)  
+Logovorschlag Nr.3 (wird noch gepixelt)  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/969572035120496680/shroom_transparent.png)  
+Logovorschlag Nr.4  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/969572035367931924/shroom_opaque.png)  
+Logovorschlag Nr. 4 (mit gepixeltem Hintergrund)
