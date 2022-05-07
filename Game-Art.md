@@ -7,7 +7,15 @@
 erste Edition der Tiles des prototypisierten Levels  
 
 
-# 9.3 Mockups  
+# 9.3 Mockups    
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/968810252709548062/unknown.png)  
+erste Edition des Fight Screen Mock-Ups  
+  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/971811253251092491/IMG_3179.png)  
+zweite Edition des Fight Screen Mock-Ups
+
   
 # 9.4 Sprites  
    
