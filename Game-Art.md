@@ -18,7 +18,7 @@ genauere Zeichnung des Main Charakters
 Pixelart unseres Main Charakters  
   
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/965586585116610620/groupwork_2_skizzen.png)  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486863656980530/groupwork_2_skizzen.png) 
 erste Skizze einiger Gegner, sowohl normal, als auch infiziert
   
 ## 9.1.2 Environmental Concept Art  
