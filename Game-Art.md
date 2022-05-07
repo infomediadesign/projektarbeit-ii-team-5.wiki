@@ -1,4 +1,30 @@
-# 9.1 Concept Art 
+# 9.1 Concept Art   
+  
+## 9.1.1 Charaktere Concept Art  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/963093472989044786/Forest_Spirit_Party_03.png)  
+erstes Artwork unserer Party  
+  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/963093473370710026/Forest_Spirits_visualisation.png)  
+genauere Zeichnung der drei Party Member  
+  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/963093474033406012/Fox_Fire_Spirit.png)  
+genauere Zeichnung des Main Charakters  
+  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/963093472775143495/Fox_Spirit_Pixel_32.png)  
+Pixelart unseres Main Charakters  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486863656980530/groupwork_2_skizzen.png)  
+erste Skizzen einiger Gegner in normaler und infizierter Form  
+  
+## 9.1.2 Environmental Concept Art  
+  
+  
+
 
 # 9.2 Tilesets  
   
