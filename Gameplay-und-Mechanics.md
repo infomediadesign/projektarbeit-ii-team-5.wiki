@@ -19,10 +19,18 @@ Wir wollen unsere Rätsel vor allem Enviroment-based aufbauen, hier einige Beisp
 Das Haupt-Objektiver des Spielers ist das Ableben von Blaize zu vermeiden, damit Bewohner am Ende des Kampfes geheilt werden können. Das Heilen von Bewohnern sorgt schließlich für ein schöneres Ende und den Erhalt von Secrets sowie das Lösen einiger Rätsel. 
 
 ## 3.1.5 Play Flow
-Aufbau und Planung eines Levels
-Navigation durch Overworld
-Eintritt in den Kampf, Spieler beginnt wenn er den Kampf startet
-Feind beginnt wenn dieser den Kampf startet.
+Die Spieler kann innerhalb seines Sichtfeldes immer folgendes erkennen :  
+- Die Lichtung, auf welcher sie sich aktuell befinden.  
+- Die Gegner, welche sich auf ihr befinden.  
+- Gegenstände mit denen sie interagieren können.  
+- Je nach Positionierung auf der Lichtung, einen Rest der letzten Lichtung oder einen Teil der nächsten Lichtung.  
+  
+Sobald die Spieler alles auf der aktuellen Lichtung erledigt haben, was sie tun können, müssen sie sich einen Weg auf die nächste Lichtung suchen.  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972500563323400242/Bild2.png)  
+detailierte Skizze eines prototypisierten Levels  
+
 
 # 3.2. Mechanics 
 
