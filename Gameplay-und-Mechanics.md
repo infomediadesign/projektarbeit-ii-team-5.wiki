@@ -46,7 +46,8 @@ Eintritt in den Kampf: Wer auch immer den Kampf iniziiert hat, Feind oder Spiele
 ### 3.2.5.2 Rundensystem
 Anstatt, dass wie in Dragon Quest oder MOTHER in jeder Runde jeder Akteur eine Aktion nutzt, hat jeder Akteur einen Zähler namens “NAT” (Next Action Timer), welcher jede Runde um -1 gesenkt wird. Erreicht der Zähler 0 oder weniger darf der Akteur in der Runde eine Aktion ausführen, und der Zähler wird wieder auf einen Wert gesetzt, abhängig von dem “default NAT” des Akteures und der ausgeführten Aktion.
 Beispiel: Es ist Runde 1, der NAT des PCs(Player Character) ist 0, da er den Kampf mit einem Vorteil gestartet hat. Der NAT des Gegners ist 6, sein default NAT. Der PC darf eine Aktion ausführen und entscheidet sich für “Quick Attack”, ein Angriff mit halber Stärke, der aber den folgenden NAT um 2 senkt. Dadurch ist der Folgende NAT des PCs 5 anstatt dem dNAT von 7. Bis Runde 6 geschieht nichts, in Runde 6 hat der PC einen NAT von 0 und der Gegner 1. Das heißt der Spieler ist wieder an der Reihe, nutz aber diesmal einen normalen Angriff und setzt seinen NAT auf 7, seinen NAT. Jetzt erst in Runde 7 darf der Gegner angreifen, und da der Spieler eine “Quick Attack” nutzte hatte der Spieler 2 Angreife vor dem Gegner. Zum Planen solcher Situationen steht dem Spieler auf dem Bildschirm eine Kampfprognose zur verfügung in Form eines Zeitstrahles:
-HEIR BILD EINFÜGEN
+![](https://cdn.discordapp.com/attachments/916007876609310792/972479254619111434/battleuimocku.png)  
+
 (Das gezeigte Mock-up repräsenteirt NICHT die Wörtlich geschriebene Situation) 
 
 ### 3.2.5.3 Schadensformel
