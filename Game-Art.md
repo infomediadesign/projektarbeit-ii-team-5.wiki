@@ -10,7 +10,22 @@ erste Edition der Tiles des prototypisierten Levels
 # 9.3 Mockups  
   
 # 9.4 Sprites  
-    
+   
+## 9.4.1 Charakter Sprites  
+   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101019855118396/Charackter_als_Sheet_1.png)  
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101062762823710/Charackter_als_Sheet_1-export.png)  
 erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf _00%)
+  
+  
+## 9.4.2 größere Botanik  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/972105432103546900/Sprite_ranken64x64.png)
+![](https://cdn.discordapp.com/attachments/958703358414323724/972105432317444226/Sprite_Baume6464.png)  
+  
+erste Edition größerer Botanik Sprites  
+  
+## 9.4.3 Miscellaneous  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/972105431877046372/Sprite_bodenkram3232.png)  
+erste Edition verschiedener miscellaneous Sprites
