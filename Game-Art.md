@@ -26,6 +26,29 @@ erste Skizze einiger Gegner normal und infiziert
 ## 9.1.2 Environmental Concept Art  
   
   
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486862046375936/Waldgeister-Dorf.png)  
+erstes Zeichnung des Dorfes der Waldgeister  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486861656309770/Level_Zeitstrahl.png)  
+Zeitstrahl, welcher die verschiedenen Level zeigt  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486863019450468/tropischer_Birkenwald.png)  
+Zeichnung des Farbübergangs des Waldes  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486864130945064/ziggarat.png)  
+erste Skizze des großen Tempels  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486862423871498/Pilze.png)  
+erste Konzeptskizze der Pilze  
+  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/972486861069090876/pilze.jpg)  
+genauere Skizze der Pilze  
+  
 
 
 # 9.2 Tilesets  
