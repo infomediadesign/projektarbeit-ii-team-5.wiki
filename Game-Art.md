@@ -36,10 +36,14 @@ erste Edition verschiedener miscellaneous Sprites
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972488211173621871/Moodboard_1.png)  
 erstes Moodboard für unsere Spielwelt  
   
+    
   
+
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972488210821308436/Moodboard_2.png)  
 erstes Moodboard für unsere Gegner  
+    
   
+
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972492227693658273/Screenshot_328.png)  
 Moodboard Sammlung aus Grundlagen der Gestaltung
