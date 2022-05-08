@@ -10,8 +10,15 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 ## Game Overview  
 ### Game Concept    
 ### Genre  
-### Look and Feel
+### Look and Feel  
+
 ## Gameplay und Mechanics  
+### Gameplay  
+### Mechanics  
+### Game Options  
+### Replaying and Saving  
+### Cheats and Easter Eggs  
+
 ## Interface  
 ## Game Art  
   
