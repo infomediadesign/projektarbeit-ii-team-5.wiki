@@ -1,4 +1,4 @@
-6 Interface
+
 # 6.1 Visual System
 ## Home Screen
 - Continue Game
