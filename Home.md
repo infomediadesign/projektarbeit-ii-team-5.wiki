@@ -20,8 +20,7 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 ### Cheats and Easter Eggs  
 
 ## Interface  
-### Visual System  
-Control System  
+### Visual System   
 ### Audio, music, sound effects  
 ### Help System  
   
