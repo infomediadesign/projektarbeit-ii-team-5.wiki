@@ -48,6 +48,7 @@ Technical Overview
 
 Game Art
 
+(https://github.com/infomediadesign/projektarbeit-ii-team-5/wiki/Game-Art)
 -Concept Art
 -Tilesets
 -Mockups
