@@ -8,6 +8,9 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 
 # Game Design Dokumentation :   
 ## Game Overview  
+### Genre  
+### Play Flow  
+### Look and Feel
 ## Gameplay und Mechanics  
 ## Interface  
 ## Game Art  
