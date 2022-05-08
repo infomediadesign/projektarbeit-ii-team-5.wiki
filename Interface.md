@@ -19,7 +19,7 @@ Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus vers
 ## **Game Over** Screen
 **You got shroomed.**
 - I want to try again.
-- I quit.
+- I quit.  
 Der **Game Over** Screen erscheint, wenn ein Spieler alle Mitglieder der Party verliert und diese nun bewusstlos sind. Dann wird der Kampf beendet und der “**Game Over**”-Screen erscheint.
 Hier kann der Spieler die passiv-aggressiven Antworten “I want to try again.” oder “I quit.” eingeben. Der “try again”-Button bringt den Spieler zum letzten geladenen Checkpoint und stellt den da gesicherten Save-State wieder her. Der “Quit”-Button bringt den Spieler zurück in das Home-Menu.
 ## Roaming Screen
