@@ -67,7 +67,7 @@ Angerichteter Schaden wird berechnet mit folgender Formel:
 Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben. 
 
 ## 3.2.7 Screen Flow
-Die Kamera folgt dem Spieler über omnidirectional scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
+Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
 
 # 3.3 Game Options
 - Volume: Schieberegler für die Lautstärke, inklusiver sub-regler für Musik, Ambient und SFX. Skala von 0 bis 100.
