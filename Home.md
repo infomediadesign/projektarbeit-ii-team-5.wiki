@@ -6,32 +6,32 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 - Diese können dann in der Suchspalte eingegeben werden um auf die inhalttragenden Seiten zu kommen.  
   
 
-# Game Design Dokumentation :   
-## Game Overview  
-### Game Concept    
-### Genre  
-### Look and Feel  
+# Game Design Dokumentation (GGD) :   
+## 2. Game Overview  
+### 2.1 Game Concept    
+### 2.2 Genre  
+### 2.3 Look and Feel  
 
-## Gameplay und Mechanics  
-### Gameplay  
-### Mechanics  
-### Game Options  
-### Replaying and Saving  
-### Cheats and Easter Eggs  
+## 3. Gameplay und Mechanics  
+### 3.1 Gameplay  
+### 3.2 Mechanics  
+### 3.3 Game Options  
+### 3.4 Replaying and Saving  
+### 3.5 Cheats and Easter Eggs  
 
-## Interface  
-### Visual System  
-### Control System   
-### Audio, music, sound effects  
-### Help System  
+## 6. Interface  
+### 6.1 Visual System  
+### 6.2 Control System   
+### 6.3 Audio, music, sound effects  
+### 6.4 Help System  
   
-## Game Art  
-### Concep Art  
-### Tilesets  
-### Mockups  
-### Sprites  
-### Moodboards  
-### Logos  
+## 9. Game Art  
+### 9.1 Concep Art  
+### 9.2 Tilesets  
+### 9.3 Mockups  
+### 9.4 Sprites  
+### 9.5 Moodboards  
+### 9.6 Logos  
   
   
 # Protokoll
