@@ -1,8 +1,10 @@
 6 Interface
 # 6.1 Visual System
-## Menu Screen
+## Home Screen
+## Pause Screen
 In unserem Pause-Menü kann der Spieler zwischen den Punkten *Options*, *Continue* und *Exit* navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der *Options*-Button öffnet ein *Options*-Menü in dem der Spieler die Lautstärke von *Musik*, *Ambiente* und *SFX* jeweils auf einem Regler von 0 bis 100 einstellen können.
 Des weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen. 
+## Game Over Screen
 ## Roaming Screen
 # 6.2 Control System  
 ## Gebrauchte Knöpfe
