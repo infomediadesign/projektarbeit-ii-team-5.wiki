@@ -3,15 +3,15 @@
 ## 9.1.1 Charaktere Concept Art  
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/963093472989044786/Forest_Spirit_Party_03.png)  
-erstes Artwork unserer Party  
+Erstes Artwork unserer Party  
   
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/963093473370710026/Forest_Spirits_visualisation.png)  
-genauere Zeichnung der drei Party Member  
+Genauere Zeichnung der drei Party Member  
   
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/963093474033406012/Fox_Fire_Spirit.png)  
-genauere Zeichnung des Main Charakters  
+Genauere Zeichnung des Main Charakters  
   
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/963093472775143495/Fox_Spirit_Pixel_32.png)  
@@ -20,14 +20,14 @@ Pixelart unseres Main Charakters
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972499618355101706/groupwork_2_skizzen.jpg)  
-erste Skizze einiger Gegner normal und infiziert  
+Erste Skizze einiger Gegner normal und infiziert  
 
   
 ## 9.1.2 Environmental Concept Art  
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972486862046375936/Waldgeister-Dorf.png)  
-erstes Zeichnung des Dorfes der Waldgeister  
+Erstes Zeichnung des Dorfes der Waldgeister  
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972486861656309770/Level_Zeitstrahl.png)  
@@ -39,15 +39,15 @@ Zeichnung des Farbübergangs des Waldes
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972486864130945064/ziggarat.png)  
-erste Skizze des großen Tempels  
+Erste Skizze des großen Tempels  
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972486862423871498/Pilze.png)  
-erste Konzeptskizze der Pilze  
+Erste Konzeptskizze der Pilze  
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972486861069090876/pilze.jpg)  
-genauere Skizze der Pilze  
+Genauere Skizze der Pilze  
   
 
 
@@ -55,17 +55,17 @@ genauere Skizze der Pilze
   
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972473445482893312/Tile_Set_kuhl.png)  
-erste Edition der Tiles des prototypisierten Levels  
+Erste Edition der Tiles des prototypisierten Levels  
 
 
 # 9.3 Mockups    
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/968810252709548062/unknown.png)  
-erste Edition des Fight Screen Mock-Ups  
+Erste Edition des Fight Screen Mock-Ups  
   
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/971811253251092491/IMG_3179.png)  
-zweite Edition des Fight Screen Mock-Ups
+Zweite Edition des Fight Screen Mock-Ups
 
   
 # 9.4 Sprites  
@@ -74,7 +74,7 @@ zweite Edition des Fight Screen Mock-Ups
    
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101019855118396/Charackter_als_Sheet_1.png)  
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101062762823710/Charackter_als_Sheet_1-export.png)  
-erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf 1000%) 
+Erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf 1000%) 
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972510194405896242/Animation_Blaiz.png)  
 Spritesheet der Walk-Animation des Hauptcharakters
@@ -85,24 +85,24 @@ Spritesheet der Walk-Animation des Hauptcharakters
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972105432103546900/Sprite_ranken64x64.png)
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972105432317444226/Sprite_Baume6464.png)  
   
-erste Edition größerer Botanik Sprites  
+Erste Edition größerer Botanik Sprites  
   
 ## 9.4.3 Miscellaneous  
   
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972105431877046372/Sprite_bodenkram3232.png)  
-erste Edition verschiedener miscellaneous Sprites  
+Erste Edition verschiedener miscellaneous Sprites  
   
   
 # 9.5 Moodboards  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972488211173621871/Moodboard_1.png)  
-erstes Moodboard für unsere Spielwelt  
+Erstes Moodboard für unsere Spielwelt  
   
     
   
 
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972488210821308436/Moodboard_2.png)  
-erstes Moodboard für unsere Gegner  
+Erstes Moodboard für unsere Gegner  
     
   
 
