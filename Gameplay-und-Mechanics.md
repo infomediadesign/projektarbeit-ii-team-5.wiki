@@ -60,7 +60,8 @@ Beispiel: Es ist Runde 1, der NAT des PCs(Player Character) ist 0, da er den Kam
 
 ### 3.2.5.3 Schadensformel
 Angerichteter Schaden wird berechnet mit folgender Formel:
---> Bild von der Formel hier einfügen, statt ausgeschriebener Formel
+![](https://cdn.discordapp.com/attachments/916007876609310792/972894266386944010/Screenshot_304.png)  
+
 
 ## 3.2.6 Economy
 Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben. 
