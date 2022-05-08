@@ -71,7 +71,7 @@ Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen U
 
 # 3.3 Game Options
 - Volume: Schieberegler für die Lautstärke, inklusiver sub-regler für Musik, Ambient und SFX. Skala von 0 bis 100.
-- UI Flavor: Auswahl von Farbe für UI Elemente, Auswahl zwischen verschiedenen Pastellfarben wie Rot, Braun, Gelb, Grün, Blau, Violet und Kontrast.
+- GUI Flavor: Auswahl von Farbe für UI Elemente, Auswahl zwischen verschiedenen Pastellfarben wie Rot, Braun, Gelb, Grün, Blau, Violet und Kontrast.
 - Dyslexia Font (Low Prio): Erlaubt es die Schriftart aller Menüs in eine Dyslexie-freundliche Schriftart zu ändern. (Ohne Scherz, Comic Sans MS ist die weitverbreitetste Schriftart, welche sich für Dyslexiker eignet.)
 - Arachnophobia Mode: Modus der Spinnen o.Ä. Tiere maskiert. Momentan keine geplant.
 - HoH-Assistance: (Low Prio) Visualisiert Audio-cues. Momentan sind keine Audio-cues geplant.
