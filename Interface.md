@@ -1,20 +1,27 @@
 6 Interface
 # 6.1 Visual System
 ## Home Screen
-Continue Game
-- New Game -
-- Options -
-- Credits -
-- Close Game -
-
+- Continue Game
+- New Game
+- Options
+- Credits
+- Close Game
 In unserem Home-Menu kann der Spieler auswählen ein bereits angefangenes Game weiterzuspielen, oder ein neues zu starten. Sollte noch kein Spielstand vorhanden sein, ist der “Continue Game”-Button ausgegraut.
 Außerdem kann der Spieler durch den Options Button ein Options-Menü öffnen, in dem der er die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen kann.
 Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
 Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unserem Team mit zugehörigen Namen und Aufgaben angezeigt.
 ## Pause Screen
-In unserem Pause-Menü kann der Spieler zwischen den Punkten *Options*, *Continue* und *Exit* navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der *Options*-Button öffnet ein *Options*-Menü in dem der Spieler die Lautstärke von *Musik*, *Ambiente* und *SFX* jeweils auf einem Regler von 0 bis 100 einstellen können.
-Des weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen. 
+- Options
+- Continue
+- Exit
+In unserem Pause-Menü kann der Spieler zwischen den Punkten Options, Continue und Exit navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der Options-Button öffnet ein “Options”-Menü in dem der Spieler die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen können.
+Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
 ## Game Over Screen
+**You got shroomed.**
+    - I want to try again.
+    - I quit.
+Der Game Over Screen erscheint, wenn ein Spieler alle Mitglieder der Party verliert und diese nun bewusstlos sind. Dann wird der Kampf beendet und der “Game Over”-Screen erscheint.
+Hier kann der Spieler die passiv-aggressiven Antworten “I want to try again.” oder “I quit.” eingeben. Der “try again”-Button bringt den Spieler zum letzten geladenen Checkpoint und stellt den da gesicherten Save-State wieder her. Der “Quit”-Button bringt den Spieler zurück in das Home-Menu.
 ## Roaming Screen
 # 6.2 Control System  
 ## Gebrauchte Knöpfe
