@@ -74,7 +74,7 @@ zweite Edition des Fight Screen Mock-Ups
    
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101019855118396/Charackter_als_Sheet_1.png)  
 ![](https://cdn.discordapp.com/attachments/958703358414323724/972101062762823710/Charackter_als_Sheet_1-export.png)  
-erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf _00%) 
+erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf 1000%) 
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972510194405896242/Animation_Blaiz.png)  
 Spritesheet der Walk-Animation des Hauptcharakters
