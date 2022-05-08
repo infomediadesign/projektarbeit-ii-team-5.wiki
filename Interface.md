@@ -5,7 +5,7 @@
 - New Game
 - Options
 - Credits
-- Close Game
+- Close Game  
 In unserem Home-Menu kann der Spieler auswählen ein bereits angefangenes Game weiterzuspielen, oder ein neues zu starten. Sollte noch kein Spielstand vorhanden sein, ist der “Continue Game”-Button ausgegraut.
 Außerdem kann der Spieler durch den Options Button ein Options-Menü öffnen, in dem der er die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen kann.
 Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
@@ -13,7 +13,7 @@ Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unser
 ## Pause Screen
 - Options
 - Continue
-- Exit
+- Exit  
 In unserem Pause-Menü kann der Spieler zwischen den Punkten Options, Continue und Exit navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der Options-Button öffnet ein “Options”-Menü in dem der Spieler die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen können.
 Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
 ## **Game Over** Screen
