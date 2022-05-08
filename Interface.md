@@ -23,6 +23,11 @@ Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus vers
 Der **Game Over** Screen erscheint, wenn ein Spieler alle Mitglieder der Party verliert und diese nun bewusstlos sind. Dann wird der Kampf beendet und der “**Game Over**”-Screen erscheint.
 Hier kann der Spieler die passiv-aggressiven Antworten “I want to try again.” oder “I quit.” eingeben. Der “try again”-Button bringt den Spieler zum letzten geladenen Checkpoint und stellt den da gesicherten Save-State wieder her. Der “Quit”-Button bringt den Spieler zurück in das Home-Menu.
 ## Roaming Screen
+### Overworld
+Auf dem Roaming Screen der die Spielwelt in top-down Perspektive zeigt ist außerdem der Spielercharakter “Blaise” zu sehen. HUD-Elemente wie eine Lebens- oder Mana-Anzeige sowie Mini-Map sind bei uns bisher noch nicht geplant.
+Als einziges HUD-Element befindet sich in der unteren rechten Ecke ein kleines Beutel-Icon. Dieses wird zu einem geöffneten Beutel wenn das Inventar per Knopfdruck oder Mausklick geöffnet wird.
+### Inventory
+Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Liste mit kurzer Beschreibung und Icon an.
 # 6.2 Control System  
 ## Gebrauchte Knöpfe
 Der Spieler kann je nach Wahl mit der Tastatur oder mit einem Controller spielen. 
