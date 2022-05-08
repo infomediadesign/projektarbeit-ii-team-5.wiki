@@ -20,7 +20,18 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 ### Cheats and Easter Eggs  
 
 ## Interface  
+### Visual System  
+Control System  
+### Audio, music, sound effects  
+### Help System  
+  
 ## Game Art  
+### Concep Art  
+### Tilesets  
+### Mockups  
+### Sprites  
+### Moodboards  
+### Logos  
   
   
 # Protokoll
