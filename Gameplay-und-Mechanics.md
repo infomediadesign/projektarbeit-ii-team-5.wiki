@@ -34,7 +34,7 @@ detailierte Skizze eines prototypisierten Levels
 
 # 3.2. Mechanics 
 
-### 3.2.1 Physics
+## 3.2.1 Physics
 Unser Spiel verwendet keine physikalischen Berechnungen. Eventuelle Anwendungen von Kräften, inklusive Schwerkraft und Auftrieb, werden als harte Interaktion behandelt. Elementare Wechselwirkungen, wie beispielsweise, dass Feuer niedrige Effektivität gegen Amphibien hat, aber gut gegen Pilze wirkt, sind auch fest geschrieben.
 
 ## 3.2.2 Movement
