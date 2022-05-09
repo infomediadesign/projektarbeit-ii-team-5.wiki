@@ -16,6 +16,11 @@ Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unser
 - Exit  
 In unserem Pause-Menü kann der Spieler zwischen den Punkten Options, Continue und Exit navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der Options-Button öffnet ein “Options”-Menü in dem der Spieler die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen können.
 Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
+
+![](https://user-images.githubusercontent.com/100286052/167379979-a6926610-6c42-4331-b1be-f2d0435f7b8e.png)
+Erste Version eines Pause Menüs
+
+
 ## 6.1.3 **Game Over** Screen
 **You got shroomed.**
 - I want to try again.
