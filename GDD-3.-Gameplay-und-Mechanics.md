@@ -70,13 +70,7 @@ Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unser
 Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
 
 # 3.3 Game Options
-- Volume: Schieberegler für die Lautstärke, inklusiver sub-regler für Musik, Ambient und SFX. Skala von 0 bis 100.
-- GUI Flavor: Auswahl von Farbe für UI Elemente, Auswahl zwischen verschiedenen Pastellfarben wie Rot, Braun, Gelb, Grün, Blau, Violet und Kontrast.
-- Dyslexia Font (Low Prio): Erlaubt es die Schriftart aller Menüs in eine Dyslexie-freundliche Schriftart zu ändern. (Ohne Scherz, Comic Sans MS ist die weitverbreitetste Schriftart, welche sich für Dyslexiker eignet.)
-- Arachnophobia Mode: Modus der Spinnen o.Ä. Tiere maskiert. Momentan keine geplant.
-- HoH-Assistance: (Low Prio) Visualisiert Audio-cues. Momentan sind keine Audio-cues geplant.
-- Extra High Contrast (Low Prio) Erhöht den Kontrast von NPCs Text Sounds Erlaubt das umstellen von Sounds, die beim Schreiben einer Textblase ertönen. Optionen sind “Blabbering”(wie in Banjo-Kazooie oder Undertale), “Typewriter” (Wie in den Fire Emblem GBA teilen) oder “Silent”.
-- Left Hand Mode: HUD Elemente wie die Inventar-Tasche werden statt in der rechten unteren Ecke in der linken unteren Ecke angezeigt.
+Momentan sind keine Game Options geplant
 
 # 3.4 Replaying and Saving
 Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
