@@ -67,7 +67,11 @@ Erste Edition des Fight Screen Mock-Ups
 ![](https://cdn.discordapp.com/attachments/958703358414323724/971811253251092491/IMG_3179.png)  
 Zweite Edition des Fight Screen Mock-Ups
 
+
+![](https://user-images.githubusercontent.com/100286052/167379979-a6926610-6c42-4331-b1be-f2d0435f7b8e.png)
+Erste Version eines Pause Menüs
   
+
 # 9.4 Sprites  
    
 ## 9.4.1 Charakter Sprites  
