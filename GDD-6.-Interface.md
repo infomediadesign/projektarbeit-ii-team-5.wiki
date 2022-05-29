@@ -39,7 +39,8 @@ Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik üb
 
 Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inventar diegetisch symbolisiert. Ist das Inventar gechlossen, zeigt es einen geschlossenen Rucksack, ist das Inventar geöffnet einen offenen.
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagOpen.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagClosed.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagClosed.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagOpen.png) 
+
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
 Der Spieler kann je nach Wahl mit der Tastatur oder mit einem Controller spielen. 
