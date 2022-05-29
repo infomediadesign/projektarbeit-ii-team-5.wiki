@@ -34,6 +34,8 @@ Auf dem Roaming Screen der die Spielwelt in top-down Perspektive zeigt ist auße
 Als einziges HUD-Element befindet sich in der unteren rechten Ecke ein kleines Beutel-Icon. Dieses wird zu einem geöffneten Beutel wenn das Inventar per Knopfdruck oder Mausklick geöffnet wird.
 ### 6.1.4.2 Inventory
 Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Liste mit kurzer Beschreibung und Icon an.
+https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/InventoryBlank.png
+https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagOpen.png https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagClosed.png
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
 Der Spieler kann je nach Wahl mit der Tastatur oder mit einem Controller spielen. 
