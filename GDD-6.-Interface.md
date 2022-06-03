@@ -43,7 +43,7 @@ Folgende Grafiken sind Beispiele für Items die im Inventar angezeigt werden kö
 
 Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inventar diegetisch symbolisiert. Ist das Inventar gechlossen, zeigt es einen geschlossenen Rucksack, ist das Inventar geöffnet einen offenen.
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagClosed.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagOpen.png) 
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagClosed_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagOpen_Wiki.png) 
 
 ### 6.1.4.2 Map
 Die Map kann aus dem Inventar per Knopfdruck aufgerufen werden und legt sich ebenfalls als Grafik über den Roaming Screen. Es zeigt ...
