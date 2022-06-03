@@ -37,7 +37,9 @@ Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik üb
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/InventoryBlank.png)
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/ControlsUndScreens.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/Items/Heilbeeren.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/Items/Seifenblase.png)
+Folgende Grafiken sind Beispiele für Items die im Inventar angezeigt werden können:
+
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/DirtBomb_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Heidelbeere_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Seifenblase_Wiki.png)
 
 Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inventar diegetisch symbolisiert. Ist das Inventar gechlossen, zeigt es einen geschlossenen Rucksack, ist das Inventar geöffnet einen offenen.
 
