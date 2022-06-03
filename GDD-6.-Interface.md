@@ -33,13 +33,16 @@ Auf dem Roaming Screen findet das Haupt-Spielgeschehen statt und der Spieler int
 Auf dem Roaming Screen der die Spielwelt in top-down Perspektive zeigt ist außerdem der Spielercharakter “Blaise” zu sehen. HUD-Elemente wie eine Lebens- oder Mana-Anzeige sowie Mini-Map sind bei uns bisher noch nicht geplant.
 Als einziges HUD-Element befindet sich in der unteren rechten Ecke ein kleines Beutel-Icon. Dieses wird zu einem geöffneten Beutel wenn das Inventar per Knopfdruck oder Mausklick geöffnet wird.
 ### 6.1.4.2 Inventory
-Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Liste mit kurzer Beschreibung und Icon an.
+Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Items an, wenn sich die Auswahl über einem dieser befindet wird eine Beschreibung eingeblendet.
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/InventoryBlank.png)
 
 Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inventar diegetisch symbolisiert. Ist das Inventar gechlossen, zeigt es einen geschlossenen Rucksack, ist das Inventar geöffnet einen offenen.
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagClosed.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/BagOpen.png) 
+
+### 6.1.4.2 Map
+Die Map kann aus dem Inventar per Knopfdruck aufgerufen werden und legt sich ebenfalls als Grafik über den Roaming Screen. Es zeigt ...
 
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
