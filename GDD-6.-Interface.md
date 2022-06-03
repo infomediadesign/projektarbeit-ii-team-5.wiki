@@ -63,7 +63,7 @@ In der Welt öffnet dieser Knopf das Inventar, im Titel-Bildschirm öffnet er de
 **Knopf 4 (Y)**  
 In der Welt öffnet dieser Knopf die Options, im Inventar öffnet dieser Knopf die Map.  
 
-![]https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/ControlsUndScreens.png
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/ControlsUndScreens.png)
 
 
 # 6.3 Audio, music, sound effects 
