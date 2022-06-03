@@ -51,15 +51,20 @@ Jegliche Steuerelemente reichen Binär aus, dh. Maus oder Analogsticks werden ni
 Es werden ein DPAD bzw Tastenquartett und 4 weitere Tasten benötigt.  
 _In folgenden Absätzen werden Tastenbezeichnungen auf Basis eines XBOX Controllers verwendet._  
 **Quartett (D-Pad)**  
-Das DPAD wird verwendet, um den Spieler durch die Welt zu bewegen oder den Cursor in Menüs zu bewegen.  
+Das DPAD wird verwendet, um den Spieler durch die Welt zu bewegen oder den Cursor in Menüs zu bewegen.
+**WASD**
+Beim Druck von W bewegt sich der Spieler nach oben, bei A nach links, bei D nach rechts und bei S nach unten.  
 **Knopf 1 (A)**  
 In der Welt wird der Knopf verwendet um mit Objekten oder NPCs vor dem Spieler zu interagieren, in Menüs zum Bestätigen.  
 **Knopf 2 (B)**  
 In der Welt wird der Knopf verwendet um zu Sprinten, in Menüs zum Abbrechen.  
 **Knopf 3 (X)**  
-In der Welt öffnet dieser Knopf die Karte, in Menüs eignet sich dieser für Sekundärfunktionen, wie zb. eine genauere Erklärung von Elementen.  
+In der Welt öffnet dieser Knopf das Inventar, im Titel-Bildschirm öffnet er der Credits.  
 **Knopf 4 (Y)**  
-In der Welt öffnet dieser Knopf das Hauptmenü, in Menüs schließt dieser Knopf das Menü sofort falls möglich.  
+In der Welt öffnet dieser Knopf die Options, im Inventar öffnet dieser Knopf die Map.  
+
+![]https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/ControlsUndScreens.png
+
 
 # 6.3 Audio, music, sound effects 
 
