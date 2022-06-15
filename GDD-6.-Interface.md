@@ -10,18 +10,8 @@ In unserem Home-Menu kann der Spieler auswählen ein bereits angefangenes Game w
 Außerdem kann der Spieler durch den Options Button ein Options-Menü öffnen, in dem der er die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen kann.
 Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
 Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unserem Team mit zugehörigen Namen und Aufgaben angezeigt.
-## 6.1.2 Pause Screen
-- Options
-- Continue
-- Exit  
-In unserem Pause-Menü kann der Spieler zwischen den Punkten Options, Continue und Exit navigieren. Continue und Exit bringen den Spieler dabei jeweils wieder auf den Gameplay beziehungsweise den Home-Screen. Der Options-Button öffnet ein “Options”-Menü in dem der Spieler die Lautstärke von Musik, Ambiente und SFX jeweils auf einem Regler von 0 bis 100 einstellen können.
-Des Weiteren können die Spieler hier die Farbelemente der GUI Elemente aus verschiedenen voreingestellten “Flavours” auswählen.
 
-![](https://user-images.githubusercontent.com/100286052/167379979-a6926610-6c42-4331-b1be-f2d0435f7b8e.png)
-Erste Version eines Pause Menüs
-
-
-## 6.1.3 **Game Over** Screen
+## 6.1.2 **Game Over** Screen
 **You got shroomed.**
 - I want to try again.
 - I quit.  
@@ -32,7 +22,8 @@ Auf dem Roaming Screen findet das Haupt-Spielgeschehen statt und der Spieler int
 ### 6.1.4.1 Overworld
 Auf dem Roaming Screen der die Spielwelt in top-down Perspektive zeigt ist außerdem der Spielercharakter “Blaise” zu sehen. HUD-Elemente wie eine Lebens- oder Mana-Anzeige sowie Mini-Map sind bei uns bisher noch nicht geplant.
 Als einziges HUD-Element befindet sich in der unteren rechten Ecke ein kleines Beutel-Icon. Dieses wird zu einem geöffneten Beutel wenn das Inventar per Knopfdruck oder Mausklick geöffnet wird.
-### 6.1.4.2 Inventory
+
+### 6.1.3.1 Inventory
 Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Items an, wenn sich die Auswahl über einem dieser befindet wird eine Beschreibung eingeblendet.
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/InventoryBlank.png)
@@ -45,7 +36,7 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagClosed_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagOpen_Wiki.png) 
 
-### 6.1.4.2 Map
+### 6.1.3.1 Map
 Die Map kann aus dem Inventar per Knopfdruck aufgerufen werden und legt sich ebenfalls als Grafik über den Roaming Screen. Es zeigt ...
 
 # 6.2 Control System  
