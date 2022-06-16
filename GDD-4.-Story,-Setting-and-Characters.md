@@ -8,7 +8,7 @@
 
 ## 4.2.2 Areas
 
-*Dorf der Waldbewohner/Lichtung*
+**Dorf der Waldbewohner/Lichtung**
 Das Dorf der Waldgeister liegt auf einer Lichtung abseits der Pfade, verborgen von Büschen und Bäumen und geschützt vor bösen Blicken. Hier tummeln sich die verschiedensten Tierchen im Schatten der großen Eiche die das Zuhause für einen Großteil der Bewohner
 
 
