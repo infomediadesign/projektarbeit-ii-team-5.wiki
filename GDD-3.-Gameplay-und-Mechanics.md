@@ -85,6 +85,7 @@ Momentan sind keine Game Options geplant
 Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
 
 # 3.5  Symmetrie-/Asymmetrie-Aspekte im Spiel
+Das Spiel ist vom grundlegenden Prinzip her symmetrisch aufgebaut. Der einzige asymmetrische Aspekt des Spiels ist die Verteilung und die Dropchance des Loots, welcher mehreren Loottabellen folgt.
 
 # 3.6 Cheats and Easter Eggs
 Im Dorf gibt es kleinen Pilz welchen der Spieler streicheln kann. Tut der Spieler das 15 mal erhält er einen geheimen Gegenstand. Dieses Geheimnis wird in einem optionalen Dialog erklärt. “Make sure to give Gub lots of pats, he loves them!”
