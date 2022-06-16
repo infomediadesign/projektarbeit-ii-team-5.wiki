@@ -1,7 +1,14 @@
 # 3.1 Gameplay 
 
 ## 3.1.1 Game Progression
+### 3.1.1.1 Game Progression
 Die Spieler erfahren ihre Progression anhand mehrerer Punkte je länger sie spielen, hierzu zählen Story, Landschaft und die Anzahl der geretteten Dorfbewohner und der geöffneten Rätsel, die sie im Laufe des Spiels freischalten können. Die Progression der Story wird durch das Erhalten von Informationen vorangetrieben, die der Spieler durch Interaktion mit NPCs freischalten kann. Zum Einen sind dies Informationen über ihren Boss Gegner im finalen Akt des Spiels, zum Anderen sind es Informationen über die Lage des Tempels und die Distanz zu diesem. Die Progression in Relation zur Entfernung zum großen Tempel ist in der Landschaft deutlich abzulesen. Am Anfang, wenn die Distanz zum Tempel weit ist, sieht die Landschaft noch normal und grünlich aus. Je kürzer die Distanz zum Tempel, desto „infizierter“ erscheint der Wald. Diese Infektion äußert sich durch zwei Faktoren: zum Einen lässt sich vermehrtes Pilzwachstum feststellen, zum Anderen ist eine anfangs subtile und gegen Ende deutliche Verfärbung des Environments von grünlichen Farbtönen zu einem pink und türkisem Farbschema. Die dritte Äußerung der Progression spiegelt sich in der Anzahl der Dorfbewohner, welche gerettet (oder besiegt) wurden, und den mit ihrer Hilfe geöffneten Rätsel, die im Level platziert sind, wieder. Diese Progressionsäußerung fällt aber weniger auf als die anderen Beiden, da Spielern die genaue Zahl der verbleibenden Bewohner und Rätsel in ihren ersten Durchläufen nicht bekannt oder klar ist. Demnach werden nur Spieler, die das Spiel bereits gespielt haben, diese Progression für sich erkennen. 
+
+## 3.1.2 Heranführung des Spielers an Herausforderungen
+
+## 3.1.3 Prinzipielle Leveldramaturgie und Levelabfolge
+
+## 3.1.4  Obstacle-Planung (Auftreten von Obstacles in der Gesamtdramaturgie)
 
 ## 3.1.2 Mission and Challenge Structure
 Die Hauptaufgabe des Spielers ist es, die anderen Dorfbewohner zu besiegen und wenn gewünscht anschließend zu heilen. Nach der Erkenntnis, in welcher Gefahr der Wald schwebt wird dies aber durch das Ziel, den ganzen Wald vor dem über-bedrohlichen Bösen Endgegner zu retten, abgelöst. Als zusätzliche, aber weniger prominente, Challenge können die Spieler versuchen alle infizierten Waldbewohner zu retten und mit deren Hilfe die versteckten Rätsel zu lösen. Der Clou hierbei ist die Tatsache, dass der Hauptcharakter Blaze am Ende eines Kampfes noch HP übrig haben muss um den besiegten infizierten Dorfbewohner zu heilen. 
