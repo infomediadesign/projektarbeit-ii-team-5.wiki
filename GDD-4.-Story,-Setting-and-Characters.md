@@ -19,18 +19,18 @@ Der von pinken Pilzen und Kristallen überwucherte Tempel liegt tief im Wald, au
 
 
 ## 4.2.3 Characters
-Fuchs (Main Character) 
+Fuchs (Main Character)  
 Der Seelenfeuerfuchs Blaise ist der Hauptcharakter und Held des Spiels. Mit seinen Heilkräften dient er als Mage/Support. Selbst besitzt er allerdings keine weiteren starken Attacken.
 Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergiftung geheilt werden. Sollte der Gegner nicht geheilt werden können, gilt er in diesem Spielstand als verloren und kann in keinen weiteren Puzzles zur Hilfe kommen. 
 
-Hirsch/Elch 
+Hirsch/Elch  
 Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert. 
 
-Vogel 
+Vogel  
 Der kleine Donner-/Elektrizitätsvogel Lynn fliegt stets über unsere Kopfe hinweg und kann uns so Tipps für versteckte Items geben. Er selbst ist jedoch zu schwach um die Items tragen zu können. Einmal pro Fight kann Lynn einen Blitz vom Himmel schießen lassen, welcher eine menge Schaden verursacht und darum einen langen cool-down benötigt. 
 Der Vogel hat sich in einem Geheimgang versteckt. Dadurch finden wir als Spieler den ersten Geheimgang.
 
-Schleiereule 
+Schleiereule  
 Athene ist eine weise Eule, die ein wachsames Auge über die Geschehnisse des Waldes hat. Als Vorsitzende des Dorfes wird sie für jedes Problem konsultiert.
 
 Igor der falsche Hase  
