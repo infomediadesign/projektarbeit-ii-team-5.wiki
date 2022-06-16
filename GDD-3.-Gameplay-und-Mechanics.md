@@ -5,10 +5,13 @@
 Die Spieler erfahren ihre Progression anhand mehrerer Punkte je länger sie spielen, hierzu zählen Story, Landschaft und die Anzahl der geretteten Dorfbewohner und der geöffneten Rätsel, die sie im Laufe des Spiels freischalten können. Die Progression der Story wird durch das Erhalten von Informationen vorangetrieben, die der Spieler durch Interaktion mit NPCs freischalten kann. Zum Einen sind dies Informationen über ihren Boss Gegner im finalen Akt des Spiels, zum Anderen sind es Informationen über die Lage des Tempels und die Distanz zu diesem. Die Progression in Relation zur Entfernung zum großen Tempel ist in der Landschaft deutlich abzulesen. Am Anfang, wenn die Distanz zum Tempel weit ist, sieht die Landschaft noch normal und grünlich aus. Je kürzer die Distanz zum Tempel, desto „infizierter“ erscheint der Wald. Diese Infektion äußert sich durch zwei Faktoren: zum Einen lässt sich vermehrtes Pilzwachstum feststellen, zum Anderen ist eine anfangs subtile und gegen Ende deutliche Verfärbung des Environments von grünlichen Farbtönen zu einem pink und türkisem Farbschema. Die dritte Äußerung der Progression spiegelt sich in der Anzahl der Dorfbewohner, welche gerettet (oder besiegt) wurden, und den mit ihrer Hilfe geöffneten Rätsel, die im Level platziert sind, wieder. Diese Progressionsäußerung fällt aber weniger auf als die anderen Beiden, da Spielern die genaue Zahl der verbleibenden Bewohner und Rätsel in ihren ersten Durchläufen nicht bekannt oder klar ist. Demnach werden nur Spieler, die das Spiel bereits gespielt haben, diese Progression für sich erkennen. 
 
 ## 3.1.2 Heranführung des Spielers an Herausforderungen
+Der Spieler wird durch ein Tutorial Level an alle Spielmechaniken und Herausforderungen herangebracht. Die Level selber sollen den Spieler darauf hinweisen, wie er Probleme und Rätsel lösen kann. Dies geschieht durch geschickt platzierte Objekte im Environment oder Textboxen, die bei Interaktion erscheinen und Hinweise liefern.
 
 ## 3.1.3 Prinzipielle Leveldramaturgie und Levelabfolge
+Im Anschluss zum Tutorial, welches den Spieler in Geschichte und Gameplay einführt, ist jede Stage des Infizierten Waldes, (Normaler Wald, Infizierter Wald, komplett Infizierter Wald) ein eigenständiges Level. Seinen Höhepunkt findet das Spiel im letzten Level, dem Infizierten Tempel, von welchem die Infektion ausging. Anschließend schließt sich der Kreis in dem sich der Spieler im Startgebiet des Tutorials, in Form eines Epiloges wiederfindet.
 
 ## 3.1.4  Obstacle-Planung (Auftreten von Obstacles in der Gesamtdramaturgie)
+Bosse sind unser primäres Hindernis in der Gesamtdramaturgie. Sie Kennzeichnen wichtige Etappen des Spieles. Die Anzahl sowie Stärke steigert sich mit jedem Level. Rätsel bilden kleinere Hindernisse und frischen das Gameplay auf.
 
 ## 3.1.2 Mission and Challenge Structure
 Die Hauptaufgabe des Spielers ist es, die anderen Dorfbewohner zu besiegen und wenn gewünscht anschließend zu heilen. Nach der Erkenntnis, in welcher Gefahr der Wald schwebt wird dies aber durch das Ziel, den ganzen Wald vor dem über-bedrohlichen Bösen Endgegner zu retten, abgelöst. Als zusätzliche, aber weniger prominente, Challenge können die Spieler versuchen alle infizierten Waldbewohner zu retten und mit deren Hilfe die versteckten Rätsel zu lösen. Der Clou hierbei ist die Tatsache, dass der Hauptcharakter Blaze am Ende eines Kampfes noch HP übrig haben muss um den besiegten infizierten Dorfbewohner zu heilen. 
@@ -20,7 +23,7 @@ Wir wollen unsere Rätsel vor allem Enviroment-based aufbauen, hier einige Beisp
 - Labyrinth in dem es dunkel ist und der Spieler nur wenige Tiles weit sehen kann, auf der Lichtung vor dem Labyrinth zeigt die Lösung der Laufrichtung in Helligkeitsstufen
 - ein Baum muss über einen Fluss geworfen werden um ihn zu überqueren → dafür wird ggf ein geretteter Waldbewohner gebraucht
 - Waldlichtungs-Rätsel, laufe 4 mal in die richtige Richtung (sound Hinweis) sobald der falsche Weg gewählt wird geht es von vorne los, bis man 4 mal in Folge den richtigen Weg gewählt hat.
-
+- Rätselgegenstände können durch Interaktionen mit Npc´s und der Umgebung erhalten werden, um die dazugehörigen Rätsel zu lösen.
 
 ## 3.1.4 Objectives
 Das Haupt-Objektiver des Spielers ist das Ableben von Blaize zu vermeiden, damit Bewohner am Ende des Kampfes geheilt werden können. Das Heilen von Bewohnern sorgt schließlich für ein schöneres Ende und den Erhalt von Secrets sowie das Lösen einiger Rätsel. 
