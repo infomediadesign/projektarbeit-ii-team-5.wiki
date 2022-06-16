@@ -1,5 +1,5 @@
 # 4.1 Story und Narrative
-##4.1.1 Kurzbeschreibung von Lore, World, Environmental 
+##4.1.1 Kurzbeschreibung von Lore
 ##4.1.2 Ziel-/Konfliktdarstellung, zugrundeliegende Dramaturgie (2-Satz-Prinzip)
 
 # 4.2 Game World
