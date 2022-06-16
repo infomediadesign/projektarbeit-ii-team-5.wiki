@@ -20,28 +20,20 @@ Der von pinken Pilzen und Kristallen überwucherte Tempel liegt tief im Wald, au
 
 ## 4.2.3 Characters
 Fuchs (Main Character) 
-Blaise 
-Mage/Support --> Heilkräfte, sowas wie Status-Effekte aber sonst keine starken Attacken 
-Seelenfeuer-Fuchs 
-Nur wenn am Ende des Fights der Fuchs noch steht, kann der Gegner geheilt werden. Geht der Fuchs vorher down, dann kann der Gegner nicht geheilt werden und kann später auch nicht bei Puzzles helfen. 
+Der Seelenfeuerfuchs Blaise ist der Hauptcharakter und Held des Spiels. Mit seinen Heilkräften dient er als Mage/Support. Selbst besitzt er allerdings keine weiteren starken Attacken.
+Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergiftung geheilt werden. Sollte der Gegner nicht geheilt werden können, gilt er in diesem Spielstand als verloren und kann in keinen weiteren Puzzles zur Hilfe kommen. 
 
 Hirsch/Elch 
-Kaya 
-Attack/Tank --> hauptsächlich physische Angriffe, viel HP (mit dem Geweih DURCH die Gegner) 
-Birken-Blumen-Fell 
-Der Freund den wir am Anfang suchen 
+Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert. 
 
 Vogel 
-Lynn 
-Kann fliegen --> scouted von Oben und kann uns Tipps für versteckte Items geben, ist aber zu klein um diese zu tragen und sieht auch die Geheimgänge die hinführen nicht weil er von oben guckt 
-Donner/Elektrizitäts-Vogel --> das hat Mega den cool-down, nur ein mal pro Fight? 
-Der Vogel hat sich in einem Geheimgang versteckt, dadurch finden wir als Spieler den ersten Geheimgang 
+Der kleine Donner-/Elektrizitätsvogel Lynn fliegt stets über unsere Kopfe hinweg und kann uns so Tipps für versteckte Items geben. Er selbst ist jedoch zu schwach um die Items tragen zu können. Einmal pro Fight kann Lynn einen Blitz vom Himmel schießen lassen, welcher eine menge Schaden verursacht und darum einen langen cool-down benötigt. 
+Der Vogel hat sich in einem Geheimgang versteckt. Dadurch finden wir als Spieler den ersten Geheimgang.
 
-Weise alte Eule 
 Schleiereule 
-Heißt Athene 
-Vorsitzende des Dorfes, weiß "alles" und wird für jedes Problem konsultiert 
+Athene ist eine weise Eule, die ein wachsames Auge über die Geschehnisse des Waldes hat. Als Vorsitzende des Dorfes wird sie für jedes Problem konsultiert.
 
-Igor der falsche Hase
+Igor der falsche Hase  
+Der kleine süße Hase spielt schon zu beginn gute Miene zum falschen Spiel. Hinterlistig schickt er uns in den Wald, um uns loszuwerden und bringt somit den Stein für unser Abenteuer ins Rollen. Was niemand weiß, später werden wir ihm wieder begegnen...
 
 Shroomboi
