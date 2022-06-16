@@ -63,10 +63,12 @@ Angerichteter Schaden wird berechnet mit folgender Formel:
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972894266386944010/Screenshot_304.png)  
 
 
-## 3.2.6 Economy
+## 3.2.6 Loot
+
+## 3.2.7 Economy
 Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben. 
 
-## 3.2.7 Screen Flow
+## 3.2.8 Screen Flow
 Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
 
 # 3.3 Game Options
