@@ -70,7 +70,20 @@ Angerichteter Schaden wird berechnet mit folgender Formel:
 ![](https://cdn.discordapp.com/attachments/916007876609310792/972894266386944010/Screenshot_304.png)  
 
 
-## 3.2.6 Loot
+## 3.2.6 Loot 
+Der Begriff Loot beschreibt in diesem Spiel Items, welche während der Kampfphase eingesetzt werden können. Sie werden in folgende Kategorien   eingeordnet :
+- Healing (heilt eines der Partymitglieder)
+- Buff
+- Debuff
+
+Loot kann durch Kiste, Kämpfe und Interaktionen erhalten werden und dienen dem Spieler als Hilfe, Dabei wird Loot immer aus einem Pool von Gegenständen zufällig geholt welcher sich nach Level, Level Fortschritt, Gegner und Secrets unterscheidet. Die Items die so erhalten werden können, sollen dem Spieler kurzzeitig Vorteile bringen.
+
+Je nach Wirkungsdauer oder Wirkungsstärke, werden die alle Items einer Wertigkeitskategorie zugewiesen :
+- common
+- rare
+- unique
+
+Innerhalb dieser Kategorien werden den zugehörigen Items Prozentzahlen zugewiesen, um so eine Loottabelle zu erstellen, welche die Dropchance angibt. Jedem Gegner und jeder Kiste, wird eine dieser Kategorien zugewiesen, so dass diese nur Items einer bestimmten Kategorie droppen können, welche dann durch die Loottabelle bestimmt werden.
 
 ## 3.2.7 Economy
 Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unsere Waldbewohner in einer nicht-materialistischen Gesellschaft leben. 
