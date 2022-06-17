@@ -1,10 +1,9 @@
 #5.3.1 Tile-Atlas des Levels
 
 #5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte
+
+#5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei  
 ![lvl1](https://user-images.githubusercontent.com/100286052/174293142-e42f1a93-585c-4646-9304-e23f380fa57a.png)
-
-
-#5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei
 
 #5.3.4 Levelbeschreibung (nach Erstellung löschen: Text abschnitte begleitend mit den Räumen machen)  
 Das erste Level soll im Anschluss zum Tutorial den Spieler weiter beim Einstieg unterstützen, Schwierigkeit sowie Gegner Zahl sind geringer als in späteren Leveln, das Level selbst soll dem Spieler durch klug platzierte Feinde oder Objekte Hinweise weiterleiten, mit denen der Spieler durch das Level geführt wird. Der Waldabschnitt und damit das Tileset bleiben hierbei überwiegend grün und deuten lediglich im letzten Rätsel mit wenigen pinken Akzenten den nächsten Level und stärker infizierten Wald an.
