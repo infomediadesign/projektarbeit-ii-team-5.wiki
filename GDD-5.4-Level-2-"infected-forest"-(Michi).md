@@ -30,7 +30,12 @@ Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine klein
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457740291076146/Level_2_abschnitt_2.png)  
   
-  
+Der zweite Abschnitt besteht aus zwei größeren Bereichen. Er bietet dem Spieler die Möglichkeit sich auf den ersten Bossfight des Levels vorzubereiten.  
+Der erste Bereich ist eine Lichtung mit einem Brunnen. Diese wird von zwei Gegnern bewacht. Die Spieler können mit dem Brunnen interagieren, woraufhin ihnen ein Dialogfeld eröffnet wird, welches sie darauf hinweist, dass am Grunde ein Objekt liegt, welches interessant aussieht, sie es allerdings nicht erreichen können und Hilfe brauchen um es zu bekommen.  
+Der Übergang zu Bereich zwei ist wieder intuitiv rechts.  
+Der zweite Bereich ist ein Gang, welcher aus aus einem sich fünffach wiederholender Raum besteht, welcher fast komplett identisch aufgebaut ist. Die Wiederholung soll den Spieler überlegen lassen, warum das passiert und soll so vor dem Bossfight Spannung aufbauen.  
+In einem der Räume können erkundende Spieler einen Geheimraum mit einer Lootkiste finden.  
+Der Übergang zu Abschnitt 3 ist am Ende des Ganges leicht zu finden.
   
 **Abschnitt 3 : Feenring-Lichtung & Bossfight Nr.1**  
   
