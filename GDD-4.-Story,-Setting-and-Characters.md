@@ -45,8 +45,7 @@ Der von pinken Pilzen und Kristallen überwucherte Tempel liegt tief im Wald, au
 Blaise (Main Character)  
 Der Seelenfeuerfuchs Blaise ist der Hauptcharakter und Held des Spiels. Mit seinen Heilkräften dient er als Mage/Support. Selbst besitzt er allerdings keine weiteren starken Attacken.
 Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergiftung geheilt werden. Sollte der Gegner nicht geheilt werden können, gilt er in diesem Spielstand als verloren und kann in keinen weiteren Puzzles zur Hilfe kommen.
-![] (https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Player_Front_Wiki.png)
-![] (https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Player_Back_Wiki.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Player_Front_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Player_Back_Wiki.png)
 
 Hirsch/Elch  
 Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert. 
