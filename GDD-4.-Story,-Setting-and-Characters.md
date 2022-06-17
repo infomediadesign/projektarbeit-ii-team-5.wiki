@@ -19,7 +19,7 @@ Auf dem Dorfplatz finden wir die geretteten Dorfbewohner in einem großen Käfig
 Der wahre Boss-Fight beginnt gegen das Kaninchen mit Pilz-Kräften.   
 Je nach Ausgang des Kampfes entwickelt sich die Geschichte weiter. 
 
-**Epilog**
+**Epilog**  
 So oder so, das Dorf ist gerettet und die Bewohner feiern ein gemeinsames Fest, bei dem die Spieler mit jedem Bewohner reden können, welche sie gerettet haben. Je nachdem wie viele gerettet haben, desto fröhlicher die Stimmung: Die die nicht gerettet wurden haben leere Plätze mit reserviert-Karten und deren Beschreibung. 
   
 ## 4.1.2 Ziel-/Konfliktdarstellung  
