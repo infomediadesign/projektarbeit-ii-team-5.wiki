@@ -1,6 +1,6 @@
 # 4.1 Story und Narrative
 ##4.1.1 Kurzbeschreibung von Lore  
-##4.1.2 Ziel-/Konfliktdarstellung
+##4.1.2 Ziel-/Konfliktdarstellung  
 Ziel des Spieles ist das Retten des Waldes und dessen Bewohner vor der vorranschreitenden Infektion. Der Spieler hat am Ende von Kämpfen die Option, den bekämpften Waldbewohner zu heilen, sofern Blaize den Kampf übersteht, andernfalls stirbt der Waldbewohner, was letztendlich zu einem anderen Ende führt.
 
 # 4.2 Game World
