@@ -23,7 +23,7 @@ Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animat
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457739980701766/Level_2_abschnitt_1.png)  
   
-Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnponts, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.    
+Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnpoints, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.    
   
 
 
