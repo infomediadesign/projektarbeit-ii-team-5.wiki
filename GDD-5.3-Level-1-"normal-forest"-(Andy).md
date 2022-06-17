@@ -1,6 +1,8 @@
 #5.3.1 Tile-Atlas des Levels
 
 #5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte
+![lvl1](https://user-images.githubusercontent.com/100286052/174293142-e42f1a93-585c-4646-9304-e23f380fa57a.png)
+
 
 #5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei
 
