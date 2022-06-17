@@ -49,10 +49,12 @@ Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergi
 
 Hirsch/Elch  
 Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert. 
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Elch_Wiki.png)
 
 Vogel  
 Der kleine Donner-/Elektrizitätsvogel Lynn fliegt stets über unsere Kopfe hinweg und kann uns so Tipps für versteckte Items geben. Er selbst ist jedoch zu schwach um die Items tragen zu können. Einmal pro Fight kann Lynn einen Blitz vom Himmel schießen lassen, welcher eine menge Schaden verursacht und darum einen langen cool-down benötigt. 
 Der Vogel hat sich in einem Geheimgang versteckt. Dadurch finden wir als Spieler den ersten Geheimgang.
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Birb_Wiki.png)
 
 Schleiereule  
 Athene ist eine weise Eule, die ein wachsames Auge über die Geschehnisse des Waldes hat. Als Vorsitzende des Dorfes wird sie für jedes Problem konsultiert.
