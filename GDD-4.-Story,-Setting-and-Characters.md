@@ -36,5 +36,5 @@ Athene ist eine weise Eule, die ein wachsames Auge über die Geschehnisse des Wa
 Igor der falsche Hase  
 Der kleine süße Hase spielt schon zu beginn gute Miene zum falschen Spiel. Hinterlistig schickt er uns in den Wald, um uns loszuwerden und bringt somit den Stein für unser Abenteuer ins Rollen. Was niemand weiß, später werden wir ihm wieder begegnen...
 
-Shroomboi
+Shroomboi  
 Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es gibt viele, sie sind müde, verspielt aber vor allem verpeilt. Die Shroombois überraschen den Spieler an den unerwartetsten ecken. Sie mögen Streicheleinheiten, wenn man es jedoch übertreibt können merkwürdige Dinge geschehen...
