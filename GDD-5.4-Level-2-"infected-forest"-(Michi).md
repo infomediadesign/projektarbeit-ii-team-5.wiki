@@ -24,6 +24,7 @@ Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animat
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457739980701766/Level_2_abschnitt_1.png)  
   
 Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnponts, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.    
+  
 
 
   
@@ -37,6 +38,7 @@ Der Übergang zu Bereich zwei ist wieder intuitiv rechts.
 Der zweite Bereich ist ein Gang, welcher aus aus einem sich fünffach wiederholender Raum besteht, welcher fast komplett identisch aufgebaut ist. Die Wiederholung soll den Spieler überlegen lassen, warum das passiert und soll so vor dem Bossfight Spannung aufbauen.  
 In einem der Räume können erkundende Spieler einen Geheimraum mit einer Lootkiste finden.  
 Der Übergang zu Abschnitt 3 ist am Ende des Ganges leicht zu finden.  
+  
 
   
 **Abschnitt 3 : Feenring-Lichtung & Bossfight Nr.1**  
@@ -52,7 +54,9 @@ Nachdem auch dieser Kampf beendet wurde, werden die Spieler mit einer Lootkiste 
 Am Ende dieser finden die Spieler den Übergang auf die Lichtung von Abschnitt 4. 
   
 Sollten die Spieler die Kröte geheilt haben, so kann die geheilte Kröte nun am Brunnen angetroffen werden, um ihnen zu helfen das Objet aus dem Brunnen zu hohlen, welches sich als  hochklassiges Item herausstellt.
+    
   
+
 **Abschnitt 4 : Wegkreuzung**  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457740932796446/Level_2_abschnitt_4.png)  
@@ -64,7 +68,9 @@ Nach genauerer Erkundung haben Spieler die Wahl zwischen zwei Wegen :
 - einem schmalen Gang am unteren Ende der Lichtung, welcher mysteriöser Wirken soll.  
   
 Je nach Entscheidung der Spieler, betreten sie nun Abschnitt 5 oder 6.
+    
   
+
 **Abschnitt 5 : Labyrinth**  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457741255770192/Level_2_abschnitt_5.png)    
@@ -82,7 +88,8 @@ Hier ist noch eine Alternativdarstelltung, welche den Zwischenraum zwischen den 
   
   
 Das Labyrinth ist mit Gegnern und Lootkisten gefüllt und endet im unteren rechten Eck. Es geht in den finalen Abschnitt über.
-  
+    
+
 **Abschnitt 6 : optionaler Waldweg**  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987462397637836830/Level_2_abschnitt_6.png)  
@@ -90,7 +97,8 @@ Das Labyrinth ist mit Gegnern und Lootkisten gefüllt und endet im unteren recht
 Obwohl der breitere Weg der Waldkreuzung zielführender wirken soll, ist er es nicht. Dieser gangartige Abschnitt besteht aus kleineren Lichtungen, welche eine Möglichkeit des Loot-farmings darstellt. Wählen die Spieler diesen Weg, werden sie allerdings trotzdem belohnt, und das nicht nur mit dem Droploot der Gegner.  
 Sie können auf der letzten Lichtung ein Schild finden, welches ihnen den genauen Weg durch das Labyrinth verrät.  
 Außerdem können sie eine Kiste finden. Um an diese zu kommen, brauchen sie allerdings wie am Brunnen Hilfe.
-  
+    
+
 **Abschnitt 7 : Letzte Lichtung & Bossfight Nr.2**  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457742216245339/Level_2_abschnitt_7.png)    
