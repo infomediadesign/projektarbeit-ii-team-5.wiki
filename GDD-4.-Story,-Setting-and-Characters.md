@@ -23,7 +23,7 @@ Je nach Ausgang des Kampfes entwickelt sich die Geschichte weiter.
 So oder so, das Dorf ist gerettet und die Bewohner feiern ein gemeinsames Fest, bei dem die Spieler mit jedem Bewohner reden können, welche sie gerettet haben. Je nachdem wie viele gerettet haben, desto fröhlicher die Stimmung: Die die nicht gerettet wurden haben leere Plätze mit reserviert-Karten und deren Beschreibung. 
   
 ## 4.1.2 Ziel-/Konfliktdarstellung  
-Ziel des Spieles ist das Retten des Waldes und dessen Bewohner vor der vorranschreitenden Infektion. Der Spieler hat am Ende von Kämpfen die Option, den bekämpften Waldbewohner zu heilen, sofern Blaize den Kampf übersteht, andernfalls stirbt der Waldbewohner, was letztendlich zu einem anderen Ende führt.
+Ziel des Spieles ist das Retten des Waldes und dessen Bewohner, vor der vorranschreitenden Infektion. Der Spieler hat am Ende von Kämpfen die Option, den bekämpften Waldbewohner zu heilen, sofern Blaize den Kampf übersteht, andernfalls stirbt der Waldbewohner, was letztendlich zu einem anderen Ende führt.
 
 # 4.2 Game World
 
