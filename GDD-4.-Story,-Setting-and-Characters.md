@@ -1,6 +1,28 @@
 # 4.1 Story und Narrative
-##4.1.1 Kurzbeschreibung von Lore  
-##4.1.2 Ziel-/Konfliktdarstellung  
+## 4.1.1 Kurzbeschreibung von Lore   
+ 
+*Tutorial/Prolog*
+Blaise der Feuerfuchs, sucht nach seinem Freund dem Hirsch Kaya, weil er nirgends zu finden ist. Nach einigem Rumfragen erzählt ihm das Kaninchen, dass er früh in den Wald gegangen sei und noch nicht zurückkam. 
+Blaise zieht los, um den Hirsch-Elch zu finden und entdecken ihn kurz darauf im Wald zwischen ein paar glühenden Pilzen. Der Hirsch selbst scheint von dem Glühen angesteckt.  Als der Hirsch ihn entdeckt, greift er Blaise einfach an allerdings nicht mit voller Kraft, weil er noch nicht komplett verwandelt ist und uns erkennt.  Er muss ihn besiegen und erschöpft und am Boden liegend erzählt er ihm hinterher, dass er merkte, dass etwas mit ihm nicht stimmt, seit er die Pilze berührt hat. Er schafft es ihn zu heilen und kehren zusammen ins Dorf zurück, langsam weil der Hirsch sehr schwach ist, jetzt. 
+Das Dorf ist verlassen, als sie ankommen. Das Kaninchen stürzt aus seinem Versteck und erzählt eine herzzerreißende Geschichte wie das Dorf überfallen wurde und es sich als einziges Retten konnte. Die anderen Bewohner wurden in den Wald in Richtung Tempel verschleppt. Bevor sie aufbrechen, holen sie noch Vorräte aus einem kleinen Geheimversteck. Darin sind neben den Items auch der Donnervogel Lynn zu finden, der sich riesig freut uns zu sehen und erzählt uns er habe gehört wie jemand ankam und die Bewohner verschleppt habe.
+Gemeinsam begeben sie sich auf eine Rettungsmission im Namen des Dorfes und seiner Bewohner. 
+
+*Wald-Level (aufgeteilt in mehrere Stufen)* 
+Wir erreichen den Wald und müssen immer tiefer in den Wald vordringen, wobei immer mehr pinke Pilze auftauchen. Wir befreien immer mehr infizierte Bewohner und jeder gibt uns ein anderes Detail und beschreiben den Dino den wir im Tempel finden. Über den Weg gibt es immer wieder Geheimgänge und Geheimverstecke, die sich, die aber mit Hilfe eines befreiten Bewohners geöffnet werden müssen. 
+Schließlich kommen wir auf die Lichtung, auf der der Tempel steht, der über und über von pinken Pilzen überwuchert. Hier betreten wir den Tempel. 
+ 
+*Tempel-Level* 
+Im Tempel-Vorraum begegnen wir dem letzten Bewohner, der Schleier-Eule Athene die, aus unbekannten Gründen nicht infiziert ist. Diese erzählt, dass sie sich nur noch erinnere, wie ein großer Dino ins Dorf gerannt kam. Bevor der Spieler noch mehr erfahren kann, bricht genau in diesem Moment eine Wand ein und der infizierte Dino stürmt in den Raum. Der Schleiereule flüchtet. 
+Es kommt zum End-Kampf. Je nach Ausgang des Kampfes kann der Spieler vom Dino Einiges erfahren. Bevor er ein viel erfahren kann, kommt die Schleiereule wieder rein und sagt, dass es einen Geheimgang zum Dorf gibt, mit dem man wieder zurück ins Dorf kommt. Der Dino fragt, ob er uns begleiten darf, weil er ja sonst kein Zuhause hat. 
+Nachdem man durch den Tunnel geht, kommt man im Kamin des Fuchsbaus wieder heraus. Das Innere des Baus sieht zerstört aus
+Auf dem Dorfplatz finden wir die geretteten Dorfbewohner in einem großen Käfig und außerdem auf diesem thronend… : das Kaninchen, dass sich in seine Mutanten-Form verwandelt hat. Es erzählt uns von seinem grandiosen bösen Plan die Herrschaft zu übernehmen.
+Der wahre Boss-Fight beginnt gegen das Kaninchen mit Pilz-Kräften. 
+Je nach Ausgang des Kampfes entwickelt sich die Geschichte weiter. 
+
+*Epilog*
+So oder so, das Dorf ist gerettet und die Bewohner feiern ein gemeinsames Fest, bei dem die Spieler mit jedem Bewohner reden können, welche sie gerettet haben. Je nachdem wie viele gerettet haben, desto fröhlicher die Stimmung: Die die nicht gerettet wurden haben leere Plätze mit reserviert-Karten und deren Beschreibung. 
+  
+## 4.1.2 Ziel-/Konfliktdarstellung  
 Ziel des Spieles ist das Retten des Waldes und dessen Bewohner vor der vorranschreitenden Infektion. Der Spieler hat am Ende von Kämpfen die Option, den bekämpften Waldbewohner zu heilen, sofern Blaize den Kampf übersteht, andernfalls stirbt der Waldbewohner, was letztendlich zu einem anderen Ende führt.
 
 # 4.2 Game World
