@@ -60,4 +60,13 @@ Igor der falsche Hase
 Der kleine süße Hase spielt schon zu beginn gute Miene zum falschen Spiel. Hinterlistig schickt er uns in den Wald, um uns loszuwerden und bringt somit den Stein für unser Abenteuer ins Rollen. Was niemand weiß, später werden wir ihm wieder begegnen...
 
 Shroomboi  
-Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es gibt viele, sie sind müde, verspielt aber vor allem verpeilt. Die Shroombois überraschen den Spieler an den unerwartetsten ecken. Sie mögen Streicheleinheiten, wenn man es jedoch übertreibt können merkwürdige Dinge geschehen...
+Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es gibt viele, sie sind müde, verspielt aber vor allem verpeilt. Die Shroombois überraschen den Spieler an den unerwartetsten Ecken. Sie mögen Streicheleinheiten, wenn man es jedoch übertreibt können merkwürdige Dinge geschehen...
+
+Egon, die Ente
+Egon ist einer der Waldbewohner, die von den Pilzen infiziert worden sind. Er ist unglücklich, da alles Wasser verschmutzt ist. Auf seiner Suche nach mehr Wasser, hat er sich hier her verlaufen. Einmal pro Kampf kann er ein Ei legen aus welchem ein mutiertes Küken auf den Gegner rennt. Dadurch ist der Gegner verängstigt und der Kampf kann verlassen werden.
+
+Eidechse mit Hörnern
+Kaku ist eine seltene Spezies der Eidechsen. Mit ihren feinen Hörnern kann sie feine Sträucher für den Spieler entfernen.  Auch ihr fehlt eine saubere Wasserquelle, weswegen sie nur genug Kraft hat um einen der überwucherten geheimen Wege für den Spieler freizuschalten.
+
+Schnecke
+Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Durch ihre Klebrigkeit, kann sie während eines Kampfes eine klebrige Spur hinterlassen. Sie weist den Spieler auf das Pilzrätsel hin.
