@@ -58,6 +58,12 @@ Sollten die Spieler die Krötte geheilt haben, so kann die geheilte Kröte nun a
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457740932796446/Level_2_abschnitt_4.png)  
   
   
+Die Wegkreuzung besteht aus einer einzigen größeren Lichtung, welche mit einigen Gegnern gefüllt ist.  
+Nach genauerer Erkundung haben Spieler die Wahl zwischen zwei Wegen :  
+- einem breiteren, welcher nach links führt und durch sein Design mehr zielführend wirken soll.  
+- einem schmalen Gang am unteren Ende der Lichtung, welcher mysteriöser Wirken soll.  
+  
+Je nach Entscheidung der Spieler, betreten sie nun Abschnitt 5 oder 6.
   
 **Abschnitt 5 : Labyrinth**  
   
