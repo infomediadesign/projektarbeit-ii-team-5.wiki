@@ -67,9 +67,17 @@ Je nach Entscheidung der Spieler, betreten sie nun Abschnitt 5 oder 6.
   
 **Abschnitt 5 : Labyrinth**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457741255770192/Level_2_abschnitt_5.png)  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457741255770192/Level_2_abschnitt_5.png)    
   
-Hier ist noch eine Alternative :  
+Dem mysteriösen Eingang folgend, stehen die Spieler schnell vor einer Art Labyrinth.  
+Die genaue Auserbeitung des Labyrinths ist noch nicht ganz fertig; aktuell stehen zwei verschiedene Optionen zur Auswahl, welche Konsequenzen auf das Gesamt-Geschehen haben könnten. Hierzu wurde noch keine gemeinschaftliche Entscheidung getroffen.  
+Die zwei Optionen sind wie folgt :  
+- der Zwischenraum zwischen den Wegen wird mit Hecken gefüllt. Es entsteht ein klassischer Labyrinth-Look, welcher die Spieler weniger verwirrt.  
+- der Zwischenraum zwischen den Wegen bleibt an sich größtenteils frei, allerdings wird der Boden mit einem deutlich anderen Boden ausgetauscht. Dieser wäre für den Spieler schädlich und würde ihnen Schaden zufügen, sollte er betreten werden. Lorewise würde hier nur der Weg davor Schutz bieten. Vom Design her, soll er im pinken "full-infected" Style gehalten werden, doch eine Art pulsierende Animation besitzen.  
+  
+Die zweite Option wird derzeit präferiert, allerdings müsste sie innerhalb der Lore und Story eingebunden und begründet werden. Ob dies durchgeführt, ist wie gesagt noch nicht festgelegt.  
+  
+Hier ist noch eine Alternativdarstelltung, welche den Zwischenraum zwischen den Wegen besser verdeutlich und das Labyrinth besser erkenntlich macht :  
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457741553532928/Level_2_abschnitt_5_alt.png)  
   
 **Abschnitt 6 : optionaler Waldweg**  
