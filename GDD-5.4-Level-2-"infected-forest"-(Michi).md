@@ -15,6 +15,6 @@ Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animat
 
 # 5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels  
   
-
+![](https://cdn.discordapp.com/attachments/916007876609310792/987462594371665940/Level_2_map.png)
 
 # 5.3.4 Levelbeschreibung
