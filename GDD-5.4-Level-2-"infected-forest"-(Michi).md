@@ -17,4 +17,47 @@ Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animat
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987462594371665940/Level_2_map.png)
 
-# 5.3.4 Levelbeschreibung
+# 5.3.4 Levelbeschreibung  
+  
+**Abschnitt 1 : Vorraum**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457739980701766/Level_2_abschnitt_1.png)  
+  
+  
+  
+**Abschnitt 2 : Brunnenlichtung & wiederholende Gänge**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457740291076146/Level_2_abschnitt_2.png)  
+  
+  
+  
+**Abschnitt 3 : Feenring-Lichtung & Bossfight Nr.1**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457740605628426/Level_2_abschnitt_3.png)  
+  
+  
+  
+**Abschnitt 4 : Wegkreuzung**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457740932796446/Level_2_abschnitt_4.png)  
+  
+  
+  
+**Abschnitt 5 : Labyrinth**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457741255770192/Level_2_abschnitt_5.png)  
+  
+Hier ist noch eine Alternative :  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457741553532928/Level_2_abschnitt_5_alt.png)  
+  
+**Abschnitt 6 : optionaler Waldweg**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987462397637836830/Level_2_abschnitt_6.png)  
+  
+  
+  
+**Abschnitt 7 : Letzte Lichtung & Bossfight Nr.2**  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987457742216245339/Level_2_abschnitt_7.png)  
+  
+  
