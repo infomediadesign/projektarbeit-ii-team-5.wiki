@@ -23,7 +23,8 @@ Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animat
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457739980701766/Level_2_abschnitt_1.png)  
   
-Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnponts, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.  
+Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnponts, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.    
+
 
   
 **Abschnitt 2 : Brunnenlichtung & wiederholende Gänge**  
@@ -35,13 +36,22 @@ Der erste Bereich ist eine Lichtung mit einem Brunnen. Diese wird von zwei Gegne
 Der Übergang zu Bereich zwei ist wieder intuitiv rechts.  
 Der zweite Bereich ist ein Gang, welcher aus aus einem sich fünffach wiederholender Raum besteht, welcher fast komplett identisch aufgebaut ist. Die Wiederholung soll den Spieler überlegen lassen, warum das passiert und soll so vor dem Bossfight Spannung aufbauen.  
 In einem der Räume können erkundende Spieler einen Geheimraum mit einer Lootkiste finden.  
-Der Übergang zu Abschnitt 3 ist am Ende des Ganges leicht zu finden.
+Der Übergang zu Abschnitt 3 ist am Ende des Ganges leicht zu finden.  
+
   
 **Abschnitt 3 : Feenring-Lichtung & Bossfight Nr.1**  
   
 ![](https://cdn.discordapp.com/attachments/916007876609310792/987457740605628426/Level_2_abschnitt_3.png)  
   
+    
+Die Spannung aus Abschnitt 2 wird mit dem Erreichen der Lichtung gelösst, welche im ersten Moment leer sein soll.  
+Einzig ein mysteriöser Kreis aus Pilzen mit einem Schlüssel in der Mitte und ein verschlossenes Tor sind zu finden. Den Spielern bleibt nichts anderes übrig, als den Schlüssel einzusammeln, was den Spawn des Bosses, einer infizierten Kröte triggern soll.  
+Ist dieser absolviert, können die Spieler nun entspannt das Tor mit Hilfe des Schlüssels öffnen.  
+Ist dies getan, wird der Spieler direkt als Jumpscare von einem Gegner angegriffen, welcher unter dem Blätterdach hinter dem Tor versteckt steht.  
+Nachdem auch dieser Kampf beendet wurde, werden die Spieler mit einer Lootkiste auf einer kleinen gangartigen Lichtung belohnt.   
+Am Ende dieser finden die Spieler den Übergang auf die Lichtung von Abschnitt 4. 
   
+Sollten die Spieler die Krötte geheilt haben, so kann die geheilte Kröte nun am Brunnen angetroffen werden, um ihnen zu helfen das Objet aus dem Brunnen zu hohlen, welches sich als  hochklassiges Item herausstellt.
   
 **Abschnitt 4 : Wegkreuzung**  
   
