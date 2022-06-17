@@ -1,11 +1,11 @@
-#5.3.1 Tile-Atlas des Levels
+# 5.3.1 Tile-Atlas des Levels
 
-#5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte
+# 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte
 
-#5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei  
+# 5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei  
 ![lvl1](https://user-images.githubusercontent.com/100286052/174307634-32ab9cba-25a7-4d03-8362-2ddefcb1bf2a.png)
 
-#5.3.4 Levelbeschreibung (nach Erstellung löschen: Text abschnitte begleitend mit den Räumen machen)  
+# 5.3.4 Levelbeschreibung (nach Erstellung löschen: Text abschnitte begleitend mit den Räumen machen)  
 Das erste Level soll im Anschluss zum Tutorial den Spieler weiter beim Einstieg unterstützen, Schwierigkeit sowie Gegner Zahl sind geringer als in späteren Leveln, das Level selbst soll dem Spieler durch klug platzierte Feinde oder Objekte Hinweise weiterleiten, mit denen der Spieler durch das Level geführt wird. Der Waldabschnitt und damit das Tileset bleiben hierbei überwiegend grün und deuten lediglich im letzten Rätsel mit wenigen pinken Akzenten den nächsten Level und stärker infizierten Wald an.
   
 Im Anschluss zum Tutorial wird der Spieler über einen breiten und schrägen Weg, auf welchem auch ein Gegner lauert in den Ersten Raum geführt. Der erste Raum streckt sich lang nach unten und ist relativ breit. Hier soll der Spieler die Möglichkeit bekommen sich etwas, um zu sehen. Der nächste Raum deutet sich früh rechtsseitig an. Die frühe Platzierung im Zusammenhang mit der fortführenden Größe sowie linksseitige Platzierung der Feinde sollen den Spieler andeuten das es weitergehen könnte, wenn er dem nach geht, findet er sich in einem kleinen Secretroom wieder. Ein kleiner friedlicher Pilz Hain mit der ersten "Truhe". So soll dem Spieler klar werden das sich das Umsehen lohnt und auf was er achten sollte, um Secrets zu finden.
@@ -49,4 +49,4 @@ Hier muss der Spieler auf den Schatten des Pilzes achten und in die entgegengese
 
 ![Raum 10-12](https://user-images.githubusercontent.com/100286052/174307968-53a690eb-f5e0-409b-81b9-8ecc7c08c83a.png)
 
-#5.3.5 Konzeption
+# 5.3.5 Konzeption
