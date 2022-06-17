@@ -11,7 +11,10 @@ Der Spieler wird durch ein Tutorial Level an alle Spielmechaniken und Herausford
 Im Anschluss zum Tutorial, welches den Spieler in Geschichte und Gameplay einführt, ist jede Stage des Infizierten Waldes, (Normaler Wald, Infizierter Wald, komplett Infizierter Wald) ein eigenständiges Level. Seinen Höhepunkt findet das Spiel im letzten Level, dem Infizierten Tempel, von welchem die Infektion ausging. Anschließend schließt sich der Kreis in dem sich der Spieler im Startgebiet des Tutorials, in Form eines Epiloges wiederfindet.
 
 ## 3.1.4  Obstacle-Planung (Auftreten von Obstacles in der Gesamtdramaturgie)
-Bosse sind unser primäres Hindernis in der Gesamtdramaturgie. Sie Kennzeichnen wichtige Etappen des Spieles. Die Anzahl sowie Stärke steigert sich mit jedem Level. Rätsel bilden kleinere Hindernisse und frischen das Gameplay auf.
+Bosse sind unser primäres Hindernis in der Gesamtdramaturgie. Sie Kennzeichnen wichtige Etappen des Spieles. Die Anzahl sowie Stärke steigert sich mit jedem Level.
+Rätsel und Gegner bilden kleinere Hindernisse und frischen das Gameplay auf, dabei sind Rätsel stationär während Gegner sich über die Map bewegen und dem Spieler folgen können.
+
+### 3.1.4.1 Gegnertypen
 
 ## 3.1.2 Mission and Challenge Structure
 Die Hauptaufgabe des Spielers ist es, die anderen Dorfbewohner zu besiegen und wenn gewünscht anschließend zu heilen. Nach der Erkenntnis, in welcher Gefahr der Wald schwebt wird dies aber durch das Ziel, den ganzen Wald vor dem über-bedrohlichen Bösen Endgegner zu retten, abgelöst. Als zusätzliche, aber weniger prominente, Challenge können die Spieler versuchen alle infizierten Waldbewohner zu retten und mit deren Hilfe die versteckten Rätsel zu lösen. Der Clou hierbei ist die Tatsache, dass der Hauptcharakter Blaze am Ende eines Kampfes noch HP übrig haben muss um den besiegten infizierten Dorfbewohner zu heilen. 
