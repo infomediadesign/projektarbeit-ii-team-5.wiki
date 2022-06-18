@@ -26,5 +26,11 @@ Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere bekom
 
 # 5.3.4 Levelbeschreibung  
 
+Zu Beginn des Levels befindet man sich in einer kleinen Lichtung, welche zunächst zu einer Gabelung führt. Der rechte Weg ist durch die infizierten Bäume bewuchert, sodass er schon bald in einer Sackgasse endet. So ist erstmals der linke Weg zielführend.  
+![Ausschnitt1](https://media.discordapp.net/attachments/498886972962635776/987730648921948180/Levellisa1.png?width=1319&height=676)  
+  
+Dieser führt den Spieler zum ersten Gegner, Schnegge. Diese befinde sich in einem Gebiet besonders platzierten Pilzen, welche in 1-er bis 6-er Konstellationen angeordnet sind. Einen Hinweis auf diese erlangt der Spieler durch das Besiegen der infizierten Schnegge. Wurde die Schnegge besiegt, erlangt der Spieler denn Hinweis darauf, dass die Pilze in der richtigen Reihenfolge abgelaufen werden müssen. Bei einem Erfolg öffnet sich die nördlich liegende Baumsackgasse.  
+![Ausschnitt2](https://media.discordapp.net/attachments/498886972962635776/987730667494338591/Levellisa2.png?width=1124&height=676)
+
 # 5.3.5 Konzeption  
 
