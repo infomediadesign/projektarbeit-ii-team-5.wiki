@@ -17,14 +17,37 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
 ### 3.2 Mechanics  
 ### 3.3 Game Options  
 ### 3.4 Replaying and Saving  
-### 3.5 Cheats and Easter Eggs  
+### 3.5 Symmetrie-/Asymmetrie-Aspekte im Spiel
+### 3.6 Cheats und Easter Eggs 
+  
+## 4. Story, Setting and Characters  
+### 4.1 Story und Narrative  
+### 4.2 Game World  
+
+## 5. Level
+### 5.1 Level discription
+### 5.2 Training Level
+## 5.3 Level 1 "normal forest"
+## 5.3 Level 2 "infected forest
+## 5.3 Level 3 "full infected forest"  
 
 ## 6. Interface  
 ### 6.1 Visual System  
 ### 6.2 Control System   
 ### 6.3 Audio, music, sound effects  
 ### 6.4 Help System  
+### 6.5 Interface Options
   
+## 7. Artificial Intelligence
+### 7.1 Opponent and Enemy AI
+### 7.2 Non-combat and Friendly Charakters
+### 7.3 Support AI  
+
+## 8. Technical
+### 8.1 Target Hardware
+### 8.2 Development hardware and software, including Game Engine
+### 8.3 Network requirements  
+
 ## 9. Game Art  
 ### 9.1 Concep Art  
 ### 9.2 Tilesets  
