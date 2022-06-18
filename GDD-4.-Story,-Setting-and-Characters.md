@@ -64,6 +64,9 @@ Der kleine süße Hase spielt schon zu beginn gute Miene zum falschen Spiel. Hin
 Shroomboi  
 Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es gibt viele, sie sind müde, verspielt aber vor allem verpeilt. Die Shroombois überraschen den Spieler an den unerwartetsten Ecken. Sie mögen Streicheleinheiten, wenn man es jedoch übertreibt können merkwürdige Dinge geschehen...
 
+![shroomboi](https://user-images.githubusercontent.com/100286052/174436950-4af288bf-0cf5-4990-b395-06b38a7bc4f8.png)
+
+
 Egon, die Ente  
 Egon ist einer der Waldbewohner, die von den Pilzen infiziert worden sind. Er ist unglücklich, da alles Wasser verschmutzt ist. Auf seiner Suche nach mehr Wasser, hat er sich hier her verlaufen. Einmal pro Kampf kann er ein Ei legen aus welchem ein mutiertes Küken auf den Gegner rennt. Dadurch ist der Gegner verängstigt und der Kampf kann verlassen werden.
 
