@@ -4,13 +4,13 @@
 ### 3.1.1.1 Game Progression
 Die Spieler erfahren ihre Progression anhand mehrerer Punkte je länger sie spielen, hierzu zählen Story, Landschaft und die Anzahl der geretteten Dorfbewohner und der geöffneten Rätsel, die sie im Laufe des Spiels freischalten können. Die Progression der Story wird durch das Erhalten von Informationen vorangetrieben, die der Spieler durch Interaktion mit NPCs freischalten kann. Zum Einen sind dies Informationen über ihren Boss Gegner im finalen Akt des Spiels, zum Anderen sind es Informationen über die Lage des Tempels und die Distanz zu diesem. Die Progression in Relation zur Entfernung zum großen Tempel ist in der Landschaft deutlich abzulesen. Am Anfang, wenn die Distanz zum Tempel weit ist, sieht die Landschaft noch normal und grünlich aus. Je kürzer die Distanz zum Tempel, desto „infizierter“ erscheint der Wald. Diese Infektion äußert sich durch zwei Faktoren: zum Einen lässt sich vermehrtes Pilzwachstum feststellen, zum Anderen ist eine anfangs subtile und gegen Ende deutliche Verfärbung des Environments von grünlichen Farbtönen zu einem pink und türkisem Farbschema. Die dritte Äußerung der Progression spiegelt sich in der Anzahl der Dorfbewohner, welche gerettet (oder besiegt) wurden, und den mit ihrer Hilfe geöffneten Rätsel, die im Level platziert sind, wieder. Diese Progressionsäußerung fällt aber weniger auf als die anderen Beiden, da Spielern die genaue Zahl der verbleibenden Bewohner und Rätsel in ihren ersten Durchläufen nicht bekannt oder klar ist. Demnach werden nur Spieler, die das Spiel bereits gespielt haben, diese Progression für sich erkennen. 
 
-## 3.1.2 Heranführung des Spielers an Herausforderungen
+### 3.1.1.2 Heranführung des Spielers an Herausforderungen
 Der Spieler wird durch ein Tutorial Level an alle Spielmechaniken und Herausforderungen herangebracht. Die Level selber sollen den Spieler darauf hinweisen, wie er Probleme und Rätsel lösen kann. Dies geschieht durch geschickt platzierte Objekte im Environment oder Textboxen, die bei Interaktion erscheinen und Hinweise liefern.
 
-## 3.1.3 Prinzipielle Leveldramaturgie und Levelabfolge
+### 3.1.1.3 Prinzipielle Leveldramaturgie und Levelabfolge
 Im Anschluss zum Tutorial, welches den Spieler in Geschichte und Gameplay einführt, ist jede Stage des Infizierten Waldes, (Normaler Wald, Infizierter Wald, komplett Infizierter Wald) ein eigenständiges Level. Seinen Höhepunkt findet das Spiel im letzten Level, dem Infizierten Tempel, von welchem die Infektion ausging. Anschließend schließt sich der Kreis in dem sich der Spieler im Startgebiet des Tutorials, in Form eines Epiloges wiederfindet.
 
-## 3.1.4  Obstacle-Planung (Auftreten von Obstacles in der Gesamtdramaturgie)
+### 3.1.1.4  Obstacle-Planung (Auftreten von Obstacles in der Gesamtdramaturgie)
 Bosse sind unser primäres Hindernis in der Gesamtdramaturgie. Sie Kennzeichnen wichtige Etappen des Spieles. Die Anzahl sowie Stärke steigert sich mit jedem Level.
 Rätsel und Gegner bilden kleinere Hindernisse und frischen das Gameplay auf, dabei sind Rätsel stationär während Gegner sich über die Map bewegen und dem Spieler folgen können.
 
