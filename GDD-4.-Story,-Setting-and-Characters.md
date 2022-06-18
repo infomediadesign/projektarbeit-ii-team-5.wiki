@@ -66,7 +66,7 @@ Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es g
 
 ![shroomboi](https://user-images.githubusercontent.com/100286052/174436950-4af288bf-0cf5-4990-b395-06b38a7bc4f8.png)
 
-Samson, das Ferkel
+Samson, das Ferkel  
 Samson ist ein kleines Ferkel, welches sich gerne mal zu tief in den Wald wagt und gerne mal verirrt. Als Opfer der Infektion mutiert er zum Warzenschwein und greift alles und jeden um ihn herum mit schweren Rammangriffen an.
 
 ![Samson](https://user-images.githubusercontent.com/100286052/174437316-fd6c391e-57fc-4dd3-ac8c-6cd0d9211a02.png)
