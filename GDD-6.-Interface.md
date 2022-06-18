@@ -53,7 +53,7 @@ Im Pause Screen kann der Spieler durch auswählen und bestätigen das Spiel fort
 
 ![Pause Menue](https://user-images.githubusercontent.com/100286052/174438398-d694c1f4-eeba-4597-9cf7-88265dbab530.png)
 
-## 6.1.5 Options
+## 6.1.6 Options
 In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
 
 ![Optionös14](https://user-images.githubusercontent.com/100286052/174438542-c07c2e54-2104-4004-9c19-f1f34adea24f.png)
