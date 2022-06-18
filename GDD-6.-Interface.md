@@ -36,7 +36,11 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagClosed_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagOpen_Wiki.png) 
 
-## 6.1.4 Fight Screen  
+## 6.1.4 Fight Screen    
+  
+![](https://cdn.discordapp.com/attachments/932222571930349638/985877977776681020/Fightscreen3_small.png)  
+  
+Text
   
   
 ## 6.1.5 Pause Screen  
