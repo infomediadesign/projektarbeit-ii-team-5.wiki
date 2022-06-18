@@ -71,7 +71,12 @@ Eidechse mit Hörnern
 Kaku ist eine seltene Spezies der Eidechsen. Mit ihren feinen Hörnern kann sie feine Sträucher für den Spieler entfernen.  Auch ihr fehlt eine saubere Wasserquelle, weswegen sie nur genug Kraft hat um einen der überwucherten geheimen Wege für den Spieler freizuschalten.
 
 Schnecke  
-Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Durch ihre Klebrigkeit, kann sie während eines Kampfes eine klebrige Spur hinterlassen. Sie weist den Spieler auf das Pilzrätsel hin.  
+Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Durch ihre Klebrigkeit, kann sie während eines Kampfes eine klebrige Spur hinterlassen. Sie weist den Spieler auf das Pilzrätsel hin.    
+  
+Gunnar die Kröte  
+Gunnar ist ein angenehmer Zeitgenosse. Auf Manche mag er schon fast zu freundlich wirken, doch das macht ihm nichts aus. Er ist gemütlich im Leben unterwegs und genießt es in vollen Zügen. Vor allem wenn es Essen gibt, ist Gunnar immer dabei, was ihn allerdings auch anfällig für schlechte Ideen macht.  
+
+
   
 Betsy, Bevis und Biff, das Bienen Trio  
 Die drei Bienengeschwister, waren schon immer unzertrennlich. Egal was sie machen; Hauptsache gemeinsam. Sie gleichen sich aufs kleinste Haar und werden selbst von Bekannten noch gerne mal verwechselt. Auf Außenstehende mögen sie abweisend und grimmig wirken, doch sind sie alle drei warmherzig und freundlich. Hat man diese drei auf seiner Seite, hat man eine solide Einheit für sich gewonnen.
