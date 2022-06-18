@@ -15,8 +15,12 @@ Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unser
 **You got shroomed.**
 - I want to try again.
 - I quit.  
+
+![Death screen2](https://user-images.githubusercontent.com/100286052/174438105-a9d5a9b0-59f3-486b-847d-265e6ba70353.png)
+  
 Der **Game Over** Screen erscheint, wenn ein Spieler alle Mitglieder der Party verliert und diese nun bewusstlos sind. Dann wird der Kampf beendet und der “**Game Over**”-Screen erscheint.
 Hier kann der Spieler die passiv-aggressiven Antworten “I want to try again.” oder “I quit.” eingeben. Der “try again”-Button bringt den Spieler zum letzten geladenen Checkpoint und stellt den da gesicherten Save-State wieder her. Der “Quit”-Button bringt den Spieler zurück in das Home-Menu.
+
 ## 6.1.4 Roaming Screen
 Auf dem Roaming Screen findet das Haupt-Spielgeschehen statt und der Spieler interagiert hier mit der Spielwelt.
 ### 6.1.4.1 Overworld
