@@ -38,7 +38,7 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
 
 ## 6.1.4 Fight Screen    
   
-![](https://cdn.discordapp.com/attachments/932222571930349638/985877977776681020/Fightscreen3_small.png)  
+![](https://cdn.discordapp.com/attachments/932222571930349638/985861573417513000/Fightscreen3.png)  
   
 Text
   
