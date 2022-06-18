@@ -14,7 +14,7 @@ Im Anschluss zum Tutorial, welches den Spieler in Geschichte und Gameplay einfü
 Bosse sind unser primäres Hindernis in der Gesamtdramaturgie. Sie Kennzeichnen wichtige Etappen des Spieles. Die Anzahl sowie Stärke steigert sich mit jedem Level.
 Rätsel und Gegner bilden kleinere Hindernisse und frischen das Gameplay auf, dabei sind Rätsel stationär während Gegner sich über die Map bewegen und dem Spieler folgen können.
 
-### 3.1.4.1 Gegnertypen
+
 
 ## 3.1.2 Mission and Challenge Structure
 Die Hauptaufgabe des Spielers ist es, die anderen Dorfbewohner zu besiegen und wenn gewünscht anschließend zu heilen. Nach der Erkenntnis, in welcher Gefahr der Wald schwebt wird dies aber durch das Ziel, den ganzen Wald vor dem über-bedrohlichen Bösen Endgegner zu retten, abgelöst. Als zusätzliche, aber weniger prominente, Challenge können die Spieler versuchen alle infizierten Waldbewohner zu retten und mit deren Hilfe die versteckten Rätsel zu lösen. Der Clou hierbei ist die Tatsache, dass der Hauptcharakter Blaze am Ende eines Kampfes noch HP übrig haben muss um den besiegten infizierten Dorfbewohner zu heilen. 
