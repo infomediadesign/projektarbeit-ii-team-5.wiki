@@ -76,8 +76,10 @@ Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Du
 Gunnar die Kröte  
 Gunnar ist ein angenehmer Zeitgenosse. Auf Manche mag er schon fast zu freundlich wirken, doch das macht ihm nichts aus. Er ist gemütlich im Leben unterwegs und genießt es in vollen Zügen. Vor allem wenn es Essen gibt, ist Gunnar immer dabei, was ihn allerdings auch anfällig für schlechte Ideen macht.  
 
-
+![](https://cdn.discordapp.com/attachments/916007876609310792/987681097271894016/Frog_1.png)
   
 Betsy, Bevis und Biff, das Bienen Trio  
-Die drei Bienengeschwister, waren schon immer unzertrennlich. Egal was sie machen; Hauptsache gemeinsam. Sie gleichen sich aufs kleinste Haar und werden selbst von Bekannten noch gerne mal verwechselt. Auf Außenstehende mögen sie abweisend und grimmig wirken, doch sind sie alle drei warmherzig und freundlich. Hat man diese drei auf seiner Seite, hat man eine solide Einheit für sich gewonnen.
+Die drei Bienengeschwister, waren schon immer unzertrennlich. Egal was sie machen; Hauptsache gemeinsam. Sie gleichen sich aufs kleinste Haar und werden selbst von Bekannten noch gerne mal verwechselt. Auf Außenstehende mögen sie abweisend und grimmig wirken, doch sind sie alle drei warmherzig und freundlich. Hat man diese drei auf seiner Seite, hat man eine solide Einheit für sich gewonnen.  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/987681097003454524/Bee_3.png)
 
