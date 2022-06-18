@@ -13,8 +13,8 @@ Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere bekom
 ![Schneggerechts](https://media.discordapp.net/attachments/498886972962635776/987468704453378078/schnegge1.png)  
 ![Schneggevorne](https://media.discordapp.net/attachments/498886972962635776/987468704700833932/schnegge2.png)  
 ![Schneggehinten](https://media.discordapp.net/attachments/498886972962635776/987468704918929408/schnegge3.png)  
-![Schneggelinks](https://media.discordapp.net/attachments/498886972962635776/987468705162227742/schnegge4.png)  
-![Blaisecycle](https://media.discordapp.net/attachments/498886972962635776/987717892713877575/blaise.png)  
+![Schneggelinks](https://media.discordapp.net/attachments/498886972962635776/987468705162227742/schnegge4.png)
+![Blaisecycle](https://media.discordapp.net/attachments/498886972962635776/987717892713877575/blaise.png)
 ![Shroomcycle](https://media.discordapp.net/attachments/498886972962635776/987717904650891324/shroom.png)
 
 (Animationen wurden von Andy erstellt)
