@@ -3,7 +3,12 @@
 ![Tile Atlas lvl1](https://user-images.githubusercontent.com/100286052/174329239-3b3d5f74-612e-4f96-8b7e-d5ff78ab33e6.png)  
 
 Linksseitige Assets bis einschließlich zu den Bäumen wurden wie aus der Artbible zu entnehmen von Michael und Lisa erstellt.
-Zur Ergänzung und Vervollständigung des Levels wurden die Assets rechts ab den ranken von Andreas Otzofszky erstellt.
+Zur Ergänzung und Vervollständigung des Levels wurden die Assets rechts ab den Ranken von Andreas Otzofszky erstellt.
+Dies beinhaltet: 
+Ranken die den Fortschritt des Spielers blockieren.
+Säulen und dazu passende Sphären als Teil von Rätsel und Navigationshinweis für den Spieler.
+Pilze die Schatten werfen für ein Rätsel.
+Ein Fragezeichen um zufällige Item Drops zu kennzeichnen.
 
 # 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte  
 
