@@ -30,7 +30,34 @@ Zu Beginn des Levels befindet man sich in einer kleinen Lichtung, welche zunäch
 ![Ausschnitt1](https://media.discordapp.net/attachments/498886972962635776/987730648921948180/Levellisa1.png?width=1319&height=676)  
   
 Dieser führt den Spieler zum ersten Gegner, Schnegge. Diese befinde sich in einem Gebiet besonders platzierten Pilzen, welche in 1-er bis 6-er Konstellationen angeordnet sind. Einen Hinweis auf diese erlangt der Spieler durch das Besiegen der infizierten Schnegge. Wurde die Schnegge besiegt, erlangt der Spieler denn Hinweis darauf, dass die Pilze in der richtigen Reihenfolge abgelaufen werden müssen. Bei einem Erfolg öffnet sich die nördlich liegende Baumsackgasse.  
-![Ausschnitt2](https://media.discordapp.net/attachments/498886972962635776/987730667494338591/Levellisa2.png?width=1124&height=676)
+
+![Ausschnitt2](https://media.discordapp.net/attachments/498886972962635776/987730667494338591/Levellisa2.png?width=1124&height=676)  
+  
+Auf der linken Seite befindet sich ein weiterer versperrter Weg. Wenn der Spieler mit dem Wegweiser interreagiert, erscheint ein Hinweis, dass dieser Weg durch die dichten Sträucher nicht betretbar ist. 
+Sollte der Spieler die Schnecke nicht besiegen und somit den Hinweis auf das Pilzrätsel nicht erhalten, so bleibt ihm eine weitere Option die versperrten Wege zu öffnen. Diese Option befindet sich in südlicher Richtung.  
+  
+![Ausschnitt3](https://media.discordapp.net/attachments/498886972962635776/987730684225400862/Levellisa3.png?width=386&height=675)  
+  
+Hier stoßt der Spieler auf einen zweiten infizierten Bewohner, die Eidechse Kaku. Wird der Kampf erfolgreich bestanden und Kaku kann geheilt werden, so dienen ihre Fähigkeiten dazu, eine der Sackgassen zu öffnen. Zusätzlich öffnet sich der Geheimgang für versteckte Items, welche für einen späteren Bossfight hilfreich sein werden.  
+  
+![Ausschnitt4](https://media.discordapp.net/attachments/498886972962635776/987732726822096947/Levellisa4.png)  
+  
+Je nachdem für welche Baumsackgasse sich der Spieler entschieden hat, ergeben sich individuelle Wege zum nächsten infizierten Bewohner, Egon, der Ente.  
+  
+![Ausschnitt5](https://media.discordapp.net/attachments/498886972962635776/987734685461397536/Levellisa5.png?width=391&height=676)  
+  
+Ist die Heilung von Egon gelungen, so erzählt Egon davon, wie sehr er das Wasser vermisst. Die Ente deutet auf Eier hin, welche er verloren habe. Der Spieler wird aufgefordert diese zu finden. Die Aufgabe kann jedoch nur dann erfolgreich bestanden werden, wenn Kaku noch nicht genutzt wurde. Wurde Kaku für das öffnen einer der Baumsackgassen genutzt, so kann sie den bereich zum infizierten Wasser nicht öffnen und dem Spieler ist es nicht möglich alle Eier einzusammeln. Ist das der Fall, so verliert Egon seine Fähigkeit und kann dem Spieler in Kämpfen nicht unterstützen.  
+  
+![Ausschnitt6.1](https://media.discordapp.net/attachments/498886972962635776/987742528595980389/Levellisa7.1.png)  
+![Ausschnitte6.2](https://media.discordapp.net/attachments/498886972962635776/987739701576339466/Levellisa7.2.png)  
+  
+Je nachdem welchen Weg der Spieler freigeschaltet hat, betritt er vor oder nach Egon die „Shroom-Lichtung“. Hier hat der Spieler die Möglichkeit durch das Besiegen der Shrooms weitere Items zu erhalten, oder er ignoriert sie und läuft weiter nach unten, in Richtung des Ende des Levels.  
+  
+![Ausschnitt7](https://media.discordapp.net/attachments/498886972962635776/987742976757338172/Levellisa6.png?width=643&height=676)  
+![Ausschnitt8](https://media.discordapp.net/attachments/498886972962635776/987739701354070046/Levellisa8.png?width=933&height=676)  
+  
+
+
 
 # 5.3.5 Konzeption  
 
