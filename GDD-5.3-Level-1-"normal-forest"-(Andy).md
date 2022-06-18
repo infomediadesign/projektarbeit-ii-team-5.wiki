@@ -9,6 +9,8 @@ Zur Ergänzung und Vervollständigung des Levels wurden die Assets rechts ab den
 
 ![xxl sprite sheet](https://user-images.githubusercontent.com/100286052/174329632-90323bb1-8c5f-4685-a10f-99445e296b83.png)
 
+Alle hier aufgeführten Assets wurden von Andreas Otzofszky erstellt
+
 # 5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels als PNG-Datei inkl. Obstacles, Player, Gegner, Game UI (gerne auch zusätzlich als Prototyp in einer Engine, aber auf jeden Fall als PNG-Bilddatei  
   
 ![lvl1](https://user-images.githubusercontent.com/100286052/174307634-32ab9cba-25a7-4d03-8362-2ddefcb1bf2a.png)
