@@ -40,7 +40,10 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
   
 ![](https://cdn.discordapp.com/attachments/932222571930349638/985861573417513000/Fightscreen3.png)  
   
-Text
+Der Fightscreen besteht aus mehreren Komponenten. Der Hintergrund zweigt ein Waldsetting. Am oberen Rand, sind die Intervalle des Rundensystems zu sehen, auf dem Icons der Kampfteilnehmer abgebildet werden sollen, um die Kampfübersicht zu visualisieren.  
+Mittig werden Modelle der Kampfteilnehmer eingezeichnet.  
+Das untere Viertel zeigt die Kampfanzeige. Sie selbst besteht aus vier Aspekten. Links ein Auswahlmenu für verschiedene Aktionen. Hat man hiervon eine ausgewählt findet sich rechts davon ein Untermenu um die genaue Handlung auszuwählen. Rechts hiervon ist die Anzeige der verbleibenden und maximalen HP. Hiervon rechts ist eine Prozentzahl zu finden, welche den Füllstand der Special Attack anzeigt. 
+
   
   
 ## 6.1.5 Pause Screen  
