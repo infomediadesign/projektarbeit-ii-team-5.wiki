@@ -26,10 +26,10 @@ Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere sind 
 
 # 5.3.4 Levelbeschreibung  
 
-Zu Beginn des Levels befindet sich der Spieler in einer kleinen Lichtung. Diese führt auf eine Gabelung zu. Der rechte Weg ist durch die infizierten Bäume bewuchert, sodass der Spieler schon bald in einer Sackgasse endet. So ist erstmals der linke Weg zielführend.  
+Zu Beginn des Levels befindet sich der Spieler auf einer kleinen Lichtung. Diese führt auf eine Gabelung zu. Der rechte Weg ist durch die infizierten Bäume bewuchert, sodass der Spieler schon bald vor einer Sackgasse steht. So ist erstmals der linke Weg zielführend.  
 ![Ausschnitt1](https://media.discordapp.net/attachments/498886972962635776/987730648921948180/Levellisa1.png?width=1319&height=676)  
   
-Der Spieler begegnet dem ersten infizierten Bewohners des Levels, Schnegge. Diese befindet sich in einem Gebiet von besonders platzierten Pilzen, welche in 1-er bis 6-er Konstellationen angeordnet sind. Einen Hinweis auf die Bedeutng dahinter erlangt der Spieler durch das Besiegen der infizierten Schnegge. Wurde die Schnegge besiegt, erlangt der Spieler denn Hinweis darauf, dass die Pilze in der richtigen Reihenfolge abgelaufen werden müssen. Bei einem Erfolg öffnet sich die nördlich liegende Baumsackgasse.  
+Der Spieler begegnet dem ersten infizierten Bewohners des Levels, Schnegge. Diese befindet sich in einem Gebiet von besonders platzierten Pilzen, welche in 1-er bis 6-er Konstellationen angeordnet sind. Einen Hinweis auf die Bedeutung dahinter erlangt der Spieler durch das Besiegen der infizierten Schnegge. Wurde die Schnegge besiegt, erlangt der Spieler denn Hinweis darauf, dass die Pilze in der richtigen Reihenfolge abgelaufen werden müssen. Bei einem Erfolg öffnet sich die nördlich liegende Baumsackgasse.  
 
 ![Ausschnitt2](https://media.discordapp.net/attachments/498886972962635776/987730667494338591/Levellisa2.png?width=1124&height=676)  
   
@@ -46,7 +46,7 @@ Je nachdem für welche Baumsackgasse sich der Spieler entschieden hat, ergeben s
   
 ![Ausschnitt5](https://media.discordapp.net/attachments/498886972962635776/987734685461397536/Levellisa5.png?width=391&height=676)  
   
-Ist die Heilung von Egon gelungen, so erzählt Egon davon, wie sehr er das Wasser vermisst. Die Ente deutet auf Eier hin, welche er verloren habe. Der Spieler wird aufgefordert diese zu finden. Die Aufgabe kann jedoch nur dann erfolgreich ausgeführt werden, wenn Kaku noch nicht genutzt wurde. Wurde Kaku für das öffnen einer der Baumsackgassen genutzt, so kann sie den Bereich zum infizierten Wasser nicht öffnen und dem Spieler ist es nicht möglich alle Eier einzusammeln. Ist das der Fall, so verliert Egon seine Fähigkeit und kann dem Spieler in Kämpfen nicht unterstützen.  
+Ist die Heilung von Egon gelungen, so erzählt Egon davon, wie sehr er das Wasser vermisst. Die Ente deutet auf Eier hin, welche sie verloren hat. Der Spieler wird aufgefordert diese zu finden. Die Aufgabe kann jedoch nur dann erfolgreich ausgeführt werden, wenn Kaku noch nicht genutzt wurde. Wurde Kaku für das öffnen einer der Baumsackgassen genutzt, so kann sie den Bereich zum infizierten Wasser nicht öffnen und dem Spieler ist es nicht möglich alle Eier einzusammeln. Ist das der Fall, so verliert Egon seine Fähigkeit und kann dem Spieler in Kämpfen nicht unterstützen.  
   
 ![Ausschnitt6.1](https://media.discordapp.net/attachments/498886972962635776/987742528595980389/Levellisa7.1.png)  
 ![Ausschnitte6.2](https://media.discordapp.net/attachments/498886972962635776/987739701576339466/Levellisa7.2.png)  
