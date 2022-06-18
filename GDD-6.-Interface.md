@@ -47,12 +47,16 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
 Der Fightscreen besteht aus mehreren Komponenten. Der Hintergrund zweigt ein Waldsetting. Am oberen Rand, sind die Intervalle des Rundensystems zu sehen, auf dem Icons der Kampfteilnehmer abgebildet werden sollen, um die Kampfübersicht zu visualisieren.  
 Mittig werden Modelle der Kampfteilnehmer eingezeichnet.  
 Das untere Viertel zeigt die Kampfanzeige. Sie selbst besteht aus vier Aspekten. Links ein Auswahlmenu für verschiedene Aktionen. Hat man hiervon eine ausgewählt findet sich rechts davon ein Untermenu um die genaue Handlung auszuwählen. Rechts hiervon ist die Anzeige der verbleibenden und maximalen HP. Hiervon rechts ist eine Prozentzahl zu finden, welche den Füllstand der Special Attack anzeigt. 
-
-  
   
 ## 6.1.5 Pause Screen  
-  
+Im Pause Screen kann der Spieler durch auswählen und bestätigen das Spiel fortsetzen, das Spiel beenden oder in die Optionen wechseln.
 
+![Pause Menue](https://user-images.githubusercontent.com/100286052/174438398-d694c1f4-eeba-4597-9cf7-88265dbab530.png)
+
+## 6.1.5 Options
+In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
+
+![Optionös14](https://user-images.githubusercontent.com/100286052/174438542-c07c2e54-2104-4004-9c19-f1f34adea24f.png)
 
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
