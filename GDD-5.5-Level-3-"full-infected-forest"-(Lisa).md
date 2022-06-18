@@ -3,7 +3,7 @@ Hier finden Sie Lisa's Level.
 # 5.3.1 Tile-Atlas des Levels  
   
 ![Tileset1](https://media.discordapp.net/attachments/498886972962635776/987715759457304576/Tileset_Forest_Spirites_-_Lisa.png)  
-Die Tiles wurden von Michi und mir (Lisa) erstellt.  
+Die Tiles wurden von Michi und mir (Lisa) erstellt. Genauere Informationen sind in der Artbible vorzufinden. 
 
 ![Tileset2](https://media.discordapp.net/attachments/498886972962635776/987467695014428742/Tileset_Forest_Spirites_-_Lisatest3.png)  
 Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere bekommen in Zukunft eine Idle Animation. Die infizierte Variante bekommt eine zusätzliche Angriffs-Animation.  
