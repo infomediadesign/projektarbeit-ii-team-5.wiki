@@ -27,9 +27,8 @@ Ziel des Spieles ist das Retten des Waldes und dessen Bewohner, vor der vorransc
 
 # 4.2 Game World
 
-## 4.2.1 General Look and Feel of the world
 
-## 4.2.2 Areas
+## 4.2.1 Areas
 
 **Dorf der Waldbewohner/Lichtung**  
 Das Dorf der Waldgeister liegt auf einer Lichtung abseits der Pfade, verborgen von Büschen und Bäumen und geschützt vor bösen Blicken. Hier tummeln sich die verschiedensten Tierchen im Schatten der großen Eiche die das Zuhause für einen Großteil der Bewohner
@@ -41,7 +40,7 @@ Der Wald der die Lichtung umgibt besteht zu großen Teilen aus Birkenbäumen jed
 Der von pinken Pilzen und Kristallen überwucherte Tempel liegt tief im Wald, auf einer kargen und zerstörten Lichtung. Die Bäume hier scheinen schon tot gewesen zu sein bevor die verfluchten Pilze den Wald erreichten, viele sind hohl oder umgeknickt. Vom Tempel-Inneren geht ein unheimliches Leuchten aus, das sich in den wuchernden Pilzen widerspiegelt. Im Hintergrund ist ein karges Gebirge zu erahnen. Über den Tempel werden sich im Wald oft Gruselgeschichten erzählt, aber niemand weiß so wirklich was davon stimmt.
 
 
-## 4.2.3 Characters
+## 4.2.2 Characters
 Blaise (Main Character)  
 Der Seelenfeuerfuchs Blaise ist der Hauptcharakter und Held des Spiels. Mit seinen Heilkräften dient er als Mage/Support. Selbst besitzt er allerdings keine weiteren starken Attacken.
 Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergiftung geheilt werden. Sollte der Gegner nicht geheilt werden können, gilt er in diesem Spielstand als verloren und kann in keinen weiteren Puzzles zur Hilfe kommen.
