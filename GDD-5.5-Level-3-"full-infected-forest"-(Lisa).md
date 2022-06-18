@@ -61,6 +61,6 @@ Der Spieler kommt schließlich am Ende des Levels an und kann das nächste betre
 
 # 5.3.5 Konzeption  
   
-Dies ist eine erste visualisierte Levelidee.
+Dies ist eine erste visualisierte Levelidee. Die Sackgassen haben bezüglich der Bewohnerplatzierung in meinen Augen keine wirkliche Funktion, weswegen ich Kaku und Schnegge auf einen Bereich gebracht habe. Das hat Variation ins Level gebracht, da der Spieler nun auf verschiedenen Wegen die versperrten Wege freischalten kann. Zusätzlich ergibt sich daraus eine kleine Herausforderung, da der Spieler Kakus Fähigkeit für die Eier-Aufgabe benötigt.
 
 ![Coception](https://media.discordapp.net/attachments/498886972962635776/987747253659787345/Levelconception_Lisa.png?width=1202&height=676)
