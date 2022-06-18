@@ -51,7 +51,7 @@ Ist die Heilung von Egon gelungen, so erzählt Egon davon, wie sehr er das Wasse
 ![Ausschnitt6.1](https://media.discordapp.net/attachments/498886972962635776/987742528595980389/Levellisa7.1.png)  
 ![Ausschnitte6.2](https://media.discordapp.net/attachments/498886972962635776/987739701576339466/Levellisa7.2.png)  
   
-Je nachdem welchen Weg der Spieler freigeschaltet hat, betritt er vor oder nach Egon die „Shroom-Lichtung“. Hier hat der Spieler die Möglichkeit durch das Besiegen der Shrooms weitere Items zu erhalten. Er kann sie auch ignoriert und daran vorbeilaufen. Dies hat keine Auswirkungen auf den weiteren Spielverlauf.  
+Je nachdem welchen Weg der Spieler freigeschaltet hat, betritt er vor oder nach Egon die „Shroom-Lichtung“. Hier hat der Spieler die Möglichkeit durch das Besiegen der Shrooms weitere Items zu erhalten. Er kann sie auch ignorieren und daran vorbeilaufen. Dies hat keine Auswirkungen auf den weiteren Spielverlauf.  
   
 ![Ausschnitt7](https://media.discordapp.net/attachments/498886972962635776/987742976757338172/Levellisa6.png?width=643&height=676)  
 ![Ausschnitt8](https://media.discordapp.net/attachments/498886972962635776/987745079911383100/Levellisa8.png?width=955&height=676)  
