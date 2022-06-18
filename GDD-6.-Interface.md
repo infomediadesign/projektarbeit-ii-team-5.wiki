@@ -36,8 +36,7 @@ Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inv
 
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagClosed_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagOpen_Wiki.png) 
 
-### 6.1.3.1 Map
-Die Map kann aus dem Inventar per Knopfdruck aufgerufen werden und legt sich ebenfalls als Grafik über den Roaming Screen. Es zeigt ...
+
 
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
