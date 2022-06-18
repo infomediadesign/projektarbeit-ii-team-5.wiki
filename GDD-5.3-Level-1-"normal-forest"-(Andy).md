@@ -2,6 +2,9 @@
 
 ![Tile Atlas lvl1](https://user-images.githubusercontent.com/100286052/174329239-3b3d5f74-612e-4f96-8b7e-d5ff78ab33e6.png)  
 
+Linksseitige Assets bis einschließlich zu den Bäumen wurden wie aus der Artbible zu entnehmen von Michael und Lisa erstellt.
+Zur Ergänzung und Vervollständigung des Levels wurden die Assets rechts ab den ranken von Andreas Otzofszky erstellt.
+
 # 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte  
 
 ![xxl sprite sheet](https://user-images.githubusercontent.com/100286052/174329632-90323bb1-8c5f-4685-a10f-99445e296b83.png)
