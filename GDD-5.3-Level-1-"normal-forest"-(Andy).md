@@ -14,7 +14,7 @@ Ein Fragezeichen, um zufällige Item Drops zu kennzeichnen.
 
 ![xxl sprite sheet](https://user-images.githubusercontent.com/100286052/174329632-90323bb1-8c5f-4685-a10f-99445e296b83.png)
 
-Alle hier aufgeführten Assets wurden von Andreas Otzofszky erstellt. Zu sehen sind verschiedene Statische NPCs sowie Gegner und Spieler-Charakter Inklusive aller ihrer benötigten Overworld Animationen.
+Alle hier aufgeführten Assets wurden von Andreas Otzofszky erstellt. Zu sehen sind verschiedene statische NPCs sowie Gegner und Spieler-Charakter Inklusive aller ihrer benötigten Overworld Animationen.
 
 # 5.3.3 Visualisierung des vollständigen Levels
   
