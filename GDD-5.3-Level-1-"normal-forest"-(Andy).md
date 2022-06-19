@@ -32,7 +32,7 @@ Folgt der Spieler dem Pfad nach rechts, endet er vor einem von Ranken versperrte
 ![Raum 2](https://user-images.githubusercontent.com/100286052/174307806-75012bdf-95f2-4557-958d-1e2a5e5562d1.png)
 
 Am Ende eines kurzen Gangs findet der Spieler einen NPC, einen Frosch der seine Kinder sucht, welche sich zum Versteckspielen verabredet und seitdem nicht mehr gemeldet haben.
-Der folgende Raum ist etwas größer. in der Mitte befindet sich ein Feind, wegen welchem sich die Kinder weiter versteckt hatten. Die Kinder selbst befinden sich hinter verschiedenen Objekten, sind jedoch durch einige, rausragende Pixel erkennbar. Der Spieler spricht alle einmal an welche sich dann bei ihrem Vater wiederfinden. Als Dank gibt dieser die Sphäre ab, mit welcher der Spieler nun die Säule Aktivieren und seinen Weg fortsetzen kann.
+Der folgende Raum ist etwas größer. In der Mitte befindet sich ein Feind, wegen welchem sich die Kinder weiter versteckt hatten. Die Kinder selbst befinden sich hinter verschiedenen Objekten, sind jedoch durch einige, rausragende Pixel erkennbar. Der Spieler spricht alle einmal an welche sich dann bei ihrem Vater wiederfinden. Als Dank gibt dieser die Sphäre ab, mit welcher der Spieler nun die Säule Aktivieren und seinen Weg fortsetzen kann.
   
 ![Raum 3](https://user-images.githubusercontent.com/100286052/174307830-0c0d7519-7013-4be6-b839-c3d76285dd7b.png)
 
