@@ -76,10 +76,17 @@ Samson ist ein kleines Ferkel, welches sich gerne mal zu tief in den Wald wagt u
 ![Samson](https://user-images.githubusercontent.com/100286052/174437316-fd6c391e-57fc-4dd3-ac8c-6cd0d9211a02.png)
 
 Egon, die Ente  
-Egon ist einer der Waldbewohner, die von den Pilzen infiziert worden sind. Er ist unglücklich, da alles Wasser verschmutzt ist. Auf seiner Suche nach mehr Wasser, hat er sich hier her verlaufen. Einmal pro Kampf kann er ein Ei legen aus welchem ein mutiertes Küken auf den Gegner rennt. Dadurch ist der Gegner verängstigt und der Kampf kann verlassen werden.
+Egon ist einer der Waldbewohner, die von den Pilzen infiziert worden sind. Er ist unglücklich, da alles Wasser verschmutzt ist. Auf seiner Suche nach mehr Wasser, hat er sich hier her verlaufen. Einmal pro Kampf kann er ein Ei legen aus welchem ein mutiertes Küken auf den Gegner rennt. Dadurch ist der Gegner verängstigt und der Kampf kann verlassen werden.  
+  
+![](https://cdn.discordapp.com/attachments/916007876609310792/988163104191942686/Ente.png)  
+
 
 Eidechse mit Hörnern  
-Kaku ist eine seltene Spezies der Eidechsen. Mit ihren feinen Hörnern kann sie feine Sträucher für den Spieler entfernen.  Auch ihr fehlt eine saubere Wasserquelle, weswegen sie nur genug Kraft hat um einen der überwucherten geheimen Wege für den Spieler freizuschalten.
+Kaku ist eine seltene Spezies der Eidechsen. Mit ihren feinen Hörnern kann sie feine Sträucher für den Spieler entfernen.  Auch ihr fehlt eine saubere Wasserquelle, weswegen sie nur genug Kraft hat um einen der überwucherten geheimen Wege für den Spieler freizuschalten.  
+   
+![](https://cdn.discordapp.com/attachments/916007876609310792/988163103730589796/Echse.png)  
+ 
+  
 
 Schnecke  
 Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Durch ihre Klebrigkeit, kann sie während eines Kampfes eine klebrige Spur hinterlassen. Sie weist den Spieler auf das Pilzrätsel hin.    
