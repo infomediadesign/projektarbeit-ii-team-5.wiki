@@ -49,7 +49,8 @@ Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergi
 
 
 Hirsch/Elch  
-Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert. 
+Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert.   
+
 ![Elk](https://user-images.githubusercontent.com/100286052/174497897-c82f208c-a7a1-4fb8-8df9-1aa10d7cd98d.png)
 
 
