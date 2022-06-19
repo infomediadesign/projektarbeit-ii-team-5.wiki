@@ -1,6 +1,9 @@
 
 # 6.1 Visual System
-## 6.1.1 Home Screen
+## 6.1.1 Home Screen  
+  
+![](https://cdn.discordapp.com/attachments/958703358414323724/987686063042609182/Homescreen.png)  
+
 - Continue Game
 - New Game
 - Options
