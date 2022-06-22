@@ -100,7 +100,9 @@ Eine Ökonomie im klassischen Sinne gibt es in unserer Spielwelt nicht, da unser
 Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen Umgebung, die nachfolgende Umgebung wird bereits angedeutet. 
 
 # 3.3 Game Options
-Momentan sind keine Game Options geplant
+In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
+
+![Optionös14](https://user-images.githubusercontent.com/100286052/174438542-c07c2e54-2104-4004-9c19-f1f34adea24f.png)
 
 # 3.4 Replaying and Saving
 Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
