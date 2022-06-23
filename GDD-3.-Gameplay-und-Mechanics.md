@@ -84,7 +84,7 @@ Der Begriff Loot beschreibt in diesem Spiel Items, welche während der Kampfphas
 - Buff
 - Debuff
 
-Loot kann durch Kiste, Kämpfe und Interaktionen erhalten werden und dienen dem Spieler als Hilfe, Dabei wird Loot immer aus einem Pool von Gegenständen zufällig geholt welcher sich nach Level, Level Fortschritt, Gegner und Secrets unterscheidet. Die Items die so erhalten werden können, sollen dem Spieler kurzzeitig Vorteile bringen.
+Loot kann durch Kisten, Kämpfe und Interaktionen erhalten werden und dienen dem Spieler als Hilfe, Dabei wird Loot immer aus einem Pool von Gegenständen zufällig geholt welcher sich nach Level, Level Fortschritt, Gegner und Secrets unterscheidet. Die Items die so erhalten werden können, sollen dem Spieler kurzzeitig Vorteile bringen.
 
 Je nach Wirkungsdauer oder Wirkungsstärke, werden die alle Items einer Wertigkeitskategorie zugewiesen :
 - common
