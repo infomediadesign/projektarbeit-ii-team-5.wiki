@@ -3,7 +3,9 @@
 Aus der folgenden Tabelle wird unsere aktuelle Zeitplanung für den Testprozess unseres Spiels ersichtlich.  
 Wir unterscheiden hier zwischen den einzelnen Abschnitten welche getestet werden müssen, wie wir sie testen werden und wann in der Gesamtplanung des Projektes diese verortet sind.  
   
-*Tabelle hier einfügen*  
+
+![Screenshot (413)](https://user-images.githubusercontent.com/100286052/176416084-bd9af723-24c5-4090-aebe-def054c9acb9.png)
+
   
   
 # 2. Teststrucktur  
