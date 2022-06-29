@@ -7,7 +7,13 @@ Da die Linkstrucktur aktuell noch nicht so funktioniert wie wir es wollen nutzen
   
 # Game Testing  
 ## 1. Game Testing Zeitplan  
-## 2. Testarten
+## 2. Teststrucktur  
+### 2.1 Testkombinationstabellen  
+### 2.2 Test Trees  
+### 2.3 Test Flow Diagramme  
+## 3. Testberichte  
+### 3.1 Umfrage / Fragebogen  
+## 3.2 Balancing des rundenbasierten Kampfsystems
   
 
 # Game Design Dokumentation (GGD) :   
