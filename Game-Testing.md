@@ -645,7 +645,6 @@ href="file:///C:/Users/micha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -710,7 +709,6 @@ href="file:///C:/Users/micha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -788,6 +786,11 @@ Schritt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum d
 </body>
 
 </html>
+  
+  
+Aus der folgenden Tabelle wird die Art der Testdurchführung für den Testprozess unseres Spiels ersichtlich.  
+Wir unterscheiden hier zwischen den einzelnen Abschnitten "Was getestet werden muss", "Wie wir es testen werden" und "Warum diese Tests Nötig sind".  
+Die Numerierung dient zum Abgleich mit der ersten Tabelle, da beide zusammengehören.  
 
 
     
@@ -1431,8 +1434,7 @@ href="file:///C:/Users/micha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><![endif]-->
-<style>
+</xml><![endif]--
 <!--
  /* Font Definitions */
  @font-face
@@ -1497,7 +1499,6 @@ href="file:///C:/Users/micha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
