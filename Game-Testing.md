@@ -770,7 +770,7 @@ table.MsoTableGrid
 
 Schritt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum des Tests | erledigt (e)   unerledigt (u)
 -- | -- | -- | -- | -- | --
-1 | Konzepte, Grafik   Design, Ui und Menü Führung | Während der Design   Phase, zu Beginn der Entwicklung | Sollen stimmig, intuitiv   und den Spieler nicht verwirren | 28.04.2022   05.05.2022 | e
+1 | Konzepte, Grafik   Design, UI und Menüführung | Während der Design   Phase, zu Beginn der Entwicklung | Sollen stimmig, intuitiv   und den Spieler nicht verwirren | 28.04.2022   05.05.2022 | e
 2 | Story, Dialoge und   Rechtschreibung | Im Anschluss zum   Schreibprozess und vor Abschluss des Projektes | Zusammenhängende   Story, sinnvolle Dialoge und keine Rechtschreibfehler | 22.07.2022   29.07.2022 | u
 3 | Level Design | Nach Fertigstellung   des Levelkonzeptes | Sollen intuitiv und   spaßig wirken | 02.07.2022   09.07.2022 | u
 4 | Ausgebesserte und   angepasste Grafiken, Designs und Level | Nach Annahme Des Feedbacks | Grafiken sollen ein   Stimmiges Gesamtbild und den finalen Look des Spieles bilden | 07.07.2022   14.07.2022 | u
