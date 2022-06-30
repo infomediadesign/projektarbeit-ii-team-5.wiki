@@ -649,19 +649,12 @@ href="file:///C:/Users/micha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:3 0 0 0 1 0;}
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
@@ -775,19 +768,19 @@ table.MsoTableGrid
 
 
 
-Schritt | Was soll getestet   werden | Wann | Gewünschtes Verhalten | Datum des Tests | ü   û
+Schritt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum des Tests | erledigt (e)   unerledigt (u)
 -- | -- | -- | -- | -- | --
-1 | Konzepte, Grafik   Design, Ui und Menü Führung | Während der Design   Phase, zu Beginn der Entwicklung | Sollen stimmig, intuitiv   und den Spieler nicht verwirren | 28.04.2022   05.05.2022 | ü
-2 | Story, Dialoge und   Rechtschreibung | Im Anschluss zum   Schreibprozess und vor Abschluss des Projektes | Zusammenhängende   Story, sinnvolle Dialoge und keine Rechtschreibfehler | 22.07.2022   29.07.2022 |  
-3 | Level Design | Nach Fertigstellung   des Levelkonzeptes | Sollen intuitiv und   spaßig wirken | 02.07.2022   09.07.2022 |  
-4 | Ausgebesserte und   angepasste Grafiken, Designs und Level | Nach Annahme Des Feedbacks | Grafiken sollen ein   Stimmiges Gesamtbild und den finalen Look des Spieles bilden | 07.07.2022   14.07.2022 |  
-5 | Design der Mechaniken | Nach Ausarbeitung der   Mechaniken | Mechaniken sollen vom   Konzept ins Spiel passen | 12.06.2022   19.06.2022 | ü
-6 | Umsetzung der   Mechaniken | Testen nach Start in   der Spielanwendung | Mechaniken sollen   funktionieren und Spaß machen | 22.07.2022   29.07.2022 |  
-7 | Test/Demo Version | Nach Fertigstellung   der Versionen | Spiel sollte startbar   und vollfunktional sein | 12.06.2022   19.06.2022 | ü
-8 | Spielbares Level | Nach Fertigstellung   jedes Levels | Jedes Level soll Spaß   machen, seinen Platz in der Gesamtdramaturgie haben und intuitiv für den   Spieler sein | 14.07.2022   21.07.2022 |  
-9 | Balancing | Nach dem alle Entitys   ihre festen Stats erhalten haben | Spiel sollte fair   aber herausfordernd sein | 14.07.2022   21.07.2022 |  
-10 | Polishing | Nach Implementierung   aller anderen Funktion | Letzte Ausarbeitung   des Spieles | 03.09.2022   10.09.2022 |  
-11 | Bug Fixing | Nach Implementierung   aller anderen Funktion | Spiel sollte keine   Bugs haben | 03.09.2022   10.09.2022 |  
+1 | Konzepte, Grafik   Design, Ui und Menü Führung | Während der Design   Phase, zu Beginn der Entwicklung | Sollen stimmig, intuitiv   und den Spieler nicht verwirren | 28.04.2022   05.05.2022 | e
+2 | Story, Dialoge und   Rechtschreibung | Im Anschluss zum   Schreibprozess und vor Abschluss des Projektes | Zusammenhängende   Story, sinnvolle Dialoge und keine Rechtschreibfehler | 22.07.2022   29.07.2022 | u
+3 | Level Design | Nach Fertigstellung   des Levelkonzeptes | Sollen intuitiv und   spaßig wirken | 02.07.2022   09.07.2022 | u
+4 | Ausgebesserte und   angepasste Grafiken, Designs und Level | Nach Annahme Des Feedbacks | Grafiken sollen ein   Stimmiges Gesamtbild und den finalen Look des Spieles bilden | 07.07.2022   14.07.2022 | u
+5 | Design der Mechaniken | Nach Ausarbeitung der   Mechaniken | Mechaniken sollen vom   Konzept ins Spiel passen | 12.06.2022   19.06.2022 | e
+6 | Umsetzung der   Mechaniken | Testen nach Start in   der Spielanwendung | Mechaniken sollen   funktionieren und Spaß machen | 22.07.2022   29.07.2022 | u
+7 | Test/Demo Version | Nach Fertigstellung   der Versionen | Spiel sollte startbar   und vollfunktional sein | 12.06.2022   19.06.2022 | e
+8 | Spielbares Level | Nach Fertigstellung   jedes Levels | Jedes Level soll Spaß   machen, seinen Platz in der Gesamtdramaturgie haben und intuitiv für den   Spieler sein | 14.07.2022   21.07.2022 | u
+9 | Balancing | Nach dem alle Entitys   ihre festen Stats erhalten haben | Spiel sollte fair   aber herausfordernd sein | 14.07.2022   21.07.2022 | u
+10 | Polishing | Nach Implementierung   aller anderen Funktion | Letzte Ausarbeitung   des Spieles | 03.09.2022   10.09.2022 | u
+11 | Bug Fixing | Nach Implementierung   aller anderen Funktion | Spiel sollte keine   Bugs haben | 03.09.2022   10.09.2022 | u
 
 
 
@@ -795,6 +788,7 @@ Schritt | Was soll getestet   werden | Wann | Gewünschtes Verhalten | Datum des
 </body>
 
 </html>
+
 
     
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
