@@ -2,7 +2,7 @@
 # 6.1 Visual System
 ## 6.1.1 Home Screen  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/987686063042609182/Homescreen.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Homescreen.png)  
 
 - Continue Game
 - New Game
@@ -19,7 +19,7 @@ Auch die Credits sind aus dem Home Menu erreichbar, hier wird ein Bild von unser
 - I want to try again.
 - I quit.  
 
-![Death screen2](https://user-images.githubusercontent.com/100286052/174438105-a9d5a9b0-59f3-486b-847d-265e6ba70353.png)
+![Death screen2](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Deathscreen.png)
   
 Der **Game Over** Screen erscheint, wenn ein Spieler alle Mitglieder der Party verliert und diese nun bewusstlos sind. Dann wird der Kampf beendet und der “**Game Over**”-Screen erscheint.
 Hier kann der Spieler die passiv-aggressiven Antworten “I want to try again.” oder “I quit.” eingeben. Der “try again”-Button bringt den Spieler zum letzten geladenen Checkpoint und stellt den da gesicherten Save-State wieder her. Der “Quit”-Button bringt den Spieler zurück in das Home-Menu.
@@ -33,33 +33,28 @@ Als einziges HUD-Element befindet sich in der unteren rechten Ecke ein kleines B
 ### 6.1.3.1 Inventory
 Das Inventar wird aus dem Roaming Screen aufgerufen und legt sich als Grafik über diesen. Es zeigt den Inventar-Inhalt als Items an, wenn sich die Auswahl über einem dieser befindet wird eine Beschreibung eingeblendet.
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/UI/Inventory/InventoryBlank.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/Inventory_Empty.png)
 
 Folgende Grafiken sind Beispiele für Items die im Inventar angezeigt werden können:
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/DirtBomb_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Heidelbeere_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/Seifenblase_Wiki.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/Item_Dirtbomb.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/Item_Healberry.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/Item_Seifenblase.png)
 
 Am unteren rechten Bildschirmrand wird immer ein Rucksack angezeigt, der das Inventar diegetisch symbolisiert. Ist das Inventar gechlossen, zeigt es einen geschlossenen Rucksack, ist das Inventar geöffnet einen offenen.
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagClosed_Wiki.png) ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/BagOpen_Wiki.png) 
+![UI_Bag_Closed](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/UI_Bag_Closed.png) ![UI_Bag_Open](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/items_inventory/UI_Bag_Open.png) 
 
 ## 6.1.4 Fight Screen    
   
-![](https://cdn.discordapp.com/attachments/932222571930349638/985861573417513000/Fightscreen3.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Fightscreen.png)  
   
 Der Fightscreen besteht aus mehreren Komponenten. Der Hintergrund zweigt ein Waldsetting. Am oberen Rand, sind die Intervalle des Rundensystems zu sehen, auf dem Icons der Kampfteilnehmer abgebildet werden sollen, um die Kampfübersicht zu visualisieren.  
 Mittig werden Modelle der Kampfteilnehmer eingezeichnet.  
 Das untere Viertel zeigt die Kampfanzeige. Sie selbst besteht aus vier Aspekten. Links ein Auswahlmenu für verschiedene Aktionen. Hat man hiervon eine ausgewählt findet sich rechts davon ein Untermenu um die genaue Handlung auszuwählen. Rechts hiervon ist die Anzeige der verbleibenden und maximalen HP. Hiervon rechts ist eine Prozentzahl zu finden, welche den Füllstand der Special Attack anzeigt. 
-  
-## 6.1.5 Pause Screen  
-Im Pause Screen kann der Spieler durch auswählen und bestätigen das Spiel fortsetzen, das Spiel beenden oder in die Optionen wechseln.
 
-![Pause Menue](https://user-images.githubusercontent.com/100286052/174438398-d694c1f4-eeba-4597-9cf7-88265dbab530.png)
-
-## 6.1.6 Options
+## 6.1.5 Options
 In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
 
-![Optionös14](https://user-images.githubusercontent.com/100286052/174438542-c07c2e54-2104-4004-9c19-f1f34adea24f.png)
+![Options](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Options.png)
 
 # 6.2 Control System  
 ## 6.2.1 Gebrauchte Knöpfe
@@ -80,7 +75,7 @@ In der Welt öffnet dieser Knopf das Inventar, im Titel-Bildschirm öffnet er de
 **Knopf 4 (Y)**  
 In der Welt öffnet dieser Knopf die Options, im Inventar öffnet dieser Knopf die Map.  
 
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/WikiGraphics/ControlsUndScreens.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/mechanics/ControlsUndScreens.png)
 
 
 # 6.3 Audio, music, sound effects 
