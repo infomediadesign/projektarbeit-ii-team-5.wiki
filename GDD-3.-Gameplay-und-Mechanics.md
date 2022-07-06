@@ -104,7 +104,7 @@ Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen U
 # 3.3 Game Options
 In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
 
-![Options Screen](https://github.com/infomediadesign/projektarbeit-ii-team-5/tree/main/wiki_graphics/mechanics)
+![Options Screen](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Options.png)
 
 # 3.4 Replaying and Saving
 Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
