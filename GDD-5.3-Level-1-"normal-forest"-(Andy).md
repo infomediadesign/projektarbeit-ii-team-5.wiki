@@ -1,6 +1,6 @@
 # 5.3.1 Tile-Atlas des Levels
 
-![Tile Atlas lvl1](https://user-images.githubusercontent.com/100286052/174329239-3b3d5f74-612e-4f96-8b7e-d5ff78ab33e6.png)  
+![Tile Atlas lvl1](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level1/Tileset_Props_Level1.png)  
 
 Linksseitige Assets bis einschließlich zu den Bäumen wurden, wurden wie aus der Artbible zu entnehmen von Michael und Lisa erstellt.
 Zur Ergänzung und Vervollständigung des Levels wurden die Assets rechts ab den Ranken von Andreas Otzofszky erstellt.  
@@ -12,7 +12,7 @@ Ein Fragezeichen, um zufällige Item Drops zu kennzeichnen.
 
 # 5.3.2 Tilesets 
 
-![xxl sprite sheet](https://user-images.githubusercontent.com/100286052/174329632-90323bb1-8c5f-4685-a10f-99445e296b83.png)
+![xxl sprite sheet](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level1/Tileset_Characters_Level1.png)
 
 Alle hier aufgeführten Assets wurden von Andreas Otzofszky erstellt. Zu sehen sind verschiedene statische NPCs sowie Gegner und Spieler-Charakter Inklusive aller ihrer benötigten Overworld Animationen.
 
