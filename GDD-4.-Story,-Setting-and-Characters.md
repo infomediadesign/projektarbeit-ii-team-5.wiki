@@ -44,20 +44,22 @@ Der von pinken Pilzen und Kristallen überwucherte Tempel liegt tief im Wald, au
 Blaise (Main Character)  
 Der Seelenfeuerfuchs Blaise ist der Hauptcharakter und Held des Spiels. Mit seinen Heilkräften dient er als Mage/Support. Selbst besitzt er allerdings keine weiteren starken Attacken.
 Nur wenn Blaise am Ende des Kampfes noch steht, kann der Gegner von der Pilvergiftung geheilt werden. Sollte der Gegner nicht geheilt werden können, gilt er in diesem Spielstand als verloren und kann in keinen weiteren Puzzles zur Hilfe kommen.
-![Blaize2](https://user-images.githubusercontent.com/100286052/174497878-aaaf83c5-8654-4c7a-8a92-efd0b1dfb73e.png)
-![Blaize](https://user-images.githubusercontent.com/100286052/174497883-28a4edaf-6713-425d-8a05-820dacdce372.png)
+
+![Blaize2](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Blaise_Front.png)
+![Blaize](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Blaise_Back.png)
 
 
 Hirsch/Elch  
 Kaya ist der Tank der Party und der erste Freund, den wir am Anfang unseres Abenteuers suchen müssen/wollen. Mit seinem mächtigen Geweih kann er starke physische Angriffe verursachen. Sein Fell ist mit einer Blumen- und Birkenoptik gemustert.   
 
-![Elk](https://user-images.githubusercontent.com/100286052/174497897-c82f208c-a7a1-4fb8-8df9-1aa10d7cd98d.png)
+![Elk](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Elch_Side.png)
 
 
 Vogel  
 Der kleine Donner-/Elektrizitätsvogel Lynn fliegt stets über unsere Kopfe hinweg und kann uns so Tipps für versteckte Items geben. Er selbst ist jedoch zu schwach um die Items tragen zu können. Einmal pro Fight kann Lynn einen Blitz vom Himmel schießen lassen, welcher eine menge Schaden verursacht und darum einen langen cool-down benötigt. 
 Der Vogel hat sich in einem Geheimgang versteckt. Dadurch finden wir als Spieler den ersten Geheimgang.
-![birb](https://user-images.githubusercontent.com/100286052/174497904-c4f2be92-bf94-43cf-8eb4-05f7244b35e5.png)
+
+![birb](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Birb_Side.png)
 
 
 Schleiereule  
