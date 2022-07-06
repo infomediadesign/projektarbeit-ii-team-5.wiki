@@ -60,15 +60,15 @@ Erste Edition der Tiles des prototypisierten Levels
 
 # 9.3 Mockups    
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/968810252709548062/unknown.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Mockup_Fightscreen_01.png)  
 Erste Edition des Fight Screen Mock-Ups  
   
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/971811253251092491/IMG_3179.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Mockup_Fightscreen_02.png)  
 Zweite Edition des Fight Screen Mock-Ups
 
 
-![](https://user-images.githubusercontent.com/100286052/167379979-a6926610-6c42-4331-b1be-f2d0435f7b8e.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Mockup_Pausescreen.png)
 Erste Version eines Pause Menüs
   
 
@@ -76,58 +76,58 @@ Erste Version eines Pause Menüs
    
 ## 9.4.1 Charakter Sprites  
    
-![](https://cdn.discordapp.com/attachments/958703358414323724/972101019855118396/Charackter_als_Sheet_1.png)  
-![](https://cdn.discordapp.com/attachments/958703358414323724/972101062762823710/Charackter_als_Sheet_1-export.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Characters_small.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Characters_big.png)  
 Erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert auf 1000%) 
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972510194405896242/Animation_Blaiz.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Blaise_Walkcycle.png)  
 Spritesheet der Walk-Animation des Hauptcharakters
   
   
 ## 9.4.2 größere Botanik  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/972105432103546900/Sprite_ranken64x64.png)
-![](https://cdn.discordapp.com/attachments/958703358414323724/972105432317444226/Sprite_Baume6464.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Botanik_01.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Botanik_02.png)  
   
 Erste Edition größerer Botanik Sprites  
   
 ## 9.4.3 Miscellaneous  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/972105431877046372/Sprite_bodenkram3232.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Miscellaneous_01.png)  
 Erste Edition verschiedener miscellaneous Sprites  
   
   
 # 9.5 Moodboards  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972488211173621871/Moodboard_1.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Moodboard_Colorscheme.png)  
 Erstes Moodboard für unsere Spielwelt  
   
     
   
 
-![](https://cdn.discordapp.com/attachments/916007876609310792/972488210821308436/Moodboard_2.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Moodboard_LeagueChampions.png)  
 Erstes Moodboard für unsere Gegner  
     
   
 
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972492227693658273/Screenshot_328.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Moodboard_GDG.png)  
 Moodboard Sammlung aus Grundlagen der Gestaltung  
   
   
 # 9.6 Logo  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972506992478396456/Icon_ohne_mit.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Idea_Logo_01.png)  
 Logo Vorschlag Nr.1  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/969575539255943178/Tail-export.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Idea_Logo_02.png)  
 Logovorschlag Nr.2  
   
-![](https://cdn.discordapp.com/attachments/964559638546759780/972506214598582352/logotest.jpg)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Idea_Logo_03.png)  
 Logovorschlag Nr.3 (wird noch gepixelt)  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/969572035120496680/shroom_transparent.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Idea_Logo_04.png)  
 Logovorschlag Nr.4  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/969572035367931924/shroom_opaque.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Idea_Logo_05.png)  
 Logovorschlag Nr. 4 (mit gepixeltem Hintergrund)
