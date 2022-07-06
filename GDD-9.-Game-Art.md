@@ -10,43 +10,43 @@ Erstes Artwork unserer Party
 Genauere Zeichnung der drei Party Member  
   
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/963093474033406012/Fox_Fire_Spirit.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Blaise.png)  
 Genauere Zeichnung des Main Charakters  
   
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/963093472775143495/Fox_Spirit_Pixel_32.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Pixel_Blaise.png)  
 Pixelart unseres Main Charakters  
   
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972499618355101706/groupwork_2_skizzen.jpg)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Enemies.jpg)  
 Erste Skizze einiger Gegner normal und infiziert  
 
   
 ## 9.1.2 Environmental Concept Art  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486862046375936/Waldgeister-Dorf.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Village.png)  
 Erstes Zeichnung des Dorfes der Waldgeister  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486861656309770/Level_Zeitstrahl.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Sketch_Levelzeitstrahl.png)  
 Zeitstrahl, welcher die verschiedenen Level zeigt  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486863019450468/tropischer_Birkenwald.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Forest.png)  
 Zeichnung des Farbübergangs des Waldes  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486864130945064/ziggarat.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Temple.png)  
 Erste Skizze des großen Tempels  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486862423871498/Pilze.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Mushrooms_01.png)  
 Erste Konzeptskizze der Pilze  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972486861069090876/pilze.jpg)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Mushrooms_02.jpg)  
 Genauere Skizze der Pilze  
   
 
@@ -54,7 +54,7 @@ Genauere Skizze der Pilze
 # 9.2 Tilesets  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972473445482893312/Tile_Set_kuhl.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Tileset.png)  
 Erste Edition der Tiles des prototypisierten Levels  
 
 
