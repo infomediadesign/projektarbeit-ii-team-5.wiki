@@ -1,27 +1,27 @@
 # 5.3.1 Tile-Atlas des Levels
 
- ![](https://cdn.discordapp.com/attachments/916007876609310792/987458315141390436/Tileset_Forest_Spirits_-_Michi_fancy.png)  
+ ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Tileset_All_Level2.png)  
 Sämtliche Assets, welche hier abgebildet sind und benutzt wurden, wurden, wenn nicht anders in der Art Bible unseres Teams vermerkt, von Michael Kinzie erstellt.
 
 # 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte  
 
-![](https://cdn.discordapp.com/attachments/916007876609310792/987460176204415036/blaize_and_npcSprite_sheet.png)  
-![](https://cdn.discordapp.com/attachments/916007876609310792/987460176418340914/Sprite_sheet_Enemys_lvl1.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Blaise_Tileset.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Enemy_Shroom_Tileset.png)  
 DIe Animationen hier, sind für unseren Main Charakter und den Common Enemy des Spiels. Diese Animationen wurden von Andreas Otzofszky erstellt.  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987460663125368922/Animation_folgt.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Enemie_Characters.png)  
 Diese Assets, werden in Zukunft noch animiert. Die normale (nicht pink/lila) Variante der Charaktere bekommt eine Idle Animation und eine Walk Animation.  
 Die infected (pink/lila) Variante bekommen eine Idle Animation, eine Walk Animation und eine Angriffs Animation.
 
 # 5.3.3 Eine pixelgenaue Visualisierung des vollständigen Levels  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987462594371665940/Level_2_map.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Overview_Level2.png)
 
 # 5.3.4 Levelbeschreibung  
   
 **Abschnitt 1 : Vorraum**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457739980701766/Level_2_abschnitt_1.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_01.png)  
   
 Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine kleinere Lichtung ohne Gegner, welche Spielern, welche vom Levelwechsel überrascht oder verwirrt wurden einen ruhigen Moment um sich zu orientieren. Der Ausgang bzw. die Überleitung zum nächsten Abschnitt ist direkt rechts des Spawnpoints, dort wo die meisten Spieler intuitiv hin laufen werden. Am unteren Rand können Spieler einen verdeckten Gang in einen Geheimraum finden, in welchem ein einfacher Gegner eine Lootkiste bewacht.    
   
@@ -30,7 +30,7 @@ Der erste Abschnitt ist ein entspannter Einstieg in das Level. Es ist eine klein
   
 **Abschnitt 2 : Brunnenlichtung & wiederholende Gänge**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457740291076146/Level_2_abschnitt_2.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_02.png)  
   
 Der zweite Abschnitt besteht aus zwei größeren Bereichen. Er bietet dem Spieler die Möglichkeit sich auf den ersten Bossfight des Levels vorzubereiten.  
 Der erste Bereich ist eine Lichtung mit einem Brunnen. Diese wird von zwei Gegnern bewacht. Die Spieler können mit dem Brunnen interagieren, woraufhin ihnen ein Dialogfeld eröffnet wird, welches sie darauf hinweist, dass am Grunde ein Objekt liegt, welches interessant aussieht, sie es allerdings nicht erreichen können und Hilfe brauchen um es zu bekommen.  
@@ -43,7 +43,7 @@ Der Übergang zu Abschnitt 3 ist am Ende des Ganges leicht zu finden.
   
 **Abschnitt 3 : Feenring-Lichtung & Bossfight Nr.1**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457740605628426/Level_2_abschnitt_3.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_03.png)  
   
     
 Die Spannung aus Abschnitt 2 wird mit dem Erreichen der Lichtung gelöst, welche im ersten Moment leer sein soll.  
@@ -59,7 +59,7 @@ Sollten die Spieler die Kröte geheilt haben, so kann die geheilte Kröte nun am
 
 **Abschnitt 4 : Wegkreuzung**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457740932796446/Level_2_abschnitt_4.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_04.png)  
   
   
 Die Wegkreuzung besteht aus einer einzigen größeren Lichtung, welche mit einigen Gegnern gefüllt ist.  
@@ -73,7 +73,7 @@ Je nach Entscheidung der Spieler, betreten sie nun Abschnitt 5 oder 6.
 
 **Abschnitt 5 : Labyrinth**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457741255770192/Level_2_abschnitt_5.png)    
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_05.png)    
   
 Dem mysteriösen Eingang folgend, stehen die Spieler schnell vor einer Art Labyrinth.  
 Die genaue Ausarbeitung des Labyrinths ist noch nicht ganz fertig; aktuell stehen zwei verschiedene Optionen zur Auswahl, welche Konsequenzen auf das Gesamt-Geschehen haben könnten. Hierzu wurde noch keine gemeinschaftliche Entscheidung getroffen.  
@@ -84,7 +84,7 @@ Die zwei Optionen sind wie folgt :
 Die zweite Option wird derzeit präferiert, allerdings müsste sie innerhalb der Lore und Story eingebunden und begründet werden. Ob dies durchgeführt, ist wie gesagt noch nicht festgelegt.  
   
 Hier ist noch eine Alternativdarstelltung, welche den Zwischenraum zwischen den Wegen besser verdeutlich und das Labyrinth besser erkenntlich macht :  
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457741553532928/Level_2_abschnitt_5_alt.png)    
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_06.png)    
   
   
 Das Labyrinth ist mit Gegnern und Lootkisten gefüllt und endet im unteren rechten Eck. Es geht in den finalen Abschnitt über.
@@ -92,7 +92,7 @@ Das Labyrinth ist mit Gegnern und Lootkisten gefüllt und endet im unteren recht
 
 **Abschnitt 6 : optionaler Waldweg**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987462397637836830/Level_2_abschnitt_6.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_07.png)  
   
 Obwohl der breitere Weg der Waldkreuzung zielführender wirken soll, ist er es nicht. Dieser gangartige Abschnitt besteht aus kleineren Lichtungen, welche eine Möglichkeit des Loot-farmings darstellt. Wählen die Spieler diesen Weg, werden sie allerdings trotzdem belohnt, und das nicht nur mit dem Droploot der Gegner.  
 Sie können auf der letzten Lichtung ein Schild finden, welches ihnen den genauen Weg durch das Labyrinth verrät.  
@@ -101,7 +101,7 @@ Außerdem können sie eine Kiste finden. Um an diese zu kommen, brauchen sie all
 
 **Abschnitt 7 : Letzte Lichtung & Bossfight Nr.2**  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987457742216245339/Level_2_abschnitt_7.png)    
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level2/Level2_08.png)    
   
   
 Die Letzte Lichtung bietet den Spielern die bis dahin größte Herausforderung. Nicht nur einen Bosskampf; sondern gleich drei auf einen Streich.  
