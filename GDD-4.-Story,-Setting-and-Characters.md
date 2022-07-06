@@ -65,48 +65,46 @@ Der Vogel hat sich in einem Geheimgang versteckt. Dadurch finden wir als Spieler
 Schleiereule  
 Athene ist eine weise Eule, die ein wachsames Auge über die Geschehnisse des Waldes hat. Als Vorsitzende des Dorfes wird sie für jedes Problem konsultiert.
 
-![owl%-export](https://user-images.githubusercontent.com/100286052/174496893-331eff94-9ab5-437a-9280-74e533b2499d.png)
+![Old Owl](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Owl_Side.png)
 
 Igor der falsche Hase  
 Der kleine süße Hase spielt schon zu beginn gute Miene zum falschen Spiel. Hinterlistig schickt er uns in den Wald, um uns loszuwerden und bringt somit den Stein für unser Abenteuer ins Rollen. Was niemand weiß, später werden wir ihm wieder begegnen...
 
-![Hase](https://user-images.githubusercontent.com/100286052/174496865-70b789a1-a2d4-4d98-9932-d9a5a9059109.png)
+![Hase](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Bunny_Side.png)
 
 Shroomboi  
 Der Sonnenschein zum Schatten der Gegner. Es gibt nicht nur einen Shroomboi es gibt viele, sie sind müde, verspielt aber vor allem verpeilt. Die Shroombois überraschen den Spieler an den unerwartetsten Ecken. Sie mögen Streicheleinheiten, wenn man es jedoch übertreibt können merkwürdige Dinge geschehen...
 
-![shroomboi](https://user-images.githubusercontent.com/100286052/174436950-4af288bf-0cf5-4990-b395-06b38a7bc4f8.png)
+![shroomboi](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Easteregg.png)
 
 Samson, das Ferkel  
 Samson ist ein kleines Ferkel, welches sich gerne mal zu tief in den Wald wagt und gerne mal verirrt. Als Opfer der Infektion mutiert er zum Warzenschwein und greift alles und jeden um ihn herum mit schweren Rammangriffen an.
 
-![Samson](https://user-images.githubusercontent.com/100286052/174437316-fd6c391e-57fc-4dd3-ac8c-6cd0d9211a02.png)
+![Samson](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Pig_Side.png)
 
 Egon, die Ente  
 Egon ist einer der Waldbewohner, die von den Pilzen infiziert worden sind. Er ist unglücklich, da alles Wasser verschmutzt ist. Auf seiner Suche nach mehr Wasser, hat er sich hier her verlaufen. Einmal pro Kampf kann er ein Ei legen aus welchem ein mutiertes Küken auf den Gegner rennt. Dadurch ist der Gegner verängstigt und der Kampf kann verlassen werden.  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/988163104191942686/Ente.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Duckling.png)  
 
 
 Eidechse mit Hörnern  
 Kaku ist eine seltene Spezies der Eidechsen. Mit ihren feinen Hörnern kann sie feine Sträucher für den Spieler entfernen.  Auch ihr fehlt eine saubere Wasserquelle, weswegen sie nur genug Kraft hat um einen der überwucherten geheimen Wege für den Spieler freizuschalten.  
    
-![](https://cdn.discordapp.com/attachments/916007876609310792/988163103730589796/Echse.png)  
- 
-  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Dragon.png)  
 
 Schnecke  
 Die schleimige Schnegge kriecht schon lange auf den infizierten Pilzen umher. Durch ihre Klebrigkeit, kann sie während eines Kampfes eine klebrige Spur hinterlassen. Sie weist den Spieler auf das Pilzrätsel hin.    
   
-![snegge](https://user-images.githubusercontent.com/100286052/174496856-4a874b5f-5638-45ac-b843-48168cf8485a.png)
+![snegge](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Snail.png)
 
 Gunnar die Kröte  
 Gunnar ist ein angenehmer Zeitgenosse. Auf Manche mag er schon fast zu freundlich wirken, doch das macht ihm nichts aus. Er ist gemütlich im Leben unterwegs und genießt es in vollen Zügen. Vor allem wenn es Essen gibt, ist Gunnar immer dabei, was ihn allerdings auch anfällig für schlechte Ideen macht.  
 
-![](https://cdn.discordapp.com/attachments/916007876609310792/987681690254200832/Frog_1.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Frog_Side.png)
   
 Betsy, Bevis und Biff, das Bienen Trio  
 Die drei Bienengeschwister, waren schon immer unzertrennlich. Egal was sie machen; Hauptsache gemeinsam. Sie gleichen sich aufs kleinste Haar und werden selbst von Bekannten noch gerne mal verwechselt. Auf Außenstehende mögen sie abweisend und grimmig wirken, doch sind sie alle drei warmherzig und freundlich. Hat man diese drei auf seiner Seite, hat man eine solide Einheit für sich gewonnen.  
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/987681689960603720/Bee_3.png)
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/NPC_Bees.png)
 
