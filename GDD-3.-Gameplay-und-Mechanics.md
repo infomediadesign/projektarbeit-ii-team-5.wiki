@@ -41,7 +41,7 @@ Die Spieler kann innerhalb seines Sichtfeldes immer folgendes erkennen :
 Sobald die Spieler alles auf der aktuellen Lichtung erledigt haben, was sie tun können, müssen sie sich einen Weg auf die nächste Lichtung suchen.  
   
   
-![](https://cdn.discordapp.com/attachments/916007876609310792/972500563323400242/Bild2.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/mechanics/Concept_Playflow.png)  
 detailierte Skizze eines prototypisierten Levels  
 
 
@@ -68,14 +68,14 @@ Eintritt in den Kampf: Wer auch immer den Kampf iniziiert hat, Feind oder Spiele
 Anstatt, dass wie in Dragon Quest oder MOTHER in jeder Runde jeder Akteur eine Aktion nutzt, hat jeder Akteur einen Zähler namens “NAT” (Next Action Timer), welcher jede Runde um -1 gesenkt wird. Erreicht der Zähler 0 oder weniger darf der Akteur in der Runde eine Aktion ausführen, und der Zähler wird wieder auf einen Wert gesetzt, abhängig von dem “default NAT” des Akteures und der ausgeführten Aktion.
 Beispiel: Es ist Runde 1, der NAT des PCs(Player Character) ist 0, da er den Kampf mit einem Vorteil gestartet hat. Der NAT des Gegners ist 6, sein default NAT. Der PC darf eine Aktion ausführen und entscheidet sich für “Quick Attack”, ein Angriff mit halber Stärke, der aber den folgenden NAT um 2 senkt. Dadurch ist der Folgende NAT des PCs 5 anstatt dem dNAT von 7. Bis Runde 6 geschieht nichts, in Runde 6 hat der PC einen NAT von 0 und der Gegner 1. Das heißt der Spieler ist wieder an der Reihe, nutz aber diesmal einen normalen Angriff und setzt seinen NAT auf 7, seinen NAT. Jetzt erst in Runde 7 darf der Gegner angreifen, und da der Spieler eine “Quick Attack” nutzte hatte der Spieler 2 Angreife vor dem Gegner. Zum Planen solcher Situationen steht dem Spieler auf dem Bildschirm eine Kampfprognose zur verfügung in Form eines Zeitstrahles:
 
-![](https://cdn.discordapp.com/attachments/916007876609310792/972479254619111434/battleuimocku.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/mechanics/Fightscreen_Zeitstrahl_Mockup.png)  
 
-(Das gezeigte Mock-up repräsenteirt NICHT die Wörtlich geschriebene Situation) 
+(Das gezeigte Mock-up repräsenteirt NICHT die wörtlich geschriebene Situation und ist lediglich zur Visualisierung des Konzepts gedacht!) 
 
 ### 3.2.5.3 Schadensformel
 Angerichteter Schaden wird berechnet mit folgender Formel:
 
-![](https://cdn.discordapp.com/attachments/916007876609310792/972894266386944010/Screenshot_304.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/mechanics/Damage.png)  
   
 ## 3.2.6 Skill Tree  
 Skill Trees werden nicht verwendet.
@@ -104,7 +104,7 @@ Die Kamera folgt dem Spieler über omnidirectional Scrolling, in der aktuellen U
 # 3.3 Game Options
 In den Optionen kann der Spieler die Lautstärke von Music, Ambient und SFX anpassen. Außerdem hat der Spieler die Möglichkeit das Farbset der Menü Boxen an wechseln
 
-![Optionös14](https://user-images.githubusercontent.com/100286052/174438542-c07c2e54-2104-4004-9c19-f1f34adea24f.png)
+![Pause Screen](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Mockup_Pausescreen.png)
 
 # 3.4 Replaying and Saving
 Es existieren feste Checkpoints, dargestellt durch ein Objekt, die automatisch den Spielfortschritt speichern. Wiederholte Durchläufe gehen durch Vorwissen schneller, mit dem Ziel leichter Secrets zu finden und alle Bewohner zu heilen. Das Spiel kann nur gestartet oder fortgesetzt werden, es existiert keine Kapitel oder Levelwahl. 
