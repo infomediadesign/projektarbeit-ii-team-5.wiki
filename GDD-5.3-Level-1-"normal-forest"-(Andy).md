@@ -66,11 +66,11 @@ Hier muss der Spieler auf den Schatten des Pilzes achten und in die entgegengese
 
 # 5.3.5 Konzeption  
 Nach Absprache mit dem Team wurde der Levelprototyp über ein Flowchart geplant, in dem alle wichtigen Räume und Events festgelegt wurden.  
-![Screenshot (389)](https://user-images.githubusercontent.com/100286052/174348887-79c77a4e-2064-4481-9df2-21408a3d8e02.png)
+![Screenshot (389)](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level1/Level1_Concept_01.png)
   
 Darauf folgte das Mapping, bei dem ein erster Layout Prototyp entstand. Das Design hat sich nach Überlegung, Absprache und Kritik Verändert und wurde in einer zweiten Version angepasst, welche dann auch die Vorlage für das fertige Level Wurde.  
 
-![Game Mapping](https://user-images.githubusercontent.com/100286052/174349462-477785fc-1e84-4011-8be1-f48fe5307657.png)
+![Game Mapping](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level1/Level1_Concept_02.png)
   
-![Game Mapping fertig](https://user-images.githubusercontent.com/100286052/174349484-bbe98b43-2451-4a4a-9ff7-792d90cf7b5d.png)
+![Game Mapping fertig](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level1/Level1_Concept_03.png)
 
