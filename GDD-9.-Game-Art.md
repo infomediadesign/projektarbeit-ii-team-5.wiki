@@ -2,11 +2,11 @@
   
 ## 9.1.1 Charaktere Concept Art  
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/963093472989044786/Forest_Spirit_Party_03.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Party_02.png)  
 Erstes Artwork unserer Party  
   
   
-![](https://cdn.discordapp.com/attachments/958703358414323724/963093473370710026/Forest_Spirits_visualisation.png)  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Party_01.png)  
 Genauere Zeichnung der drei Party Member  
   
   
