@@ -1593,12 +1593,12 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 
 ## 2.2 Test Trees  
 ![Test tree](https://user-images.githubusercontent.com/100286052/177871688-55015816-6163-4e75-bdbd-69695b9b2b96.png)
-
+Der Test Tree zeigt den Ablauf des Kampfes an, wie er im Idealfall ablaufen sollte, hierbei soll der Spieler auf zwei Arten den Kampf starten und mehrfach spielen um Fehler zu finden. Um präziese fehler vorzubeugen, wird eine Tabelle mit Fragen genutzt. 
 ## 2.3 Test Flow Diagramme  
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)
 ![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)
 ![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)
-
+Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt. 
 # 3. Testberichte  
 ## 3.1 Umfrage / Fragebogen  
 ### 3.1.1 Die Umfrage / der Fragebogen  
