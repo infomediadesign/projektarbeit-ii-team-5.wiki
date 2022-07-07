@@ -1581,7 +1581,16 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 
   
 # 2. Teststrucktur  
-## 2.1 Testkombinationstabellen  
+## 2.1 Testkombinationstabellen
+
+
+
+[Test ID 4 Grafik.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066464/Test.ID.4.Grafik.xlsx)
+[Test ID 5 Ausarbeitung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066465/Test.ID.5.Ausarbeitung.von.Mechaniken.xlsx)
+[Test ID 6 Umsetzung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066467/Test.ID.6.Umsetzung.von.Mechaniken.xlsx)
+[Test ID 7 Testen der Demo.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066468/Test.ID.7.Testen.der.Demo.xlsx)
+
+
 ## 2.2 Test Trees  
 ## 2.3 Test Flow Diagramme  
   
