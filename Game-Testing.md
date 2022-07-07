@@ -1592,8 +1592,13 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 
 
 ## 2.2 Test Trees  
+![Test tree](https://user-images.githubusercontent.com/100286052/177871688-55015816-6163-4e75-bdbd-69695b9b2b96.png)
+
 ## 2.3 Test Flow Diagramme  
-  
+![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)
+![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177871730-9bae1a00-c973-46b7-849e-96e362e5ace6.png)
+![Test flow Demo](https://user-images.githubusercontent.com/100286052/177871743-10572f68-fb6c-401c-8b03-f7fa72c8cc92.png)
+
 # 3. Testberichte  
 ## 3.1 Umfrage / Fragebogen  
 ### 3.1.1 Die Umfrage / der Fragebogen  
