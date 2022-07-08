@@ -1601,6 +1601,7 @@ Der Test Tree zeigt den Ablauf des Kampfes an, wie er im Idealfall ablaufen soll
 ## 2.3 Test Flow Diagramme  
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)
 ![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)
+![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)
 ![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)  
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
