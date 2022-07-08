@@ -1590,7 +1590,12 @@ Test ID 3 Leveldesign.xlsx
 [Test ID 4 Grafik.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066464/Test.ID.4.Grafik.xlsx)   
 [Test ID 5 Ausarbeitung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066465/Test.ID.5.Ausarbeitung.von.Mechaniken.xlsx)    
 [Test ID 6 Umsetzung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066467/Test.ID.6.Umsetzung.von.Mechaniken.xlsx)   
-[Test ID 7 Testen der Demo.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066468/Test.ID.7.Testen.der.Demo.xlsx)
+[Test ID 7 Testen der Demo.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066468/Test.ID.7.Testen.der.Demo.xlsx)  
+  
+Test ID 8 SpielbaresLevel.xlsx  
+Test ID 9 Balancing.xlsx  
+Test ID 10 Polishing.xlsx  
+Test ID 11 BugFixing.xlsx
 
 Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees  
