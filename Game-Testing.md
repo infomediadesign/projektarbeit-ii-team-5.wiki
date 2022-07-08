@@ -1601,7 +1601,19 @@ Die Charaktere die auftauchen und States zwischen welchen gewechselt werden soll
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178040902-41de3405-772a-437e-9127-90082d83efe8.png)  
 Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.  
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
-Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.
+Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.  
+  
+Die Wege um ein spielbares Level zu erhalten.  
+![Spielbares Level](https://media.discordapp.net/attachments/498886972962635776/995093752257458206/testree_spielbareslevel.PNG)  
+  
+Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen.  
+![Balancing](https://media.discordapp.net/attachments/498886972962635776/995093752492343317/testtree_balancing.PNG)  
+  
+Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.  
+![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)
+  
+Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.  
+![Bug Fixing](https://media.discordapp.net/attachments/498886972962635776/995093752685273208/testtree_bugfixing.PNG)
 
 ## 2.3 Test Flow Diagramme  
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)  
