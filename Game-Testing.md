@@ -1594,6 +1594,7 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 ## 2.2 Test Trees
 ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178040902-41de3405-772a-437e-9127-90082d83efe8.png)
+![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)
 
 Der Test Tree zeigt den Ablauf des Kampfes an, wie er im Idealfall ablaufen sollte, hierbei soll der Spieler auf zwei Arten den Kampf starten und mehrfach spielen um Fehler zu finden. Um präziese fehler vorzubeugen, wird eine Tabelle mit Fragen genutzt. 
 ## 2.3 Test Flow Diagramme  
