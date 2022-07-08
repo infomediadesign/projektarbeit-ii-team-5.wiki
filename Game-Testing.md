@@ -1590,16 +1590,22 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 [Test ID 6 Umsetzung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066467/Test.ID.6.Umsetzung.von.Mechaniken.xlsx)   
 [Test ID 7 Testen der Demo.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066468/Test.ID.7.Testen.der.Demo.xlsx)
 
-
+Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees
 ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)
+Dieser Tree Zeigt die Grundlegenden Funktionen des Spiels auf. Welche Möglichkeiten das Optionsmenü auffast. Wie das Userinterface geteilt wurde. Die Charaktere die auftauchen und States zwischen welchen gewechselt werden.
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178040902-41de3405-772a-437e-9127-90082d83efe8.png)
+Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)
+Diese Tabelle Zeigt die eingabe und dessen ergebnis bei der Navigation an.
 
-Der Test Tree zeigt den Ablauf des Kampfes an, wie er im Idealfall ablaufen sollte, hierbei soll der Spieler auf zwei Arten den Kampf starten und mehrfach spielen um Fehler zu finden. Um präziese fehler vorzubeugen, wird eine Tabelle mit Fragen genutzt. 
 ## 2.3 Test Flow Diagramme  
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)
+Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll.
 ![Test tree (2)](https://user-images.githubusercontent.com/100286052/178044320-fa446687-7002-4892-ab02-5d8514e7a780.png)
+Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.
+![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)
+
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen  
