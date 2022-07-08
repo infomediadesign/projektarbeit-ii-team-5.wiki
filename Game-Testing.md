@@ -1591,8 +1591,11 @@ Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 [Test ID 7 Testen der Demo.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066468/Test.ID.7.Testen.der.Demo.xlsx)
 
 
-## 2.2 Test Trees  
-![Test tree](https://user-images.githubusercontent.com/100286052/177871688-55015816-6163-4e75-bdbd-69695b9b2b96.png)  
+## 2.2 Test Trees
+![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)
+![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178040902-41de3405-772a-437e-9127-90082d83efe8.png)
+
+
 
 Der Test Tree zeigt den Ablauf des Kampfes an, wie er im Idealfall ablaufen sollte, hierbei soll der Spieler auf zwei Arten den Kampf starten und mehrfach spielen um Fehler zu finden. Um präziese fehler vorzubeugen, wird eine Tabelle mit Fragen genutzt. 
 ## 2.3 Test Flow Diagramme  
