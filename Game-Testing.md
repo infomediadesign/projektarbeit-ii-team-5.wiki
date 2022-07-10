@@ -1599,11 +1599,12 @@ Test ID 11 BugFixing.xlsx
 
 Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees  
-![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
 Dieser Tree Zeigt die Grundlegenden Funktionen des Spiels auf. Welche Möglichkeiten das Optionsmenü auffassen soll. Wie das Userinterface geteilt wird. 
- 
+![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
+
 Die Charaktere die auftauchen und States zwischen welchen gewechselt werden soll.  
-![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178040902-41de3405-772a-437e-9127-90082d83efe8.png)  
+![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)
+
 Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.  
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
 Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.  
