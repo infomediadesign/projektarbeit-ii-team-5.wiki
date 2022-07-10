@@ -133,7 +133,7 @@ Logovorschlag Nr.4
 Logovorschlag Nr. 4 (mit gepixeltem Hintergrund)
 
 # 9.7 Art pipeline 
-![Pipeline](https://user-images.githubusercontent.com/100286052/178152205-ca0d3a79-6a1a-4d66-8f33-2bc6f58ef70c.png)
+![Pipeline](https://user-images.githubusercontent.com/100286052/178152205-ca0d3a79-6a1a-4d66-8f33-2bc6f58ef70c.png)    
 Diese Art pipeline zeigt Graphisch alle Programme die zur Erstellung von assets genutzt werden auf. Der Punkt Art (Programme) unter Concept ist nicht genau definiert, da zu der Erstellung von Konzepten und Idee Sammlungen alle möglichen Programme genutzt werden können, welche das sein können sollen in diesem Schritt dem Artist überlassen werden. PureRef ist gemein hin ein solides Werkzeug zu der Erstellung von Moodboards und über die Verwaltung von Git können sich die Artists Orientieren und zusammen an einem Stil arbeiten. Unter Art fallen alle Punkte unter denen alle Arten von Grafiken erstellt wird, am relevantesten für das Projekt ist hierbei Aseprite für die Erstellung von Assets. Aseprite wird auch hauptsächlich zur Erstellung der Animationen genutzt. Zur Verwaltung wir schließlich Git genutzt.
 
 # 9.8 Level und Content Erstellung
