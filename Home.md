@@ -1,4 +1,4 @@
-![Header] (https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Header_Home_Wiki.png)
+![Header](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/interface/Header_Home_Wiki.png)
 
 
 Willkommen auf dem zu der Prüfungsleistung "Projektarbeit 2", dem digitalen Spiel "Forest Spirits", gehörenden Wiki. In den auf der linken Seite angezeigten Seiten und Kapiteln ist das Game Design Dokument anzusehen, das Arbeitsschritte und Hintergründe in der Entwicklung beleuchtet.
