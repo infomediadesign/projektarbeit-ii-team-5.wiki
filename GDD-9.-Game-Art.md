@@ -137,7 +137,12 @@ Logovorschlag Nr. 4 (mit gepixeltem Hintergrund)
 Diese Art pipeline zeigt Graphisch alle Programme die zur Erstellung von assets genutzt werden auf. Der Punkt Art (Programme) unter Concept ist nicht genau definiert, da zu der Erstellung von Konzepten und Idee Sammlungen alle möglichen Programme genutzt werden können, welche das sein können sollen in diesem Schritt dem Artist überlassen werden. PureRef ist gemein hin ein solides Werkzeug zu der Erstellung von Moodboards und über die Verwaltung von Git können sich die Artists Orientieren und zusammen an einem Stil arbeiten. Unter Art fallen alle Punkte unter denen alle Arten von Grafiken erstellt wird, am relevantesten für das Projekt ist hierbei Aseprite für die Erstellung von Assets. Aseprite wird auch hauptsächlich zur Erstellung der Animationen genutzt. Zur Verwaltung wir schließlich Git genutzt.
 
 # 9.8 Level und Content Erstellung
-![Level](https://user-images.githubusercontent.com/100286052/178153090-6d8d31ab-99b8-4539-9294-bc853ca67ead.png)
+![Level](https://user-images.githubusercontent.com/100286052/178153090-6d8d31ab-99b8-4539-9294-bc853ca67ead.png)  
+Hier ist der Ablauf der Allgemeinen Asseterstellung zu finden. Angefangen bei der Konzeptfindung. Der Punkt Art (Programme) unter Concept ist nicht genau definiert, da zu der Erstellung von Konzepten und Idee Sammlungen, alle möglichen Programme genutzt werden können. Konzepte werden nach ihrer Entwicklung in Git verwaltet, sodass sich die Artists an den Stil orientieren und zusammen arbeiten können.  
+
 ![Content](https://user-images.githubusercontent.com/100286052/178153173-d9248f0c-dee2-4793-aa0f-21ca51661ddb.png)
-![Screenshot (454)](https://user-images.githubusercontent.com/100286052/178153524-8f68e8d9-6767-410f-809c-41872cf80ae6.png)
+Hier ist der Ablauf zur Objekt und Item Erstellung. Von der Konzeptfindung, zur Umsetzung, dem Testen und schließlich der Versionsverwaltung.
+
+![Screenshot (454)](https://user-images.githubusercontent.com/100286052/178153524-8f68e8d9-6767-410f-809c-41872cf80ae6.png)  
+Hier der Ablauf zur Levelerstellung, Nach dem Concept wird über das Gray Boxing das Layout geprüft um anschließend umgesetzt zu werden. Nachfolgend wird das Level umgesetzt, getestet und in die Versionsverwaltung zur weiteren Nutzung geladen
 
