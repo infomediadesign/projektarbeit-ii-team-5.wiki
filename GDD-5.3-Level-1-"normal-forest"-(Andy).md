@@ -11,7 +11,7 @@ Pilze die Schatten werfen für ein Rätsel.
 Ein Fragezeichen, um zufällige Item Drops zu kennzeichnen.
 
 # 5.3.2 Tilesets 
-![Tileset_Blaize_Level1](https://user-images.githubusercontent.com/100286052/177662854-eb4a58ee-becc-4d5c-921d-984c0c90ca82.png)
+![Tileset_Blaize_Level1](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Blaise_Tileset.png)
 ![Tileset_Shroom_Level1](https://user-images.githubusercontent.com/100286052/177662870-5121232c-97f4-4ec5-a172-a751ee9186d9.png)
 ![Tileset_Pig_Level1](https://user-images.githubusercontent.com/100286052/177662877-7c33ef11-ec9f-4815-ae5b-ed52f091e900.png)
 
