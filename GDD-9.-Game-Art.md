@@ -87,10 +87,7 @@ Erste Edition der Charaktere Sprites (erst in Orginalgröße und dann skalliert 
   
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Blaise_Walkcycle.png)  
 Spritesheet der Walk-Animation des Hauptcharakters
-  
-
-![Walkcycle Shroom](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Enemy_Shroom_Tileset.png)
-Spritesheet der Walk-Animation eines der Gegner.  
+ 
 
 ## 9.4.2 größere Botanik  
   
