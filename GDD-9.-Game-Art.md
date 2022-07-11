@@ -54,9 +54,12 @@ Genauere Skizze der Pilze
 # 9.2 Tilesets  
   
   
-![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Tileset.png)  
-Erste Edition der Tiles des prototypisierten Levels  
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Ground.png)  
+Erste Edition der Tiles des prototypisierten Levels
 
+
+![Tileset Testlevel](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Concept_Tileset_Testlevel.png)  
+Aktuelle Version der Tiles des prototypisierten Testlevels.
 
 # 9.3 Mockups    
   
@@ -94,7 +97,12 @@ Erste Edition größerer Botanik Sprites
 ## 9.4.3 Miscellaneous  
   
 ![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Miscellaneous_01.png)  
-Erste Edition verschiedener miscellaneous Sprites  
+Erste Edition verschiedener miscellaneous Sprites
+
+## 9.4.4 Ground
+
+![](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/concept_art/Tileset_Ground.png)
+Tiles aus denen der (Wald)Boden besteht.  
   
   
 # 9.5 Moodboards  
