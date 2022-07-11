@@ -9,9 +9,7 @@ Die Tiles wurden von Michi und mir (Lisa) erstellt. Genauere Informationen sind 
 Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere sind von mir. Diese bekommen in Zukunft eine Idle Animation. Die infizierte Variante bekommt eine zusätzliche Angriffs-Animation.  
 
 # 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte  
-![Schnecke walk cycle 3 0](https://user-images.githubusercontent.com/100286052/177661273-49a2ebb7-2aa3-4648-9eaf-aa9f49957843.png)
-
- 
+![Schnecke walk cycle 3 0](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Enemy_Schnecke_Tileset.png)
 ![Blaisecycle](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Player_Blaise_Tileset.png)
 ![Shroomcycle](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/characters/Enemy_Shroom_Tileset.png)
 
