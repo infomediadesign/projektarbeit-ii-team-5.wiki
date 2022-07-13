@@ -5,7 +5,7 @@ Hier finden Sie Lisa's Level.
 ![Tileset1](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level3/Tileset_All_Level3.png)  
 Die Tiles wurden von Michi und mir (Lisa) erstellt. Genauere Informationen sind in der Artbible vorzufinden. 
 
-![Tileset2](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level3/Tileset_Extra_Level3.pngg)
+![Tileset2](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/wiki_graphics/level/level3/Tileset_Extra_Level3.png)
 Das Wasser ist ein von mir abgewandeltes Tileset von Michi. Die Charaktere sind von mir. Diese bekommen in Zukunft eine Idle Animation. Die infizierte Variante bekommt eine zusätzliche Angriffs-Animation.  
 
 # 5.3.2 Tilesets aller notwendigen Assets des Levels inkl. aller States und Animationsschritte  
