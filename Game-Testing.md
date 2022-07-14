@@ -1641,7 +1641,13 @@ Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und
 Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen. 
 
 # 3. Testberichte  
-## 3.1 Umfrage / Fragebogen  
+## 3.1 Umfrage / Fragebogen
+Fragebogen Mechaniken:  
+https://forms.gle/k1u25sfe4rAEZQhc6 
+Fragebogen Level 1
+https://forms.gle/mB8J64YR6dcdeQkz9  
+Fragebogen zu den Fragebögen Mechanik und Level 1
+https://forms.gle/hhE3zFCaqNMxWuEy6
 ### 3.1.1 Die Umfrage / der Fragebogen  
 ### 3.1.2 Die Auswertung  
 ## 3.2 Balancing des rundenbasierten Kampfsystems  
