@@ -1650,4 +1650,13 @@ https://forms.gle/mB8J64YR6dcdeQkz9
 Fragebogen zu den Fragebögen Mechanik und Level 1  
 https://forms.gle/hhE3zFCaqNMxWuEy6  
 ### 3.1.2 Die Auswertung  
+Exel Auswertung der Mechanik  
+[Spiel Mechanik Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107855/Spiel.Mechanik.Test.Antworten.xlsx)  
+Exel Auswertung Level 1  
+[Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)
+Exel Auswertung der Fragebogen Mechanik und Level  
+[Bewertung der Fragebögen (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107864/Bewertung.der.Fragebogen.Antworten.xlsx)  
+Dokumentation (WIP) und Ausarbeitung der Auswertung
+[Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)
+
 ## 3.2 Balancing des rundenbasierten Kampfsystems  
