@@ -1655,8 +1655,8 @@ Exel Auswertung der Mechanik
 Exel Auswertung Level 1  
 [Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)
 Exel Auswertung der Fragebogen Mechanik und Level  
-[Bewertung der Fragebögen (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107864/Bewertung.der.Fragebogen.Antworten.xlsx)  
-Dokumentation (WIP) und Ausarbeitung der Auswertung
+[Bewertung der Fragebögen (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team5/files/9107864/Bewertung.der.Fragebogen.Antworten.xlsx)    
+Dokumentation (WIP) und Ausarbeitung der Auswertung  
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)
 
 ## 3.2 Balancing des rundenbasierten Kampfsystems  
