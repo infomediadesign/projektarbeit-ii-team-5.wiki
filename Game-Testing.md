@@ -1657,7 +1657,7 @@ Exel Auswertung der Mechanik
 [Spiel Mechanik Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107855/Spiel.Mechanik.Test.Antworten.xlsx)  
 Exel Auswertung Level 1  
 [Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)  
-Exel Auswertung der Fragebogen Mechanik und Level   
+Exel Auswertung der Fragebogen Mechanik und Level       
 [Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)
 Dokumentation (WIP) und Ausarbeitung der Auswertung  
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)  
