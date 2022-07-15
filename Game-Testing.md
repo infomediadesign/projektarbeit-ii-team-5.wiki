@@ -1652,7 +1652,12 @@ Begleitdokument Level 1: https://sway.office.com/yVa6IoaM5us2eRRu
 Fragebogen zu den Fragebögen Mechanik und Level 1  
 https://forms.gle/hhE3zFCaqNMxWuEy6  
 Fragebogen Test-Demo  
-[https://forms.gle/A5hxMR1cVK331XGx8](https://forms.gle/A5hxMR1cVK331XGx8)
+[https://forms.gle/A5hxMR1cVK331XGx8](https://forms.gle/A5hxMR1cVK331XGx8)    
+Fragebogen zu unserem Graphikdesign Konzept   
+Fragebogen zum UI und Menu Konzept   
+Fragebogen zu unserem Story Konzept  
+Fragebogen zum Leveldesigns des zweiten Levels  
+
 
 ### 3.1.2 Die Auswertung  
 Exel Auswertung der Mechanik  
