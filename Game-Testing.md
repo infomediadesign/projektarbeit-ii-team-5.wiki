@@ -1668,7 +1668,10 @@ Auswertung der Testdemo und Level 3
 Auswertung des Fragebogens zu unserem Graphikdesign Konzept    
 [Auswertung des Fragebogens zu unserem Graphikdesign Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123771/Auswertung.des.Fragebogens.zu.unserem.Graphikdesign.Konzept.pdf)  
 Auswertung des Fragebogens zum UI und Menu Konzept  
-[Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)
+[Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)  
+Auswertung unseres Fragebogens zu unserem Story Konzept  
+[Auswertung des Fragebogen zu unserem Story Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123813/Auswertung.des.Fragebogen.zu.unserem.Story.Konzept.pdf)
+
 
 
 
