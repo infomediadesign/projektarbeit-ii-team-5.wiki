@@ -1558,7 +1558,7 @@ table.MsoTableGrid
 
 Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 -- | -- | -- | -- | --
-1 | Konzepte,   Grafik Design, UI und Menüführung | Alle Grafiken   werden einzeln sowie im Zusammenhang miteinander betrachtet und auf ein   gemeinsames Gesamtbild geprüft. Im Anschluss werden sie überlagert, an   verschiedensten Stellen im Spiel innerhalb ihres Anwendungsbereichs gezeigt und erneut   auf Stimmigkeit geprüft.    Alle Ergebnisse und Meinungen werden notiert | Nur im   Zusammenhang mit den anderen Grafiken und an der Rrichtigen Position im Spiel   kann man sicherstellen, dass alles zu einer Designidee passt | Beides
+1 | Konzepte,   Grafik Design, UI und Menüführung | Alle Grafiken   werden einzeln sowie im Zusammenhang miteinander betrachtet und auf ein   gemeinsames Gesamtbild geprüft. Im Anschluss werden sie überlagert, an   verschiedensten Stellen im Spiel innerhalb ihres Anwendungsbereichs gezeigt und erneut   auf Stimmigkeit geprüft.    Alle Ergebnisse und Meinungen werden notiert | Nur im   Zusammenhang mit den anderen Grafiken und an der Richtigen Position im Spiel   kann man sicherstellen, dass alles zu einer Designidee passt | Beides
 2 | Textprompt,   Story, Dialoge und Rechtschreibung | Die   Geschichte wird in Textform geprüft, ob sie allein für sich auch ohne   Grafiken stehen kann. Jeder Satz und Text sollte außerdem sauber   anschließen.    Später wird der Text im Spiel geprüft. Ist alles an der Richtigen Stelle und   wird rechtzeitig getriggert?   Im Anschluss wird der Text auf letzte Rechtschreibfehler geprüft.   Alle   Ergebnisse und Meinungen werden notiert | Zur Sicherstellung   einer kohärenten Story und frühe Prüfung kann späteren Verbesserungen   vorbeugen und so Zeit sparen. | Beides
 3 | Level Design | Der Spieler wird   erst allein gelassen und  dann im zweiten Durchgang zu aktuellen Stellen befragt   Wird der   Spieler richtig durch das Level geleitet?   Kann er anhand von Bildausschnitten sich durch das Level navigieren?   Sind Objekte störend platziert?   Hilft das Design bei der Navigation und Orientierung des Spielers?   Alle Ergebnisse und Meinungen werden notiert | Um sicherzustellen, dass das Konzept umsetzbar ist, funktioniert und wenn nötig   ausgebessert wird | Extern
 4 | Ausgebesserte   und angepasste Grafiken, Designs und Level | Alle Grafiken   werden einzeln, sowie im Zusammenhang miteinander betrachtet und auf ein   stimmiges Gesamtbild geprüft. Im Anschluss werden sie überlagert, an   verschiedensten Stellen im Spiel innerhalb ihres Anwendungsbereichs gezeigt und erneut   auf Stimmigkeit geprüft.   Die Tester werden explizit auf vorherige, nun abgeänderten Problemen   angesprochen    Alle Ergebnisse und Meinungen werden   notiert | Um nach erstem Feedback sicherzustellen, dass nun das Gesamtbild funktioniert | Beides
@@ -1670,7 +1670,11 @@ Auswertung des Fragebogens zu unserem Graphikdesign Konzept
 Auswertung des Fragebogens zum UI und Menu Konzept  
 [Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)  
 Auswertung unseres Fragebogens zu unserem Story Konzept  
-[Auswertung des Fragebogen zu unserem Story Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123813/Auswertung.des.Fragebogen.zu.unserem.Story.Konzept.pdf)
+[Auswertung des Fragebogen zu unserem Story Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123813/Auswertung.des.Fragebogen.zu.unserem.Story.Konzept.pdf)  
+Auswertung des Fragebogens zum Leveldesigns des zweiten Levels    
+[Auswertung des Fragebogen zum Leveldesign des zweiten Levels.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123866/Auswertung.des.Fragebogen.zum.Leveldesign.des.zweiten.Levels.pdf)
+
+
 
 
 
