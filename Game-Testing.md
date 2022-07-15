@@ -1664,7 +1664,13 @@ Exel Auswertung der Fragebogen Mechanik und Level
 Dokumentation (WIP) und Ausarbeitung der Auswertung  
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)  
 Auswertung der Testdemo und Level 3  
-[UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf)
+[UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf)  
+Auswertung des Fragebogens zu unserem Graphikdesign Konzept    
+[Auswertung des Fragebogens zu unserem Graphikdesign Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123771/Auswertung.des.Fragebogens.zu.unserem.Graphikdesign.Konzept.pdf)  
+Auswertung des Fragebogens zum UI und Menu Konzept  
+[Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)
+
+
 
 
 ## 3.2 Balancing des rundenbasierten Kampfsystems  
