@@ -1611,16 +1611,16 @@ Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation
     
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
 
-Die Wege um ein spielbares Level zu erhalten.  
+Die Wege um ein spielbares Level zu erhalten. (Lisa)  
 ![Spielbares Level](https://media.discordapp.net/attachments/498886972962635776/995093752257458206/testree_spielbareslevel.PNG)  
   
-Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen.  
+Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen. (Lisa)   
 ![Balancing](https://media.discordapp.net/attachments/498886972962635776/995093752492343317/testtree_balancing.PNG)  
   
 Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.  
 ![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)
   
-Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.  
+Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.(Lisa)   
 ![Bug Fixing](https://media.discordapp.net/attachments/498886972962635776/995093752685273208/testtree_bugfixing.PNG)
 
 ## 2.3 Test Flow Diagramme  
