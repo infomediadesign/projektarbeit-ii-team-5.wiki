@@ -1656,7 +1656,7 @@ https://forms.gle/mB8J64YR6dcdeQkz9
 Begleitdokument Level 1: https://sway.office.com/yVa6IoaM5us2eRRu      
 Fragebogen zu den Fragebögen Mechanik und Level 1 (Andy):  
 https://forms.gle/hhE3zFCaqNMxWuEy6  
-Fragebogen Test-Demo  
+Fragebogen Test-Demo (Lisa):  
 [https://forms.gle/A5hxMR1cVK331XGx8](https://forms.gle/A5hxMR1cVK331XGx8)    
 Fragebogen zu unserem Graphikdesign Konzept   
 Fragebogen zum UI und Menu Konzept   
@@ -1673,18 +1673,19 @@ Exel Auswertung der Fragebogen Mechanik und Level (Andy)
 [Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)    
 Dokumentation (WIP) und Ausarbeitung der Auswertung (Andy) 
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)  
-Auswertung der Testdemo und Level 3  
+Auswertung der Testdemo und Level 3 (Lisa)
 [UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf)  
-Auswertung des Fragebogens zu unserem Graphikdesign Konzept    
+Auswertung des Fragebogens zu unserem Graphikdesign Konzept (Michi)   
 [Auswertung des Fragebogens zu unserem Graphikdesign Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123771/Auswertung.des.Fragebogens.zu.unserem.Graphikdesign.Konzept.pdf)  
-Auswertung des Fragebogens zum UI und Menu Konzept  
+Auswertung des Fragebogens zum UI und Menu Konzept (Michi)  
 [Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)  
-Auswertung unseres Fragebogens zu unserem Story Konzept  
+Auswertung unseres Fragebogens zu unserem Story Konzept (Michi)  
 [Auswertung des Fragebogen zu unserem Story Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123813/Auswertung.des.Fragebogen.zu.unserem.Story.Konzept.pdf)  
-Auswertung des Fragebogens zum Leveldesigns des zweiten Levels    
+Auswertung des Fragebogens zum Leveldesigns des zweiten Levels (Lisa)    
 [Auswertung des Fragebogen zum Leveldesign des zweiten Levels.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123866/Auswertung.des.Fragebogen.zum.Leveldesign.des.zweiten.Levels.pdf)
 
 ## 3.2 Testing Ergebnissvergleich
+(Im Team)
 Arten der Auswertung:
 Exel + Word
 Kleinere Tabellen in Word
