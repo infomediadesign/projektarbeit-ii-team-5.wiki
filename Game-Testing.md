@@ -1,5 +1,5 @@
 # 1. Game Testing Zeitplan  
-  
+(Andy Ausarbeitung, Michi Formulierung/Formatierung)  
 Aus der folgenden Tabelle wird unsere aktuelle Zeitplanung für den Testprozess unseres Spiels ersichtlich.  
 Wir unterscheiden hier zwischen den einzelnen Abschnitten welche getestet werden müssen, wie wir sie testen werden und wann in der Gesamtplanung des Projektes diese verortet sind.  
   
@@ -1587,6 +1587,7 @@ Test ID 1 Konzepte.xlsx
 Test ID 2 Story & Dialog.xlsx  
 Test ID 3 Leveldesign.xlsx
 
+(Andy 4-7)
 [Test ID 4 Grafik.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066464/Test.ID.4.Grafik.xlsx)   
 [Test ID 5 Ausarbeitung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066465/Test.ID.5.Ausarbeitung.von.Mechaniken.xlsx)    
 [Test ID 6 Umsetzung von Mechaniken.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9066467/Test.ID.6.Umsetzung.von.Mechaniken.xlsx)   
@@ -1599,14 +1600,14 @@ Test ID 11 BugFixing.xlsx
 
 Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees  
-Dieser Tree Zeigt die Grundlegenden Funktionen des Spiels auf. Welche Möglichkeiten das Optionsmenü auffassen soll. Wie das Userinterface geteilt wird.   
+Dieser Tree Zeigt die Grundlegenden Funktionen des Spiels auf. Welche Möglichkeiten das Optionsmenü auffassen soll. Wie das Userinterface geteilt wird.(Andy)   
   ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
 
-Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.  
+Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.(Andy)  
 
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)
 
-Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.  
+Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.(Andy)  
     
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
 
@@ -1624,32 +1625,36 @@ Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kom
 
 ## 2.3 Test Flow Diagramme  
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)  
-Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll. 
+Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll.(Andy) 
  
 ![Test tree (2)](https://user-images.githubusercontent.com/100286052/178044320-fa446687-7002-4892-ab02-5d8514e7a780.png)  
-Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.  
+Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.(Andy)  
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
-Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.
+Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
-Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.  
+Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)  
 ![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)  
-Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.    
+Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)    
 ![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)    
-Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen. 
+Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy) 
+![Screenshot (490)](https://user-images.githubusercontent.com/100286052/179762869-d4434e4b-9077-4c98-8c7c-1b4feaad3100.png)
+Testkombinationstabelle über den Vorrang von Bewegung und dem Interagieren, öffnen von Menüs und den Übergang in den Kampf.(Andy)
+![Screenshot (491)](https://user-images.githubusercontent.com/100286052/179763346-6cafa7b9-c1c7-4fd3-a2dc-f010797b657f.png)
+Testkombinationstabelle von Buff und De-Buff verhalten zwischen Spieler und Gegner.(Andy)
 
 # 3. Testberichte  
 ## 3.1 Umfrage / Fragebogen
 ### 3.1.1 Die Umfrage / der Fragebogen  
-Fragebogen Mechaniken:  
+Fragebogen Mechaniken(Andy):  
 https://forms.gle/k1u25sfe4rAEZQhc6  
 Begleitdokument: https://sway.office.com/0IUTCKss71hCWHmM   
-Fragebogen Level 1  
+Fragebogen Level (Andy) 1;  
 https://forms.gle/mB8J64YR6dcdeQkz9  
 Begleitdokument Level 1: https://sway.office.com/yVa6IoaM5us2eRRu      
-Fragebogen zu den Fragebögen Mechanik und Level 1  
+Fragebogen zu den Fragebögen Mechanik und Level 1 (Andy):  
 https://forms.gle/hhE3zFCaqNMxWuEy6  
 Fragebogen Test-Demo  
 [https://forms.gle/A5hxMR1cVK331XGx8](https://forms.gle/A5hxMR1cVK331XGx8)    
@@ -1660,13 +1665,13 @@ Fragebogen zum Leveldesigns des zweiten Levels
 
 
 ### 3.1.2 Die Auswertung  
-Exel Auswertung der Mechanik  
+Exel Auswertung der Mechanik (Andy) 
 [Spiel Mechanik Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107855/Spiel.Mechanik.Test.Antworten.xlsx)  
-Exel Auswertung Level 1  
+Exel Auswertung Level 1 (Andy) 
 [Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)  
-Exel Auswertung der Fragebogen Mechanik und Level       
+Exel Auswertung der Fragebogen Mechanik und Level (Andy)      
 [Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)    
-Dokumentation (WIP) und Ausarbeitung der Auswertung  
+Dokumentation (WIP) und Ausarbeitung der Auswertung (Andy) 
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)  
 Auswertung der Testdemo und Level 3  
 [UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf)  
@@ -1679,10 +1684,18 @@ Auswertung unseres Fragebogens zu unserem Story Konzept
 Auswertung des Fragebogens zum Leveldesigns des zweiten Levels    
 [Auswertung des Fragebogen zum Leveldesign des zweiten Levels.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123866/Auswertung.des.Fragebogen.zum.Leveldesign.des.zweiten.Levels.pdf)
 
+## 3.2 Testing Ergebnissvergleich
+Arten der Auswertung:
+Exel + Word
+Kleinere Tabellen in Word
+Während des Testvorgangs in Word Dokumentieren 
+
+Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spezifischen Teilen Durchschnitts Ausrechnung zur schnellen Feedback Übersicht Farbliche Markierung zur schnelleren Erkenntnis Mehr Textfeld Fragen um genauen Input und Ideen von Testern zu bekommenDirekte Fragen geben genauere Antworten, Fragebogen sollten vlt in Gegenwart eines Testers oder mit mit der Möglichkeit sich an ihn zu wenden, durchgeführt werden
+
+ 
 
 
 
 
 
-
-## 3.2 Balancing des rundenbasierten Kampfsystems  
+## 3.3 Balancing des rundenbasierten Kampfsystems  
