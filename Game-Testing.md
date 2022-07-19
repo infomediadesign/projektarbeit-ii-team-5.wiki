@@ -1665,11 +1665,11 @@ Fragebogen zum Leveldesigns des zweiten Levels
 
 
 ### 3.1.2 Die Auswertung  
-Exel Auswertung der Mechanik (Andy) 
+Exel Auswertung der Mechanik (Andy)  
 [Spiel Mechanik Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107855/Spiel.Mechanik.Test.Antworten.xlsx)  
-Exel Auswertung Level 1 (Andy) 
+Exel Auswertung Level 1 (Andy)  
 [Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)  
-Exel Auswertung der Fragebogen Mechanik und Level (Andy)      
+Exel Auswertung der Fragebogen Mechanik und Level (Andy)  
 [Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)    
 Dokumentation (WIP) und Ausarbeitung der Auswertung (Andy) 
 [Auswertung der Fragebögen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107869/Auswertung.der.Fragebogen.docx)  
