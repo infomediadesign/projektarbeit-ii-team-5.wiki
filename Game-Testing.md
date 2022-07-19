@@ -1617,7 +1617,7 @@ Die Wege um ein spielbares Level zu erhalten. (Lisa)
 Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen. (Lisa)   
 ![Balancing](https://media.discordapp.net/attachments/498886972962635776/995093752492343317/testtree_balancing.PNG)  
   
-Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.  
+Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.(Lisa)   
 ![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)
   
 Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.(Lisa)   
