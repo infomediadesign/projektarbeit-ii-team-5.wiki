@@ -1740,8 +1740,63 @@ Für einen Gegner allein ist dieser Kampf nicht zu bewältigen, nicht mit dieser
 Test 5    
 [Kampftest 5.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167142/Kampftest.5.xlsx)  
 Spieler gerät deutlich in  Bedrängnis, muss sich Heilen, Energie Laden und Buffen um den Kampf zu gewinnen, gute Werte für das Ende des Spieles. Ungeignet für den Spielstart. Herrausfordernd aber Fair
-Der Kampf ist verglichen mit anderen Tests mit 3 Feinden nicht sehr Unterschiedlich, dadurch das der selbe Charakter 3 mal angreift, wirkt es so als ob 3 Feinde mit einem gemeinsamen Healthpool von 1000 angreifen. Dies ist der erste Kampf in dem der Spieler wirklich in Bedrängnis kommt, Das Leben des Gegners ist dementsprechen zweitrangig, da ähnlich viele Angriffe zum besiegen gebraucht werden, wenn diese 1000 Hp auf Gegner verteilt werden. Man kann die Gegner Zahl erhöhen und gleichzeitig die Hp senken (Festen wert festlegen) in dem Fall bei Früheren Spielabschnitten den Angriff des Gegners senken, für einen leichteren Einstieg.
+Der Kampf ist verglichen mit anderen Tests mit 3 Feinden nicht sehr Unterschiedlich, dadurch das der selbe Charakter 3 mal angreift, wirkt es so als ob 3 Feinde mit einem gemeinsamen Healthpool von 1000 angreifen. Dies ist der erste Kampf in dem der Spieler wirklich in Bedrängnis kommt, Das Leben des Gegners ist dementsprechen zweitrangig, da ähnlich viele Angriffe zum besiegen gebraucht werden, wenn diese 1000 Hp auf Gegner verteilt werden. Man kann die Gegner Zahl erhöhen und gleichzeitig die Hp senken (Festen wert festlegen) in dem Fall bei Früheren Spielabschnitten den Angriff des Gegners senken, für einen leichteren Einstieg.  
+  
+  
+(Kampftests Michi)  
+  
+[Kampfsystemtest_Forest Spirites.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167238/Kampfsystemtest_Forest.Spirites.xlsx)  
+   
+  
+ 
+**Beschreibung Fight 1:**  
+Ein sehr einseitiger Kampf.(3v1) Gegner hatte keine Chance. Heilung war überflüssig.  
+  
+**Fazit Fight 1:**  
+Der Gegner hatte absolut keine Chance. Der Kampf war einseitig und da ohne, dass Fähigkeiten benutzt wurden. Bei Kämpfen gegen einzelne Gegner brauchen diese höhere HP und/oder Angriffsstärke, bzw die Party Member niedrigere. Alternativ könnte die Initiative abgeändert werden, so dass der Gegner häufiger dran ist .  
+  
+
+**Beschreibung Fight 2:**   
+Der Kampf war immer noch recht einseitig. Heilung wurde zu einem (zu-)frühen Zeitpunkt eingesetzt.  
+  
+**Fazit Fight 2:**   
+Zwei Gegner haben schon eher eine Chance, allerdings ist sie noch sehr gering. An sich lässt sich Kampf 2 die gleichen Schlüsse wie Kamp 1 zu. Zu erwähnen ist noch, dass in Runde 17 ein Fehler gemacht wurde.  
+  
+**Beschreibung Fight 3:**  
+Anfänglich ausgeglichener Kampf. Fähigkeiten wurden mehrfach benutzt und das zu sinnvollen Momenten. Zweite Hälft war wieder reines gegenseitiges angreifen.  
+  
+**Fazit Fight 3:**    
+Ein Kampf gegen drei Gegner hat definitiv das größte Potential. Auch ohne veränderte Stats, hatten die Gegner eine Chance. Hätte sie alle das gleiche Ziel angegriffen, hätten sie eine echte Chance gehabt, ein oder mehr Party-Member auszuschalten. Was hier aber aufgefallen ist, ist dass die Kombination aus Blaize niedriger Initiative und den niedrigen Kosten für seine Einzelheilfähigkeit eine zu starke Kombination sind und daher bearbeitet werden müssen.  
+  
+**Veränderung der Charakter-Stats:**   
+Basierend aus den drei vorangegangenen Tests, werden für die nächste Runde die Stats der Charaktere wie folgt angepasst :  
+-	_HP der Party Member_. Die HP aller Party Member wird um 250 verringert. Die erwartete Reaktion ist, das der Kampf so schwieriger wird, da Party Member früher kurz davor sind ausgeschaltet zu werden. Dies wiederum dürfte dann zu einer vermehrten Benutzung der Fähigkeiten führen.  
+-	_Angriff des Gegners_. Ebenso wie die Verringerung der HP, soll diese Änderung dazu führen Party Member früher auf niedrigere HP zu bringen. Die erwartete Reaktion ist identisch.  
+-	_Kosten der Fähigkeit "Heilung einzeln"_. Die Kosten der Fähigkeit „Heilung einzeln“ von Blaize werden auf 100 Energie angehoben. Dadurch, das diese Fähigkeit nun nur einmal pro Energie Aufladung zur Verfügung steht, erhoffen wir uns einen gezielteren Einsatz dieser Fähigkeit, welcher nicht zu häufig benutzt werden kann und somit dem Gegner eine fairere Chance im Kampf gibt.  
+  
+**Beschreibung Fight 4:**  
+Fairer als Kampf 1, allerdings immer noch einseitig (3v1). Keine Fähigkeiten wurden eingesetzt.  
+  
+**Fazit Fight 4:**  
+Keine wirkliche Veränderung zum ersten Kampf, da der Gegner weiterhin von allen drei Party Membern Schaden bekommt. Seine Attacken machen zwar mehr Schaden, er kommt allerdings nicht häufig genug dran, damit dies Wirkung zeigt. Hier muss vermutlich entweder die HP des Gegners erhöht werden, oder seine Initiative. Des Weiteren wäre eine Art „Stun“-Fähigkeit möglich, damit der Gegner ein drei gegen eins, in ein zwei gegen eins ändern könnte und so ausgeglichenere Chancen bekommt.  
+
+**Beschreibung Fight 5:**  
+Ausgeglichenerer Kampf als Kampf 2. Weiterhin mit Vorteil beim Spieler. Fähigkeiten wurden anfänglich gut eingesetzt, dann aber vernachlässigt. Taktisches Potential erkennbar.  
+  
+**Fazit Fight 5:**  
+Dieser Kampf war deutlich spannender. Hätte der Spieler nicht reagiert, hätte Lynn nach einem Doppelangriff beider Gegner in Runde 4 und Runde 24 ausgeschaltet werden können. Die Gegner haben der Party gut Schaden zugesetzt, leider wurden Fähigkeiten noch eher seltener benutzt.  
+  
+**Beschreibung Fight 6:**   
+Ein ausgeglichener Kampf. Spieler war auf Fähigkeiten angewiesen. Punkte des potentiellen Scheiterns waren erkennbar und wurden umgangen.  
+  
+**Fazit Fight 6:**  
+Der drei gegen drei Kampf mit veränderten Werten, war definitiv der spannendste. Die Gegner konnten wieder gut Schaden machen und hätten an einigen Stellen Party Member ausschalten können. Außerdem wurden die Fähigkeiten häufiger benutzt und sogar erkennbare Kombos genutzt. Auffallend ist die Fähigkeit „Angriff Gruppe“ von Lynn. Sie ist stark, nutzt mehr, je mehr Gegner noch am Leben sind , kostet allerdings sehr wenig Energie. Diese Kosten müssen definitiv erhöht werden, da die Fähigkeit sonst viel zu stark ist.  
+
 
 ### 3.3.4 Fazit
 Fazit zum Kampf 
-Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.
+Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.  
+(Fazit Michi)  
+Fazit der Fight Tests :  
+Diese sechs Fight Tests waren ein guter Grundstein für das Balancing des Kampfsystems, aber wirklich auch nur der Grundstein. Die Fähigkeiten müssen explizierter getestet werde, da sie kaum zum Einsatz kamen. Was sich aber jetzt schon erkennen lässt, ist zum Einen die Bestätigung, dass das Kampfsystem gutes taktisches Potential hat. Zum Anderen ist auch beim Testen eine Lernkurve erkennbar, das man lernt Fähigkeiten erst zu nutzen, dann besser zu verstehen und dann zu kombinieren. 
+
