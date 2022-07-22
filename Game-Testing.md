@@ -1682,7 +1682,7 @@ Auswertung des Fragebogens zum UI und Menu Konzept (Michi)
 [Auswertung des Fragebogens zum UI und Menu Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123772/Auswertung.des.Fragebogens.zum.UI.und.Menu.Konzept.pdf)  
 Auswertung unseres Fragebogens zu unserem Story Konzept (Michi)  
 [Auswertung des Fragebogen zu unserem Story Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123813/Auswertung.des.Fragebogen.zu.unserem.Story.Konzept.pdf)  
-Auswertung des Fragebogens zum Leveldesigns des zweiten Levels (Lisa)  
+Auswertung des Fragebogens zum Leveldesigns des zweiten Levels (Michi)  
 [Auswertung des Fragebogen zum Leveldesign des zweiten Levels.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123866/Auswertung.des.Fragebogen.zum.Leveldesign.des.zweiten.Levels.pdf)
 
 ## 3.2 Testing Ergebnissvergleich
