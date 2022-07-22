@@ -1596,16 +1596,16 @@ Test ID 3 Leveldesign.xlsx
 
 Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees  
-Dieser Tree Zeigt die Grundlegenden Funktionen des Spiels auf. Welche Möglichkeiten das Optionsmenü auffassen soll. Wie das Userinterface geteilt wird.(Andy)   
-  ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
-
-Diese Tabelle geht durch die Charaktere und Items und zeigt deren möglichen Platz in und ausserhalb von Kämpfen durch ihre Eigenschafften an.(Andy)  
+![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
+Dieser Test Tree dient zur Kontrolle von States und Game Screen. Ob unter die Optionen Musik, Ambient und SFX zu finden sind. Ob das User Interface Funktioniert, also ob im Gamescreen alles angezeigt wird und die Kamera dem Spieler richtig folgt. Ob Charaktere an den Richtigen Stellen positioniert sind und deren Animationen/Interaktionen Funktionieren. Ob der Wechsel zwischen Overworld, Fightscreen und Deathscreen funktioniert.(Andy)
 
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)
+Dieser Test Tree Dient zur Prüfung der Charakter Rollen in und auserhalb von Kämpfen, Wurde Blaize wie geplant als Support umgesetzt und Unterstützt sein Team. Wurde Lynn als Angreifer umgesetzt und funktioniert als DPS. Wurde Kaya als verteidieger und Tank umgesetzt. Auserdem: Können Items die Lücken in den Fähigkeiten schließen.(Andy)
 
-Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.(Andy)  
+ 
     
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
+Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.(Andy) 
 
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
 Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)  
@@ -1633,7 +1633,10 @@ Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das L
 ![Blank diagram](https://user-images.githubusercontent.com/100286052/180352817-caa92b8c-ca30-4ae5-84f9-f027b2e96b58.jpeg)  
 Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.(Andy)  
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
-Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)
+Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)  
+
+![Flow dia](https://user-images.githubusercontent.com/100286052/180444308-f7b23d82-c953-483d-ac98-02a2d477f479.jpeg)
+Dieses Testflow Diagramm Stellt den gesamten Game Cycle dar und welche Aktionen aufeinanderfolgen können oder sollen.
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
