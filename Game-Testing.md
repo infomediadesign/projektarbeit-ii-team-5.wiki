@@ -1709,7 +1709,7 @@ Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spe
 
 ## 3.3 Balancing des rundenbasierten Kampfsystems  
 
-### 3.3.1 Wie wird getestet
+### 3.3.1 Wie wird getestet (Im Team)
 Die Tester Nutzen die für die Charaktere festgelegten Werte und Simulieren Kämpfe auf Papier. Der Ablauf wird beobachtet und Notiert um schlüsse zu ziehen und Verbesserungen durch zu führen. 
 
 Würfel Komponente beim Testen
@@ -1727,7 +1727,7 @@ Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten W
 Fazit zum Kampf 
 Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.  
 
-### 3.3.2 Schadensberechnung beim Testen
+### 3.3.2 Schadensberechnung beim Testen (Im Team)
 Kampfberechnung:  
 Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.  
 Die Stats werden dann in Folgende Rechnung übernommen:  
@@ -1833,7 +1833,7 @@ Ein ausgeglichener Kampf. Spieler war auf Fähigkeiten angewiesen. Punkte des po
 Der drei gegen drei Kampf mit veränderten Werten, war definitiv der spannendste. Die Gegner konnten wieder gut Schaden machen und hätten an einigen Stellen Party Member ausschalten können. Außerdem wurden die Fähigkeiten häufiger benutzt und sogar erkennbare Kombos genutzt. Auffallend ist die Fähigkeit „Angriff Gruppe“ von Lynn. Sie ist stark, nutzt mehr, je mehr Gegner noch am Leben sind , kostet allerdings sehr wenig Energie. Diese Kosten müssen definitiv erhöht werden, da die Fähigkeit sonst viel zu stark ist.  
 
 
-### 3.3.4 Fazit  
+### 3.3.4 Fazit  (Gruppenarbeit)
 
 Man kann Anpassungen an den Schaden die der Spieler erhält machen, zur Diskussion stand das Verkleinern der HP oder erhöhen des Schadens der Gegner. Beides kann durch die Beeinflussung der Innitiative, ein unterschiedliches Ergebnis im Kampf zwischen Gruppen oder einzelnen Gegner hervorrufen. 
  
