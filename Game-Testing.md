@@ -1632,6 +1632,9 @@ Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes 
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
 Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)
 
+![Flow dia](https://user-images.githubusercontent.com/100286052/180350853-fbdd254b-6d8c-40dc-b994-4a9a168ed6a1.jpeg)  
+Dieses Testflow Diagramm stellt das gesammte Spiel dar (Text folgt)
+  
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
