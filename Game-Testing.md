@@ -1697,3 +1697,30 @@ Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spe
 
 
 ## 3.3 Balancing des rundenbasierten Kampfsystems  
+
+## 3.3.1 Wie wird getestet
+Die Tester Nutzen die für die Charaktere festgelegten Werte und Simulieren Kämpfe auf Papier. Der Ablauf wird beobachtet und Notiert um schlüsse zu ziehen und Verbesserungen durch zu führen. 
+
+Würfel Komponente beim Testen
+Der Würfel hat die Entscheidungen des Gegners übernommen und einen Computer gesteuerten Gegner zu simulieren, Spieler mäßig wurden die Aktionen der Spielercharaktere vom Tester frei gewählt. Genutzt wurden:
+Ein W20 um die Initiative Reihenfolge auszuwürfeln, wenn Charaktere den selben Initiative Wert haben, die kleinere Zahl beginnt/hat Vorrang
+Ein W20 um denn Angriff aus zu wählen 1-17 für den Angriff, 18 für Fähigkeit 1, 19 für 2 und 20 für 3. Da der Gegner öfter den normalen angriff in den Durchläufen wählen soll
+Ein W4 um das Ziel des Gegners zu wählen, 1 für Blaize, 2 für Lynn und 3 für Kaya
+
+![20220722_122416](https://user-images.githubusercontent.com/100286052/180420774-12270cd6-4834-4d2d-9d22-85d6380e03ed.jpg)
+Innitiativ Reihenfolge Nach Werten
+
+![20220722_122209](https://user-images.githubusercontent.com/100286052/180420814-ce18b5d6-d15c-4907-bd42-45e5a3e8e810.jpg)
+Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten Würfeln
+
+## 3.3.2 Schadensberechnung beim Testen
+Kampfberechnung
+Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.
+Die Stats werden dann in Folgende Rechnung übernommen:
+Schaden – Verteidigung – Gesundheit = Neue Gesundheit
+Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:
+Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
+
+## 3.3.3 Durchgeführte Kampftests
+
+## 3.3.4 Fazit
