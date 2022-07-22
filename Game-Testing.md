@@ -1707,10 +1707,10 @@ Ein W20 um die Initiative Reihenfolge auszuwürfeln, wenn Charaktere den selben 
 Ein W20 um denn Angriff aus zu wählen 1-17 für den Angriff, 18 für Fähigkeit 1, 19 für 2 und 20 für 3. Da der Gegner öfter den normalen angriff in den Durchläufen wählen soll
 Ein W4 um das Ziel des Gegners zu wählen, 1 für Blaize, 2 für Lynn und 3 für Kaya
 
-![20220722_122416](https://user-images.githubusercontent.com/100286052/180420774-12270cd6-4834-4d2d-9d22-85d6380e03ed.jpg)
+![20220722_122209](https://user-images.githubusercontent.com/100286052/180420814-ce18b5d6-d15c-4907-bd42-45e5a3e8e810.jpg)
 Innitiativ Reihenfolge Nach Werten
 
-![20220722_122209](https://user-images.githubusercontent.com/100286052/180420814-ce18b5d6-d15c-4907-bd42-45e5a3e8e810.jpg)
+![20220722_122416](https://user-images.githubusercontent.com/100286052/180420774-12270cd6-4834-4d2d-9d22-85d6380e03ed.jpg)
 Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten Würfeln
 
 ### 3.3.2 Schadensberechnung beim Testen
