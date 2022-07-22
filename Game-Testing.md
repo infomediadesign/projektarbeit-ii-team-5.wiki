@@ -1692,14 +1692,13 @@ Auswertung unseres Fragebogens zu unserem Story Konzept (Michi)
 Auswertung des Fragebogens zum Leveldesigns des zweiten Levels (Michi)  
 [Auswertung des Fragebogen zum Leveldesign des zweiten Levels.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123866/Auswertung.des.Fragebogen.zum.Leveldesign.des.zweiten.Levels.pdf)
 
-## 3.2 Testing Ergebnissvergleich
-(Im Team)
+## 3.2 Testing Ergebnissvergleich (Im Team)  
 Arten der Auswertung:
 Exel + Word
 Kleinere Tabellen in Word
 Während des Testvorgangs in Word Dokumentieren 
 
-Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spezifischen Teilen Durchschnitts Ausrechnung zur schnellen Feedback Übersicht Farbliche Markierung zur schnelleren Erkenntnis Mehr Textfeld Fragen um genauen Input und Ideen von Testern zu bekommenDirekte Fragen geben genauere Antworten, Fragebogen sollten vlt in Gegenwart eines Testers oder mit mit der Möglichkeit sich an ihn zu wenden, durchgeführt werden
+Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spezifischen Teilen Durchschnitts Ausrechnung zur schnellen Feedback Übersicht Farbliche Markierung zur schnelleren Erkenntnis Mehr Textfeld Fragen um genauen Input und Ideen von Testern zu bekommenDirekte Fragen geben genauere Antworten, Fragebogen sollten vielleicht in Gegenwart eines Testers oder mit mit der Möglichkeit sich an ihn zu wenden, durchgeführt werden
 
  
 
@@ -1833,7 +1832,7 @@ Ein ausgeglichener Kampf. Spieler war auf Fähigkeiten angewiesen. Punkte des po
 Der drei gegen drei Kampf mit veränderten Werten, war definitiv der spannendste. Die Gegner konnten wieder gut Schaden machen und hätten an einigen Stellen Party Member ausschalten können. Außerdem wurden die Fähigkeiten häufiger benutzt und sogar erkennbare Kombos genutzt. Auffallend ist die Fähigkeit „Angriff Gruppe“ von Lynn. Sie ist stark, nutzt mehr, je mehr Gegner noch am Leben sind , kostet allerdings sehr wenig Energie. Diese Kosten müssen definitiv erhöht werden, da die Fähigkeit sonst viel zu stark ist.  
 
 
-### 3.3.4 Fazit  (Gruppenarbeit)
+### 3.3.4 Fazit  (Im Team)
 
 Man kann Anpassungen an den Schaden die der Spieler erhält machen, zur Diskussion stand das Verkleinern der HP oder erhöhen des Schadens der Gegner. Beides kann durch die Beeinflussung der Innitiative, ein unterschiedliches Ergebnis im Kampf zwischen Gruppen oder einzelnen Gegner hervorrufen. 
  
