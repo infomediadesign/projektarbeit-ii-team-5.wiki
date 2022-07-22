@@ -1724,3 +1724,5 @@ Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 ## 3.3.3 Durchgeführte Kampftests
 
 ## 3.3.4 Fazit
+Fazit zum Kampf 
+Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.
