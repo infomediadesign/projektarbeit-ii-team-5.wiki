@@ -1698,7 +1698,7 @@ Gleichbleibende Fragen die meiste Zeit zur Klaren Struktur und 1-2 Fragen zu spe
 
 ## 3.3 Balancing des rundenbasierten Kampfsystems  
 
-## 3.3.1 Wie wird getestet
+### 3.3.1 Wie wird getestet
 Die Tester Nutzen die für die Charaktere festgelegten Werte und Simulieren Kämpfe auf Papier. Der Ablauf wird beobachtet und Notiert um schlüsse zu ziehen und Verbesserungen durch zu führen. 
 
 Würfel Komponente beim Testen
@@ -1713,7 +1713,7 @@ Innitiativ Reihenfolge Nach Werten
 ![20220722_122209](https://user-images.githubusercontent.com/100286052/180420814-ce18b5d6-d15c-4907-bd42-45e5a3e8e810.jpg)
 Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten Würfeln
 
-## 3.3.2 Schadensberechnung beim Testen
+### 3.3.2 Schadensberechnung beim Testen
 Kampfberechnung
 Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.
 Die Stats werden dann in Folgende Rechnung übernommen:
@@ -1721,8 +1721,8 @@ Schaden – Verteidigung – Gesundheit = Neue Gesundheit
 Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:
 Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 
-## 3.3.3 Durchgeführte Kampftests
+### 3.3.3 Durchgeführte Kampftests
 
-## 3.3.4 Fazit
+### 3.3.4 Fazit
 Fazit zum Kampf 
 Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.
