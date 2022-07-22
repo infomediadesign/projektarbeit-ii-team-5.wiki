@@ -1596,44 +1596,49 @@ Test ID 3 Leveldesign.xlsx
 
 Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der Testenden Person durch die abschnitte, beobachtet, gibt anweisungen und notiert sich jegliche Reaktion und Feedback.
 ## 2.2 Test Trees  
+
 ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
 Dieser Test Tree dient zur Kontrolle von States und Game Screen. Ob unter die Optionen Musik, Ambient und SFX zu finden sind. Ob das User Interface Funktioniert, also ob im Gamescreen alles angezeigt wird und die Kamera dem Spieler richtig folgt. Ob Charaktere an den Richtigen Stellen positioniert sind und deren Animationen/Interaktionen Funktionieren. Ob der Wechsel zwischen Overworld, Fightscreen und Deathscreen funktioniert.(Andy)
 
 ![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)
 Dieser Test Tree Dient zur Prüfung der Charakter Rollen in und auserhalb von Kämpfen, Wurde Blaize wie geplant als Support umgesetzt und Unterstützt sein Team. Wurde Lynn als Angreifer umgesetzt und funktioniert als DPS. Wurde Kaya als verteidieger und Tank umgesetzt. Auserdem: Können Items die Lücken in den Fähigkeiten schließen.(Andy)
-
- 
-    
+   
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
 Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation an.(Andy) 
 
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
-Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)  
-![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)  
-Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)    
-![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)    
-Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy) 
+Dieser Tree zeigt mit genaueren Anweisungen wie die Graphik des Spieles getestet werden soll. Dabei geht man Schritte ab und verbessert direkt problematische Punkte und Prüft sie erneut bevor die Graphik auf den nächsten Schritt geprüft wird.(Andy)  
 
-Die Wege um ein spielbares Level zu erhalten. (Lisa)  
+![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)  
+Dieser Tree zeigt mit genaueren Anweisungen wie die Mechaniken des Spieles getestet werden soll. Dabei geht man Schritte ab und verbessert direkt problematische Punkte und Prüft sie erneut bevor die Mechaniken auf den nächsten Schritt geprüft werden.(Andy) 
+   
+![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)    
+Dieser Tree zeigt mit genaueren Anweisungen wie die Demo des Spieles getestet werden soll. Dabei geht man Schritte ab und verbessert direkt problematische Punkte und Prüft sie erneut bevor die Demo auf den nächsten Schritt geprüft wird.(Andy) 
+
+
 ![Spielbares Level](https://media.discordapp.net/attachments/498886972962635776/995093752257458206/testree_spielbareslevel.PNG)  
   
 Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen. (Lisa)   
 ![Balancing](https://media.discordapp.net/attachments/498886972962635776/995093752492343317/testtree_balancing.PNG)  
+Die Wege um ein spielbares Level zu erhalten. (Lisa)  
   
-Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.(Lisa)   
+   
 ![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)
+Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.(Lisa)
   
-Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.(Lisa)   
+ 
 ![Bug Fixing](https://media.discordapp.net/attachments/498886972962635776/995093752685273208/testtree_bugfixing.PNG)
+Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.(Lisa)  
 
 ## 2.3 Test Flow Diagramme  
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)  
-Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll.(Andy) 
+Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Der Spieler Erkundet, bis er auf ein Hindernis stoßt, entweder ein Rätsel oder ein Feind. Schafft er es nicht an ihnen vorbei muss er weiter erkunden bis er besser ausgerüstet oder einen Weg das Puzzle zu lösen gefunden hat. Im Anschluss kommt er weiter und Erkundet wieder, was diesen Kreis abschliest.(Andy) 
  
 ![Blank diagram](https://user-images.githubusercontent.com/100286052/180352817-caa92b8c-ca30-4ae5-84f9-f027b2e96b58.jpeg)  
-Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.(Andy)  
+Dieses Testflow Diagramm zeigt die Interaktion zu Kampfbeginn, Der Spieler oder Gegner startet den Kampf und hat einen Vorteil zu Kampfstart, folgend läuft der Kampf normal ab und der Spieler gewinnt oder verliert.(Andy)  
+
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
-Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)  
+Dieses Testflowdiagramm soll Prüfen das durch alle geplanten Wege Items gefunden werden können. Insbesondere Key Items die zum Vorranschreiten des Spielers durch das Spiel gebraucht werden, müssen Richtig funktionieren. Gedroppt werden Gegenstände durch: Kämpfe, Secrets, Npc´s und Truhen. Es gibt Items die In und Auserhalb des Kampfes genutzt werden sollen und Key Items zum Spielfortschritt.(Andy)  
 
 ![Flow dia](https://user-images.githubusercontent.com/100286052/180444308-f7b23d82-c953-483d-ac98-02a2d477f479.jpeg)
 Dieses Testflow Diagramm Stellt den gesamten Game Cycle dar und welche Aktionen aufeinanderfolgen können oder sollen.
