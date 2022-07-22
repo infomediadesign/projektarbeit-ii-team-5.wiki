@@ -1611,6 +1611,13 @@ Diese Tabelle Zeigt die eingabe und dessen erhofftes ergebnis bei der Navigation
     
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
 
+![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
+Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)  
+![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)  
+Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)    
+![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)    
+Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy) 
+
 Die Wege um ein spielbares Level zu erhalten. (Lisa)  
 ![Spielbares Level](https://media.discordapp.net/attachments/498886972962635776/995093752257458206/testree_spielbareslevel.PNG)  
   
@@ -1634,12 +1641,6 @@ Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen so
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
-![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
-Diese Tabelle geht den Testdurchlauf der Graphischen Darstellung durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)  
-![Test flow mechanik](https://user-images.githubusercontent.com/100286052/177872210-2f1a308f-e3bf-4ad1-883f-7e2f687740ca.png)  
-Diese Tabelle geht den Testdurchlauf der Mechaniken durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy)    
-![Test flow Demo (2)](https://user-images.githubusercontent.com/100286052/177872595-48855a9b-27d9-4ca2-a1cc-9732f3d9e2d4.png)    
-Diese Tabelle geht den Testdurchlauf der Demo durch und zeigt auf wann und wie Verbesserungen getätigt werden sollen.(Andy) 
 ![Screenshot (490)](https://user-images.githubusercontent.com/100286052/179762869-d4434e4b-9077-4c98-8c7c-1b4feaad3100.png)
 Testkombinationstabelle über den Vorrang von Bewegung und dem Interagieren, öffnen von Menüs und den Übergang in den Kampf.(Andy)
 ![Screenshot (491)](https://user-images.githubusercontent.com/100286052/179763346-6cafa7b9-c1c7-4fd3-a2dc-f010797b657f.png)
