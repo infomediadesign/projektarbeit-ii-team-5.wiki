@@ -1600,7 +1600,7 @@ Diese Test Cases sollen beim Testen unterstützen, Dabei geht der Tester mit der
 ![Screenshot (437)](https://user-images.githubusercontent.com/100286052/178040877-514a4788-36f2-47b9-af98-d4af36b07cc2.png)    
 Dieser Test Tree dient zur Kontrolle von States und Game Screen. Ob unter die Optionen Musik, Ambient und SFX zu finden sind. Ob das User Interface Funktioniert, also ob im Gamescreen alles angezeigt wird und die Kamera dem Spieler richtig folgt. Ob Charaktere an den Richtigen Stellen positioniert sind und deren Animationen/Interaktionen Funktionieren. Ob der Wechsel zwischen Overworld, Fightscreen und Deathscreen funktioniert.(Andy)
 
-![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)
+![Screenshot (438)](https://user-images.githubusercontent.com/100286052/178155611-5fdfce2c-8136-486c-a569-d6b888703f19.png)  
 Dieser Test Tree Dient zur Prüfung der Charakter Rollen in und auserhalb von Kämpfen, Wurde Blaize wie geplant als Support umgesetzt und Unterstützt sein Team. Wurde Lynn als Angreifer umgesetzt und funktioniert als DPS. Wurde Kaya als verteidieger und Tank umgesetzt. Auserdem: Können Items die Lücken in den Fähigkeiten schließen.(Andy)
    
 ![Screenshot (446)](https://user-images.githubusercontent.com/100286052/178050486-83a35c96-2198-46a6-962a-d452b3347c2e.png)  
@@ -1623,11 +1623,11 @@ Dieser Tree zeigt welche Situationen wir auf das Balancing überprüfen wollen. 
 Die Wege um ein spielbares Level zu erhalten. (Lisa)  
   
    
-![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)
+![Polishing](https://media.discordapp.net/attachments/498886972962635776/995093752920150046/testtree_polishing.PNG)  
 Kein Spiel ist Fehlerfrei, doch um ein möglichst flüssiges Spielerlebnis zu bekommen muss es stets auf kleine Fehler überprüft werden. Der folgende Tree stellt dies dar.(Lisa)
   
  
-![Bug Fixing](https://media.discordapp.net/attachments/498886972962635776/995093752685273208/testtree_bugfixing.PNG)
+![Bug Fixing](https://media.discordapp.net/attachments/498886972962635776/995093752685273208/testtree_bugfixing.PNG)  
 Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kommen. Hier sind einige Beispiele, die bei unserem Spiel auftreten könnten.(Lisa)  
 
 ## 2.3 Test Flow Diagramme  
@@ -1645,14 +1645,16 @@ Dieses Testflow Diagramm Stellt den gesamten Game Cycle dar und welche Aktionen 
 
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
-![Screenshot (490)](https://user-images.githubusercontent.com/100286052/179762869-d4434e4b-9077-4c98-8c7c-1b4feaad3100.png)
-Testkombinationstabelle über den Vorrang von Bewegung und dem Interagieren, öffnen von Menüs und den Übergang in den Kampf.(Andy)
+![Screenshot (490)](https://user-images.githubusercontent.com/100286052/179762869-d4434e4b-9077-4c98-8c7c-1b4feaad3100.png)  
+Testkombinationstabelle über den Vorrang von Bewegung und dem Interagieren, öffnen von Menüs und den Übergang in den Kampf. Aktion 1 hat Priorität und Pausiert das Spiel um sich Herum, mit Ausnahme von Bewegen welches immer unterbrochen wird.(Andy)
 ![Screenshot (491)](https://user-images.githubusercontent.com/100286052/179763346-6cafa7b9-c1c7-4fd3-a2dc-f010797b657f.png)
-Testkombinationstabelle von Buff und De-Buff verhalten zwischen Spieler und Gegner.(Andy)
+Testkombinationstabelle von Buff und De-Buff verhalten zwischen Spieler und Gegner. Welche Effekte sich durchsetzen oder neutralisieren.(Andy)
 
 # 3. Testberichte  
 ## 3.1 Umfrage / Fragebogen
-### 3.1.1 Die Umfrage / der Fragebogen  
+### 3.1.1 Die Umfrage / der Fragebogen 
+Hier sind Alle Fragebögen zusammen mit begleitenden Dokumenten und die Fertige Auswertung zu finden. Eine gemeinsame Auswertung der Testdurchläufe wurde in 3.2 beim Ergebnisvergleich thematisiert. Hier sind nur die Dokumente selber zu finden, die genutzt wurden.  
+ 
 Fragebogen Mechaniken(Andy):  
 https://forms.gle/k1u25sfe4rAEZQhc6  
 Begleitdokument: https://sway.office.com/0IUTCKss71hCWHmM   
@@ -1660,7 +1662,8 @@ Fragebogen Level (Andy) 1;
 https://forms.gle/mB8J64YR6dcdeQkz9  
 Begleitdokument Level 1: https://sway.office.com/yVa6IoaM5us2eRRu      
 Fragebogen zu den Fragebögen Mechanik und Level 1 (Andy):  
-https://forms.gle/hhE3zFCaqNMxWuEy6  
+https://forms.gle/hhE3zFCaqNMxWuEy6 
+ 
 Fragebogen Test-Demo (Lisa):  
 [https://forms.gle/A5hxMR1cVK331XGx8](https://forms.gle/A5hxMR1cVK331XGx8)    
 Fragebogen zu unserem Graphikdesign Konzept   
@@ -1675,9 +1678,11 @@ Exel Auswertung der Mechanik (Andy)
 Exel Auswertung Level 1 (Andy)  
 [Level Test (Antworten).xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9107860/Level.Test.Antworten.xlsx)  
 Exel Auswertung der Fragebogen Mechanik und Level (Andy)  
-[Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)      
+[Auswertung der Fragebögen.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123648/Auswertung.der.Fragebogen.pdf)   
+   
 Auswertung der Testdemo und Level 3 (Lisa)  
-[UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf)  
+[UmfrageTestdemo2.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123282/UmfrageTestdemo2.pdf) 
+ 
 Auswertung des Fragebogens zu unserem Graphikdesign Konzept (Michi)  
 [Auswertung des Fragebogens zu unserem Graphikdesign Konzept.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9123771/Auswertung.des.Fragebogens.zu.unserem.Graphikdesign.Konzept.pdf)  
 Auswertung des Fragebogens zum UI und Menu Konzept (Michi)  
@@ -1734,23 +1739,47 @@ Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 (Kampftests Andy)
  
 Test 1  
-[Kampftest 1.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167083/Kampftest.1.xlsx)
+[Kampftest 1.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167083/Kampftest.1.xlsx)  
+**Beschreibung:** 
+Normaler Kampfablauf gegen 3 Gegner (Fehlerhafte Nutzung der Innitiative)  
+
+**Fazit:**  
 Innitiative wurde falsch festgelegt, dennoch ist merkbar das dieser Kampf leicht für den Spieler war. Feinde wurden nie zur Gefahr, Heilung war nicht Nötig und schaden hat über Runden Hinweg die Feinde besiegt. Evtl Schaden der Feinde erhöhen . Der rest sieh für einen Gruppenkampf gut aus auch von der Kampfdauer.
-Man sollte den Angriff des Gegners erhöhen, Reihenfolge und Rundenzahl waren bei einem solchen Kampf gut und angenehm nur haben diese nichts ausgerichtet, was bei einem 3vs3 nicht der Fall sein sollte. Das die Innitiative nicht richtig beachtet wurde zeigt im direkten Vergleich mit anderen Tests einen geringen Unterschied, die Gegner wären höchstens schnell besiegt worden, was ebenfalls die Tatsache Verteidigung und Angriff zu steigern.    
+Man sollte den Angriff des Gegners erhöhen, Reihenfolge und Rundenzahl waren bei einem solchen Kampf gut und angenehm nur haben diese nichts ausgerichtet, was bei einem 3vs3 nicht der Fall sein sollte. Das die Innitiative nicht richtig beachtet wurde zeigt im direkten Vergleich mit anderen Tests einen geringen Unterschied, die Gegner wären höchstens schnell besiegt worden, was ebenfalls die Tatsache Verteidigung und Angriff zu steigern. 
+   
 Test 2  
-[Kampftest 2.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167089/Kampftest.2.xlsx)
+[Kampftest 2.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167089/Kampftest.2.xlsx)  
+**Beschreibung:**  
+Kampf gegen 3 Gegner, nur Angriff wird genutzt, um zu testen ob man nur mit Angriffen den Sieg erringen kann.  
+
+**Fazit:**  
 Spieler kann durch Stumpfes angreifen mit diesen Stats gewinnen, auch hier sollte der angriff erhöt werden. Buffs beschleuniegen den Kampf jedoch merklich, dies sollte beim Stärken der Feinde in Betracht gezogen werden.
 Der Kampf sollte mit wenieger Charakteren viel kürzer sein, das sollte als nächstes gettestet werden, bevor man Lange Runden balanced, sollten die Kleinen auch fordernd sein.  
+
 Test 3  
-[Kampftest 3.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167099/Kampftest.3.xlsx)  
+[Kampftest 3.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167099/Kampftest.3.xlsx)    
+**Beschreibung:** 
+Normaler Kampfablauf gegen nur einen Gegner
+
+**Fazit:**  
 Der Feind hat keine Chance, Verteidigung und Angriff steigern, allein um der Masse und Geschwindigkeit des Spielers entgegen zu kommen, evtl Initiative verbessern
+
 Test 4  
-[Kampftest 4.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167074/Kampftest.4.xlsx)   
+[Kampftest 4.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167074/Kampftest.4.xlsx)     
+**Beschreibung:** 
+Kampf gegen einen Einzelnen Gegner, Werte wie Angriff und Verteidigung wurden verändert. 
+
+**Fazit:**  
 Sehr leicht, wie der Testdurchlauf vorher ausgefallen
 Für einen Gegner allein ist dieser Kampf nicht zu bewältigen, nicht mit dieser Innitiative, diese erhöhen und mit sonst gleichen Werten den Kampf simulieren.  
+
 Test 5    
-[Kampftest 5.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167142/Kampftest.5.xlsx)  
-Spieler gerät deutlich in  Bedrängnis, muss sich Heilen, Energie Laden und Buffen um den Kampf zu gewinnen, gute Werte für das Ende des Spieles. Ungeignet für den Spielstart. Herrausfordernd aber Fair
+[Kampftest 5.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167142/Kampftest.5.xlsx)    
+**Beschreibung:**  
+Kampf gegen einen Einzelnen Gegner, Werte wie Angriff und Verteidigung wurden verändert. Initiative wurde um 2 verbessert. 
+
+**Fazit:**  
+Spieler gerät deutlich in  Bedrängnis, muss sich Heilen, Energie Laden und Buffen um den Kampf zu gewinnen, gute Werte für das Ende des Spieles. Ungeeignet für den Spielstart. Herausfordernd aber Fair
 Der Kampf ist verglichen mit anderen Tests mit 3 Feinden nicht sehr Unterschiedlich, dadurch das der selbe Charakter 3 mal angreift, wirkt es so als ob 3 Feinde mit einem gemeinsamen Healthpool von 1000 angreifen. Dies ist der erste Kampf in dem der Spieler wirklich in Bedrängnis kommt, Das Leben des Gegners ist dementsprechen zweitrangig, da ähnlich viele Angriffe zum besiegen gebraucht werden, wenn diese 1000 Hp auf Gegner verteilt werden. Man kann die Gegner Zahl erhöhen und gleichzeitig die Hp senken (Festen wert festlegen) in dem Fall bei Früheren Spielabschnitten den Angriff des Gegners senken, für einen leichteren Einstieg.  
   
   
