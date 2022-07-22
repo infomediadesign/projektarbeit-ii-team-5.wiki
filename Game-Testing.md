@@ -1721,7 +1721,28 @@ Schaden – Verteidigung – Gesundheit = Neue Gesundheit
 Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:  
 Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 
-### 3.3.3 Durchgeführte Kampftests
+### 3.3.3 Durchgeführte Kampftests  
+(Kampftests Andy)
+ 
+Test 1  
+[Kampftest 1.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167083/Kampftest.1.xlsx)
+Innitiative wurde falsch festgelegt, dennoch ist merkbar das dieser Kampf leicht für den Spieler war. Feinde wurden nie zur Gefahr, Heilung war nicht Nötig und schaden hat über Runden Hinweg die Feinde besiegt. Evtl Schaden der Feinde erhöhen . Der rest sieh für einen Gruppenkampf gut aus auch von der Kampfdauer.
+Man sollte den Angriff des Gegners erhöhen, Reihenfolge und Rundenzahl waren bei einem solchen Kampf gut und angenehm nur haben diese nichts ausgerichtet, was bei einem 3vs3 nicht der Fall sein sollte. Das die Innitiative nicht richtig beachtet wurde zeigt im direkten Vergleich mit anderen Tests einen geringen Unterschied, die Gegner wären höchstens schnell besiegt worden, was ebenfalls die Tatsache Verteidigung und Angriff zu steigern.    
+Test 2  
+[Kampftest 2.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167089/Kampftest.2.xlsx)
+Spieler kann durch Stumpfes angreifen mit diesen Stats gewinnen, auch hier sollte der angriff erhöt werden. Buffs beschleuniegen den Kampf jedoch merklich, dies sollte beim Stärken der Feinde in Betracht gezogen werden.
+Der Kampf sollte mit wenieger Charakteren viel kürzer sein, das sollte als nächstes gettestet werden, bevor man Lange Runden balanced, sollten die Kleinen auch fordernd sein.  
+Test 3  
+[Kampftest 3.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167099/Kampftest.3.xlsx)  
+Der Feind hat keine Chance, Verteidigung und Angriff steigern, allein um der Masse und Geschwindigkeit des Spielers entgegen zu kommen, evtl Initiative verbessern
+Test 4  
+[Kampftest 4.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167074/Kampftest.4.xlsx)   
+Sehr leicht, wie der Testdurchlauf vorher ausgefallen
+Für einen Gegner allein ist dieser Kampf nicht zu bewältigen, nicht mit dieser Innitiative, diese erhöhen und mit sonst gleichen Werten den Kampf simulieren.  
+Test 5    
+[Kampftest 5.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9167142/Kampftest.5.xlsx)  
+Spieler gerät deutlich in  Bedrängnis, muss sich Heilen, Energie Laden und Buffen um den Kampf zu gewinnen, gute Werte für das Ende des Spieles. Ungeignet für den Spielstart. Herrausfordernd aber Fair
+Der Kampf ist verglichen mit anderen Tests mit 3 Feinden nicht sehr Unterschiedlich, dadurch das der selbe Charakter 3 mal angreift, wirkt es so als ob 3 Feinde mit einem gemeinsamen Healthpool von 1000 angreifen. Dies ist der erste Kampf in dem der Spieler wirklich in Bedrängnis kommt, Das Leben des Gegners ist dementsprechen zweitrangig, da ähnlich viele Angriffe zum besiegen gebraucht werden, wenn diese 1000 Hp auf Gegner verteilt werden. Man kann die Gegner Zahl erhöhen und gleichzeitig die Hp senken (Festen wert festlegen) in dem Fall bei Früheren Spielabschnitten den Angriff des Gegners senken, für einen leichteren Einstieg.
 
 ### 3.3.4 Fazit
 Fazit zum Kampf 
