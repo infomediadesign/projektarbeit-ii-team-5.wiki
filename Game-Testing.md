@@ -772,7 +772,7 @@ Schritt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum d
 2 | Story, Dialoge und   Rechtschreibung | Im Anschluss zum   Schreibprozess und vor Abschluss des Projektes | Zusammenhängende   Story, sinnvolle Dialoge und keine Rechtschreibfehler | 22.07.2022   29.07.2022 | u
 3 | Level Design | Nach Fertigstellung   des Levelkonzeptes | Sollen intuitiv und   spaßig wirken | 02.07.2022   09.07.2022 | u
 4 | Ausgebesserte und   angepasste Grafiken, Designs und Level | Nach Annahme des Feedbacks | Grafiken sollen ein   stimmiges Gesamtbild und den finalen Look des Spieles bilden | 07.07.2022   14.07.2022 | u
-5 | Design der Mechaniken | Nach Ausarbeitung der   Mechaniken | Mechaniken sollen vom   Konzept ins Spiel passen | 12.06.2022   19.06.2022 | e
+5 | Design der Mechaniken | Nach Ausarbeitung der   Mechaniken | Mechaniken sollen vom   Konzept ins Spiel passen | 12.07.2022   19.07.2022 | e
 6 | Umsetzung der   Mechaniken | Testen nach Start in   der Spielanwendung | Mechaniken sollen   funktionieren und Spaß machen | 22.07.2022   29.07.2022 | u
 7 | Test/Demo Version | Nach Fertigstellung   der Versionen | Spiel sollte startbar   und vollfunktional sein | 12.06.2022   19.06.2022 | e
 8 | Spielbares Level | Nach Fertigstellung   jedes Levels | Jedes Level soll Spaß   machen, seinen Platz in der Gesamtdramaturgie haben und intuitiv für den   Spieler sein | 14.07.2022   21.07.2022 | u
