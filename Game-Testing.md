@@ -1717,7 +1717,7 @@ Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten W
 Kampfberechnung:  
 Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.  
 Die Stats werden dann in Folgende Rechnung übernommen:  
-Schaden – Verteidigung – Gesundheit = Neue Gesundheit
+Schaden – Verteidigung – Gesundheit = Neue Gesundheit  
 Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:  
 Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 
