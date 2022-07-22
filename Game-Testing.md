@@ -1714,11 +1714,11 @@ Innitiativ Reihenfolge Nach Werten
 Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten Würfeln
 
 ### 3.3.2 Schadensberechnung beim Testen
-Kampfberechnung
-Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.
-Die Stats werden dann in Folgende Rechnung übernommen:
+Kampfberechnung:  
+Für Kämpfe stehen Stats fest, Diese werden durch Buffs und De-Buffs für die Dauer des Kampfes übernommen. Buffs und De-Buffs können auch gestapelt werden.  
+Die Stats werden dann in Folgende Rechnung übernommen:  
 Schaden – Verteidigung – Gesundheit = Neue Gesundheit
-Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:
+Sinkt die Verteidigung in den Minus Bereich, wird dieser Überschuss auf den Angriff addiert, um einen „schwäche Effekt“ zu simulieren:  
 Schaden + Schwäche Effekt – Gesundheit = Neue Gesundheit
 
 ### 3.3.3 Durchgeführte Kampftests
