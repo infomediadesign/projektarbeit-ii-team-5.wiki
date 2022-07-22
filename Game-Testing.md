@@ -1710,6 +1710,9 @@ Innitiativ Reihenfolge Nach Werten
 
 ![20220722_122416](https://user-images.githubusercontent.com/100286052/180420774-12270cd6-4834-4d2d-9d22-85d6380e03ed.jpg)
 Innitiative Reihenfolge nach dem Auswürfeln und Abbildung mit allen genutzten Würfeln
+  
+Fazit zum Kampf 
+Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.  
 
 ### 3.3.2 Schadensberechnung beim Testen
 Kampfberechnung:  
@@ -1793,10 +1796,14 @@ Ein ausgeglichener Kampf. Spieler war auf Fähigkeiten angewiesen. Punkte des po
 Der drei gegen drei Kampf mit veränderten Werten, war definitiv der spannendste. Die Gegner konnten wieder gut Schaden machen und hätten an einigen Stellen Party Member ausschalten können. Außerdem wurden die Fähigkeiten häufiger benutzt und sogar erkennbare Kombos genutzt. Auffallend ist die Fähigkeit „Angriff Gruppe“ von Lynn. Sie ist stark, nutzt mehr, je mehr Gegner noch am Leben sind , kostet allerdings sehr wenig Energie. Diese Kosten müssen definitiv erhöht werden, da die Fähigkeit sonst viel zu stark ist.  
 
 
-### 3.3.4 Fazit
-Fazit zum Kampf 
-Unterschied in der Dokumentation folgt durch unterschiedliche Festlegung von Runden. Einmal definiert durch den Initiative Wert und beschrieben mit den Leeren Runden und einmal durch den Abschluss das jeder Charakter seinen Zug hatte, hier hat die Initiative die Reihenfolge und Häufigkeit des Angriffs beschrieben. Würde man bei ersteres dasselbe machen, käme man mit derselben Tabelle noch immer auf die richtige Initiative Reihenfolge.  
-(Fazit Michi)  
-Fazit der Fight Tests :  
-Diese sechs Fight Tests waren ein guter Grundstein für das Balancing des Kampfsystems, aber wirklich auch nur der Grundstein. Die Fähigkeiten müssen explizierter getestet werde, da sie kaum zum Einsatz kamen. Was sich aber jetzt schon erkennen lässt, ist zum Einen die Bestätigung, dass das Kampfsystem gutes taktisches Potential hat. Zum Anderen ist auch beim Testen eine Lernkurve erkennbar, das man lernt Fähigkeiten erst zu nutzen, dann besser zu verstehen und dann zu kombinieren. 
+### 3.3.4 Fazit  
+
+Man kann anpassungen an den Schaden die der Spieler erhält machen, zur Diskussion stand das Verkleinern der Hp oder erhöhen des Schadens der Gegner. Beides kann durch die Beeinflussung der Innitiative, ein unterschiedliches Ergebnis im Kampf zwischen Gruppen oder einzelnen Gegner hervorrufen. 
+ 
+Fähigkeiten müssen einzeln sehr geanu noch mehr getestet werden!  
+Innitiative kann wenn es ohne Grenzen genutzt wird dafür sorgen, dass ein einzelner Gegner nie Angreift, da sein Zug immer weiter nach hinten verschoben wird. Dadurch wird der Kampf Trivial und der Kampf gegen Gruppen automatisch, egal durch welches Balancing, immer schwerer sein als in Einzelnenkämpfen. Als Lösung wurde eine Sperre vorgeschlagen, die verhindert das die Innitiative des Gegners, nach dem ersten De-Buff, weiter verändert werden kann.
+
+Das Spiel soll mit jedem Level schwerer werden. Demenstprächend würden wir die Gegnerzahl laufend erhöhen. Leben der Party wird etwas verkleinert und Gegner werte werden etwas erhöt. Buffs und De-Buffs verändern beim Nutzen Werte um 50. Als Ausgangspunkt werden Andys Test 5 Ergebnisse genommen. Die Gegner werden in Gruppen von drei knapp 400 Hp haben, 200 Schaden machen, besitzen 50 Verteidigung und eine Innitiative von 3. Der Ausganspunkt ist ein Einzelner Gegner Mit 1000 Hp, 300 Schaden und 50 Defense dessen Innitiative bei 2 liegt. der übergang zu Kämpfen mit 2 Gegner wird also in der Mitte Liegen. 500 hp, 250 Schaden aber Innitiative bei 3. Das sollte für einen ausbalancierten Fortschritt sorgen.  
+
+Beim Testen ist eine Lernkurve klar erkennbar, die Fähigkeiten sind immer weiter in den Fordergrund gerutscht und die Taktische Tiefe die wir Im Spiel haben wollten haben wir erreicht
 
