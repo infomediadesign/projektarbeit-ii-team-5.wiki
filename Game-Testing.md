@@ -1627,15 +1627,12 @@ Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kom
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)  
 Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll.(Andy) 
  
- 
-![Blank diagram](https://user-images.githubusercontent.com/100286052/180352606-fcc8f91d-028a-4ffb-9f64-1fc00e758de3.jpeg  
+![Blank diagram](https://user-images.githubusercontent.com/100286052/180352817-caa92b8c-ca30-4ae5-84f9-f027b2e96b58.jpeg)
+
 Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.(Andy)  
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
 Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)
 
-![Flow dia](https://user-images.githubusercontent.com/100286052/180350853-fbdd254b-6d8c-40dc-b994-4a9a168ed6a1.jpeg)  
-Dieses Testflow Diagramm stellt das gesammte Spiel dar (Text folgt)
-  
 Die Flowcharts stellen nochmals den Ablauf des Testes dar und sollten im Zusammenhang mit den Testkombinationstabellen durchgeführt werden. Der Grundaufbau bleibt hierbei gleich und wird nur wenn nötig um Punkte ergänzt.   
 ## 2.4 Testkombinationstabellen    
 ![Test flow Grafik](https://user-images.githubusercontent.com/100286052/177871713-2eb77f2c-b913-477a-9422-6d6ea8cf2084.png)  
