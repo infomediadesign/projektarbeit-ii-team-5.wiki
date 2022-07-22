@@ -766,7 +766,7 @@ table.MsoTableGrid
 
 
 
-Schritt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum des Tests | erledigt (e)   unerledigt (u)
+Punkt | Was soll getestet   werden? | Wann? | Gewünschtes Verhalten | Datum des Tests | erledigt (e)   unerledigt (u)
 -- | -- | -- | -- | -- | --
 1 | Konzepte, Grafik   Design, UI und Menüführung | Während der Designphase, zu Beginn der Entwicklung | Sollen stimmig und intuitiv sein   und den Spieler nicht verwirren | 28.04.2022   05.05.2022 | e
 2 | Story, Dialoge und   Rechtschreibung | Im Anschluss zum   Schreibprozess und vor Abschluss des Projektes | Zusammenhängende   Story, sinnvolle Dialoge und keine Rechtschreibfehler | 22.07.2022   29.07.2022 | u
@@ -1556,7 +1556,7 @@ table.MsoTableGrid
 
 
 
-Schritt | Was | Wie | Warum | Prüfung:   Intern oder Extern
+Punkt | Was | Wie | Warum | Prüfung:   Intern oder Extern
 -- | -- | -- | -- | --
 1 | Konzepte,   Grafik Design, UI und Menüführung | Alle Grafiken   werden einzeln sowie im Zusammenhang miteinander betrachtet und auf ein   gemeinsames Gesamtbild geprüft. Im Anschluss werden sie überlagert, an   verschiedensten Stellen im Spiel innerhalb ihres Anwendungsbereichs gezeigt und erneut   auf Stimmigkeit geprüft.    Alle Ergebnisse und Meinungen werden notiert | Nur im   Zusammenhang mit den anderen Grafiken und an der Richtigen Position im Spiel   kann man sicherstellen, dass alles zu einer Designidee passt | Beides
 2 | Textprompt,   Story, Dialoge und Rechtschreibung | Die   Geschichte wird in Textform geprüft, ob sie allein für sich auch ohne   Grafiken stehen kann. Jeder Satz und Text sollte außerdem sauber   anschließen.    Später wird der Text im Spiel geprüft. Ist alles an der Richtigen Stelle und   wird rechtzeitig getriggert?   Im Anschluss wird der Text auf letzte Rechtschreibfehler geprüft.   Alle   Ergebnisse und Meinungen werden notiert | Zur Sicherstellung   einer kohärenten Story und frühe Prüfung kann späteren Verbesserungen   vorbeugen und so Zeit sparen. | Beides
