@@ -1627,8 +1627,7 @@ Während der Erstellung eines Spiels kann es häufig zu unerwarteten Fehlern kom
 ![Screenshot (440)](https://user-images.githubusercontent.com/100286052/178041122-24a3f0a0-8e14-4d77-9dab-c017e5db0797.png)  
 Dieses Flow Diagramm Zeigt den groben Gameplaycycle. Wie der Spieler durch das Level Navigiert und mit Hindernissen umgeht, was in einem Loop enden soll.(Andy) 
  
-![Blank diagram](https://user-images.githubusercontent.com/100286052/180352817-caa92b8c-ca30-4ae5-84f9-f027b2e96b58.jpeg)
-
+![Blank diagram](https://user-images.githubusercontent.com/100286052/180352817-caa92b8c-ca30-4ae5-84f9-f027b2e96b58.jpeg)  
 Dieses Diagramm zeigt den Eintritt und die Verlaufsmöglichkeiten eines Kampfes an, wie es ablaufen sollte.(Andy)  
 ![Screenshot (447)](https://user-images.githubusercontent.com/100286052/178053212-bed2710b-9251-42c4-a90f-d02939aeb4af.png)  
 Dieses Flow Chart Diagramm zeigt auf welchen wegen der Spieler Items bekommen soll und in welche beiden Klassen diese geteilt sein sollen.(Andy)
