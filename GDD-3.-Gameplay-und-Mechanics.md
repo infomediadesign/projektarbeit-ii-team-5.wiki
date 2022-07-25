@@ -51,9 +51,10 @@ detailierte Skizze eines prototypisierten Levels
 Unser Spiel verwendet keine physikalischen Berechnungen. Eventuelle Anwendungen von Kräften, inklusive Schwerkraft und Auftrieb, werden als harte Interaktion behandelt. Elementare Wechselwirkungen, wie beispielsweise, dass Feuer niedrige Effektivität gegen Amphibien hat, aber gut gegen Pilze wirkt, sind auch fest geschrieben.
 
 ## 3.2.2 Movement
-Die Spieler steuern den Feuerfuchs Blaise, einen der drei Party Member, und können sich dabei in der Overworld bewegen. Dafür werden die Tasten W, S, A und D für nach oben, unten, links und rechts laufen verwendet. 
+Die Spieler steuern den Feuerfuchs Blaise, einen der drei Party Member, und können sich mit ihm in der Overworld bewegen. Dafür werden die Tasten W, A, S und D für nach oben, links, unten und rechts laufen verwendet. Außerdem kann der Spielercharacter über das Kreuz auf einem xBox-Controller gesteuert werden.
 
-## 3.2.3 Objects Kisten, Puzzle und Items 
+## 3.2.3 Objects Kisten, Puzzle und Items
+Mit Objekten kann mit der Tastatur über den Knopf Enter oder wahlweise mit einem xBox-Controller über den A-Knopf interagiert werden. Was bei der Interaktion passiert hängt vom jeweiligen Objekt ab: Kisten könnten geöffnet werden, Items aufgehoben und Puzzle betrachtet, wobei eine Textbox erscheint.
 
 ## 3.2.4 Actions
 Der Spieler kann an bestimmten Stellen mit der Umwelt interagieren, so können zum Beispiel Behälter geöffnet, Objekte aufgehoben oder geschoben/gezogen, Konversationen gestartet, oder Hilfe geholt werden. Um einen Kampf zu beginnen kann der Spieler einen Gegner schlagen oder in ihn hinein rennen. Mit einem Schlag können auch Gegenstände wie Kristalle zertrümmert werden.
