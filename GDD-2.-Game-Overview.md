@@ -7,6 +7,7 @@ Unser Spiel *Forest Spirits* ist im 2D RPG top-down Dungeon Crawler Genre zu ver
 
 # 2.5 Look and Feel
 
-![Aussehen und Design von Spielinhalten](https://github.com/infomediadesign/projektarbeit-ii-team-5/blob/main/assets/graphics/backgrounds/map_test.png)
+![map_Test](https://user-images.githubusercontent.com/100120041/191832298-f062b77c-d0cb-4a7a-960c-76746b1e4097.png)
+
   
 Aussehen und Design von Spielinhalten
