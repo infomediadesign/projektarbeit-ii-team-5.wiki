@@ -184,31 +184,31 @@ Potentielles Tematreffen zu Aufteilung der Präsentation am Sonntag 24.04.2022.
 Nächstes Teamtreffen Montag 25.04.2022 bei der Vorlesung.
 
 Neuntes Treffen:
-05.05.2022 
-Overview und Arbeitsverteilung im Git zu Folgenden Themen:
-1.1. Game Name - Alle 
-2.1 Game Concept – Andy und Michi 2.2 Genre -Andy und Michi 
-2.5 Look and Feel - Michi 
-3.1.1 Game Progression – Lisa und Michi 
-3.1.2 Mission/challenge Structure - Michi 
-3.1.3 Puzzle Structure - Michi 
-3.1.4 Objectives - Michi 
-3.1.5 Play Flow – Lisa und Michi 
-3.2. Mechanics – Michi und Oli 
-3.2.1 Physics – Oli 
-3.2.2 Movement - Michi 
-3.2.3 Objects – Michi 
-3.2.4 Actions -Michi und Oli 
-3.2.5 Combat – Oli 
-3.2.6 Economy – haben wir nicht 
-3.2.7 Screen Flow - Michi 
-3.3 Game Options – Oli 
-3.4 Replaying and Saving – Michi und Oli 
-3.5 Cheats and Easter Eggs - Oli 
-6.1 Visual System – Lee und Oli 
-6.2 Control System – Lee und Oli 
-6.3 Audio, music, sound effects – Lee und Oli 
-6.4 Help System – Lee und Oli
+05.05.2022  
+Overview und Arbeitsverteilung im Git zu Folgenden Themen:  
+1.1. Game Name - Alle   
+2.1 Game Concept – Andy und Michi 2.2 Genre -Andy und Michi   
+2.5 Look and Feel - Michi   
+3.1.1 Game Progression – Lisa und Michi   
+3.1.2 Mission/challenge Structure - Michi   
+3.1.3 Puzzle Structure - Michi   
+3.1.4 Objectives - Michi   
+3.1.5 Play Flow – Lisa und Michi   
+3.2. Mechanics – Michi und Oli   
+3.2.1 Physics – Oli   
+3.2.2 Movement - Michi   
+3.2.3 Objects – Michi   
+3.2.4 Actions -Michi und Oli   
+3.2.5 Combat – Oli   
+3.2.6 Economy – haben wir nicht   
+3.2.7 Screen Flow - Michi   
+3.3 Game Options – Oli   
+3.4 Replaying and Saving – Michi und Oli   
+3.5 Cheats and Easter Eggs - Oli   
+6.1 Visual System – Lee und Oli   
+6.2 Control System – Lee und Oli   
+6.3 Audio, music, sound effects – Lee und Oli   
+6.4 Help System – Lee und Oli  
 
 
 Kleines Treffen
