@@ -20,7 +20,15 @@ Der wahre Boss-Fight beginnt gegen das Kaninchen mit Pilz-Kräften.
 Je nach Ausgang des Kampfes entwickelt sich die Geschichte weiter. 
 
 **Epilog**  
-So oder so, das Dorf ist gerettet und die Bewohner feiern ein gemeinsames Fest, bei dem die Spieler mit jedem Bewohner reden können, welche sie gerettet haben. Je nachdem wie viele gerettet haben, desto fröhlicher die Stimmung: Die die nicht gerettet wurden haben leere Plätze mit reserviert-Karten und deren Beschreibung. 
+So oder so, das Dorf ist gerettet und die Bewohner feiern ein gemeinsames Fest, bei dem die Spieler mit jedem Bewohner reden können, welche sie gerettet haben. Je nachdem wie viele gerettet haben, desto fröhlicher die Stimmung: Die die nicht gerettet wurden haben leere Plätze mit reserviert-Karten und deren Beschreibung.   
+  
+  
+**Erste Konzeption der Story**  
+    
+  
+[Konzept_Story_1.docx](https://github.com/infomediadesign/projektarbeit-ii-team-5/files/9627897/Konzept_Story_1.docx)
+
+
   
 ## 4.1.2 Ziel-/Konfliktdarstellung  
 Ziel des Spieles ist das Retten des Waldes und dessen Bewohner, vor der vorranschreitenden Infektion. Der Spieler hat am Ende von Kämpfen die Option, den bekämpften Waldbewohner zu heilen, sofern Blaize den Kampf übersteht, andernfalls stirbt der Waldbewohner, was letztendlich zu einem anderen Ende führt.
